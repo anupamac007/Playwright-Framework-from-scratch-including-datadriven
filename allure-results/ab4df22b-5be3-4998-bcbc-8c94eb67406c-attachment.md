@@ -1,0 +1,1425 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - navigation "शॉर्टकट्स मेनू" [ref=e3]:
+    - heading "इस पर स्किप करें" [level=2] [ref=e4]
+    - list "इस पर स्किप करें" [ref=e5]:
+      - listitem [ref=e6]:
+        - link "मुख्य कॉन्टेंट" [ref=e7] [cursor=pointer]:
+          - /url: "#skippedLink"
+    - separator [ref=e8]
+    - heading "कीबोर्ड के शॉर्टकट" [level=2] [ref=e9]
+    - list "कीबोर्ड के शॉर्टकट" [ref=e10]:
+      - listitem [ref=e11]:
+        - link "सर्च, alt, फ़ॉरवर्ड स्लैश" [ref=e12] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e13]:
+            - generic [ref=e14]: खोजें
+            - generic [ref=e15]:
+              - generic [ref=e16]: alt
+              - generic [ref=e17]: +
+              - generic [ref=e18]: /
+      - listitem [ref=e19]:
+        - link "कार्ट, शिफ़्ट, alt, c" [ref=e20] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e21]:
+            - generic [ref=e22]: कार्ट
+            - generic [ref=e23]:
+              - generic [ref=e24]: शिफ़्ट
+              - generic [ref=e25]: +
+              - generic [ref=e26]: alt
+              - generic [ref=e27]: +
+              - generic [ref=e28]: C
+      - listitem [ref=e29]:
+        - link "होम, शिफ़्ट, alt, h" [ref=e30] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e31]:
+            - generic [ref=e32]: होम
+            - generic [ref=e33]:
+              - generic [ref=e34]: शिफ़्ट
+              - generic [ref=e35]: +
+              - generic [ref=e36]: alt
+              - generic [ref=e37]: +
+              - generic [ref=e38]: H
+      - listitem [ref=e39]:
+        - link "आपके ऑर्डर, शिफ़्ट, alt, o" [ref=e40] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e41]:
+            - generic [ref=e42]: ऑर्डर
+            - generic [ref=e43]:
+              - generic [ref=e44]: शिफ़्ट
+              - generic [ref=e45]: +
+              - generic [ref=e46]: alt
+              - generic [ref=e47]: +
+              - generic [ref=e48]: O
+      - listitem [ref=e49]:
+        - button "शॉर्टकट दिखाएं/छिपाएं, शिफ़्ट, alt, z" [ref=e50] [cursor=pointer]:
+          - generic [ref=e51]:
+            - generic [ref=e52]: शॉर्टकट दिखाएं/छुपाएं
+            - generic [ref=e53]:
+              - generic [ref=e54]: शिफ़्ट
+              - generic [ref=e55]: +
+              - generic [ref=e56]: alt
+              - generic [ref=e57]: +
+              - generic [ref=e58]: Z
+    - generic [ref=e64]: आइटम के बीच ले जाने के लिए, अपने कीबोर्ड के ऊपर या नीचे तीरों का उपयोग करें.
+  - banner [ref=e65]:
+    - navigation "प्राथमिक" [ref=e66]:
+      - generic [ref=e67]:
+        - generic [ref=e68]:
+          - link "Amazon.in" [ref=e70] [cursor=pointer]:
+            - /url: /-/hi/ref=nav_logo
+            - generic: .in
+          - button "Kochi 682030 में डिलीवर किया जा रहा है लोकेशन अपडेट करें" [ref=e73] [cursor=pointer]:
+            - generic [ref=e75]:
+              - generic [ref=e76]: Kochi 682030 में डिलीवर किया जा रहा है
+              - generic [ref=e77]: लोकेशन अपडेट करें
+        - search [ref=e80]:
+          - generic [ref=e83]:
+            - generic [ref=e85]: सभी कैटेगरी
+            - combobox "जिस डिपार्टमेंट मैं आप ढूंढ़ना चाहते हो उसको चुनें" [ref=e87] [cursor=pointer]:
+              - option "सभी कैटेगरी" [selected]
+              - option "Alexa स्किल"
+              - option "Amazon Fresh"
+              - option "Amazon Fresh Meat"
+              - option "Amazon Pharmacy"
+              - option "Amazon डिवाइस"
+              - option "Amazon फैशन"
+              - option "Audible ऑडियोबुक"
+              - option "Kindle स्टोर"
+              - option "MP3 संगीत"
+              - option "Prime Video"
+              - option "आभूषण"
+              - option "इलेक्ट्रॉनिक्स"
+              - option "उपकरण"
+              - option "उपकरण और गृह सुधार"
+              - option "ऐप और गेम"
+              - option "ऑफिस के प्रोडक्ट"
+              - option "औद्योगिक और वैज्ञानिक"
+              - option "कंप्यूटर और सहायक उपकरण"
+              - option "कपड़े और सहायक वस्तुएं"
+              - option "कार और मोटरबाइक"
+              - option "किराना और स्वादिष्ट फूड्स"
+              - option "खिलौने और गेम"
+              - option "खेल, फिटनेस और आउटडोर"
+              - option "गार्डन और आउटडोर"
+              - option "गिफ्ट कार्ड"
+              - option "घड़ियां"
+              - option "जूते और हैंडबैग"
+              - option "डील"
+              - option "पालतू जानवरों का सामान"
+              - option "पुस्तकें"
+              - option "फ़र्नीचर"
+              - option "फिल्में और टीवी शो"
+              - option "लक्ज़री ब्यूटी"
+              - option "वीडियो गेम"
+              - option "शिशु"
+              - option "संगीत"
+              - option "संगीत वाद्ययंत्र"
+              - option "संग्रहणीय वस्तुएं"
+              - option "सब्सक्राइब & सेव"
+              - option "सामान एवं बैग"
+              - option "सॉफ्टवेयर"
+              - option "सौंदर्य"
+              - option "हेल्थ एवं पर्सनल केयर"
+              - option "होम और किचन"
+              - option "₹500 के अन्दर"
+          - searchbox "Amazon.in खोजें" [ref=e90]
+          - generic "जाएं" [ref=e93] [cursor=pointer]:
+            - button "जाएं" [ref=e94]
+        - generic [ref=e96]:
+          - generic [ref=e97]:
+            - link "Amazon India में खरीदारी के लिए कोई भाषा चुनें. मौजूदा सिलेक्शन हिंदी (HI) है." [ref=e98] [cursor=pointer]:
+              - /url: /-/hi/customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=topnav_lang
+              - generic [ref=e101]:
+                - img "India" [ref=e102]
+                - generic [ref=e103]: HI
+            - button "भाषा या देश बदलने के लिए बड़ा करें" [ref=e104] [cursor=pointer]
+          - generic [ref=e105]:
+            - link "नमस्ते. साइन इन अकाउंट और लिस्ट" [ref=e106] [cursor=pointer]:
+              - /url: https://www.amazon.in/-/hi/ap/signin?openid.pape.max_auth_age=0&openid.return_to=https%3A%2F%2Fwww.amazon.in%2F%3Flanguage%3Dhi_IN%26ref_%3Dnav_ya_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=inflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+              - generic [ref=e108]: नमस्ते. साइन इन
+              - generic [ref=e109]: अकाउंट और लिस्ट
+            - button "अकाउंट और लिस्ट का विस्तार करें" [ref=e110] [cursor=pointer]
+          - link "रीटर्न और ऑर्डर" [ref=e111] [cursor=pointer]:
+            - /url: /-/hi/gp/css/order-history?ref_=nav_orders_first
+            - generic [ref=e112]: रीटर्न
+            - generic [ref=e113]: और ऑर्डर
+          - link "आपकी कार्ट में 0 आइटम" [ref=e114] [cursor=pointer]:
+            - /url: /-/hi/gp/cart/view.html?ref_=nav_cart
+            - generic [ref=e116]: "0"
+            - generic [ref=e119]: कार्ट
+      - generic [ref=e120]:
+        - button "सभी कैटेगरी का मेनू खोलें" [ref=e122] [cursor=pointer]:
+          - generic [ref=e124]: सभी
+        - list [ref=e128]:
+          - listitem [ref=e129]:
+            - generic [ref=e130]:
+              - link "Fresh" [ref=e131] [cursor=pointer]:
+                - /url: /-/hi/fresh?ref_=nav_cs_grocery
+              - button "Fresh जानकारी" [ref=e132] [cursor=pointer]
+          - listitem [ref=e133]:
+            - link "MX Player" [ref=e135] [cursor=pointer]:
+              - /url: /-/hi/minitv?ref_=nav_avod_desktop_topnav
+          - listitem [ref=e136]:
+            - link "बेचें" [ref=e138] [cursor=pointer]:
+              - /url: /-/hi/b/32702023031?node=32702023031&ld=AZINSOANavDesktop_T3&ref_=nav_cs_sell_T3
+          - listitem [ref=e139]:
+            - link "सर्वाधिक बिकने वाले" [ref=e141] [cursor=pointer]:
+              - /url: /-/hi/gp/bestsellers/?ref_=nav_cs_bestsellers
+          - listitem [ref=e142]:
+            - link "मोबाइल" [ref=e144] [cursor=pointer]:
+              - /url: /-/hi/mobile-phones/b/?ie=UTF8&node=1389401031&ref_=nav_cs_mobiles
+          - listitem [ref=e145]:
+            - link "ग्राहक सेवा" [ref=e147] [cursor=pointer]:
+              - /url: /-/hi/gp/help/customer/display.html?nodeId=200507590&ref_=nav_cs_help
+          - listitem [ref=e148]:
+            - link "आज की डील" [ref=e150] [cursor=pointer]:
+              - /url: /-/hi/deals?ref_=nav_cs_gb
+          - listitem [ref=e151]:
+            - generic [ref=e152]:
+              - link "Prime" [ref=e153] [cursor=pointer]:
+                - /url: /-/hi/prime?ref_=nav_cs_primelink_nonmember
+              - button "Prime जानकारी" [ref=e154] [cursor=pointer]
+          - listitem [ref=e155]:
+            - link "नई रिलीज़" [ref=e157] [cursor=pointer]:
+              - /url: /-/hi/gp/new-releases/?ref_=nav_cs_newreleases
+          - listitem [ref=e158]:
+            - link "फैशन" [ref=e160] [cursor=pointer]:
+              - /url: /-/hi/gp/browse.html?node=6648217031&ref_=nav_cs_fashion
+          - listitem [ref=e161]:
+            - link "Amazon Pay" [ref=e163] [cursor=pointer]:
+              - /url: /-/hi/gp/sva/dashboard?ref_=nav_cs_apay
+          - listitem [ref=e164]:
+            - link "इलेक्ट्रॉनिक्स" [ref=e166] [cursor=pointer]:
+              - /url: /-/hi/electronics/b/?ie=UTF8&node=976419031&ref_=nav_cs_electronics
+          - listitem [ref=e167]:
+            - link "घर और किचन" [ref=e169] [cursor=pointer]:
+              - /url: /-/hi/Home-Kitchen/b/?ie=UTF8&node=976442031&ref_=nav_cs_home
+          - listitem [ref=e170]:
+            - link "खिलौने और गेम" [ref=e172] [cursor=pointer]:
+              - /url: /-/hi/Toys-Games/b/?ie=UTF8&node=1350380031&ref_=nav_cs_toys
+          - listitem [ref=e173]:
+            - link "कंप्यूटर" [ref=e175] [cursor=pointer]:
+              - /url: /-/hi/computers-and-accessories/b/?ie=UTF8&node=976392031&ref_=nav_cs_pc
+          - listitem [ref=e176]:
+            - link "किताबें" [ref=e178] [cursor=pointer]:
+              - /url: /-/hi/Books/b/?ie=UTF8&node=976389031&ref_=nav_cs_books
+          - listitem [ref=e179]:
+            - link "गिफ़्ट कार्ड्स" [ref=e181] [cursor=pointer]:
+              - /url: /-/hi/gift-card-store/b/?ie=UTF8&node=3704982031&ref_=nav_cs_gc
+          - listitem [ref=e182]:
+            - link "सौंदर्य एवं व्यक्तिगत देखभाल" [ref=e184] [cursor=pointer]:
+              - /url: /-/hi/beauty/b/?ie=UTF8&node=1355016031&ref_=nav_cs_beauty
+          - listitem [ref=e185]:
+            - link "कार और मोटरबाइक" [ref=e187] [cursor=pointer]:
+              - /url: /-/hi/Car-Motorbike-Store/b/?ie=UTF8&node=4772060031&ref_=nav_cs_automotive
+          - listitem [ref=e188]:
+            - link "घर को बेहतर बनाने का सामान" [ref=e190] [cursor=pointer]:
+              - /url: /-/hi/Home-Improvement/b/?ie=UTF8&node=4286640031&ref_=nav_cs_hi
+          - listitem [ref=e191]:
+            - link "कस्टम प्रोडक्ट" [ref=e193] [cursor=pointer]:
+              - /url: /-/hi/Amazon-Custom/b/?ie=UTF8&node=32615889031&ref_=nav_cs_custom
+          - listitem [ref=e194]:
+            - link "किराना और स्वादिष्ट फूड्स" [ref=e196] [cursor=pointer]:
+              - /url: /-/hi/Gourmet-Specialty-Foods/b/?ie=UTF8&node=2454178031&ref_=nav_cs_grocery
+          - listitem [ref=e197]:
+            - link "खेल, फिटनेस और आउटडोर" [ref=e199] [cursor=pointer]:
+              - /url: /-/hi/Sports/b/?ie=UTF8&node=1984443031&ref_=nav_cs_sports
+          - listitem [ref=e200]:
+            - link "स्वास्थ्य और सौंदर्य" [ref=e202] [cursor=pointer]:
+              - /url: /-/hi/health-and-personal-care/b/?ie=UTF8&node=1350384031&ref_=nav_cs_hpc
+          - listitem [ref=e203]:
+            - link "वीडियो गेम" [ref=e205] [cursor=pointer]:
+              - /url: /-/hi/video-games/b/?ie=UTF8&node=976460031&ref_=nav_cs_video_games
+          - listitem [ref=e206]:
+            - link "छोटे बच्चों के प्रोडक्ट" [ref=e208] [cursor=pointer]:
+              - /url: /-/hi/Baby/b/?ie=UTF8&node=1571274031&ref_=nav_cs_baby
+          - listitem [ref=e209]:
+            - link "सब्सक्राइब और सेव" [ref=e211] [cursor=pointer]:
+              - /url: /-/hi/auto-deliveries/landing?ref_=nav_cs_sns
+          - listitem [ref=e212]:
+            - link "पालतू जानवरों का सामान" [ref=e214] [cursor=pointer]:
+              - /url: /-/hi/Pet-Supplies/b/?ie=UTF8&node=2454181031&ref_=nav_cs_pets
+          - listitem [ref=e215]:
+            - link "AmazonBasics" [ref=e217] [cursor=pointer]:
+              - /url: /-/hi/b/?node=6637738031&ref_=nav_cs_amazonbasics
+          - listitem [ref=e218]:
+            - link "Audible" [ref=e220] [cursor=pointer]:
+              - /url: /-/hi/Audible-Books-and-Originals/b/?ie=UTF8&node=17941593031&ref_=nav_cs_audible
+          - listitem [ref=e221]:
+            - link "Kindle eBooks" [ref=e223] [cursor=pointer]:
+              - /url: /-/hi/Kindle-eBooks/b/?ie=UTF8&node=1634753031&ref_=nav_cs_kindle_books
+          - listitem [ref=e224]:
+            - link "Flights" [ref=e226] [cursor=pointer]:
+              - /url: /-/hi/flights?ref_=nav_cs_apay_desktop_topnav_flights
+  - main [ref=e230]:
+    - banner [ref=e232]:
+      - group "फ़ीचर्ड कंटेंट" [ref=e233]:
+        - generic [ref=e235]:
+          - button "Previous slide" [disabled] [ref=e237] [cursor=pointer]:
+            - generic [ref=e239]: Previous slide
+          - group [ref=e241]:
+            - list [ref=e242]:
+              - listitem [ref=e243]:
+                - link "op" [ref=e246] [cursor=pointer]:
+                  - /url: https://www.amazon.in/-/hi/b/?_encoding=UTF8&node=27915138031&pd_rd_w=kna1O&content-id=amzn1.sym.b84da9e7-d979-4830-bc5b-2a5941e7db53&pf_rd_p=b84da9e7-d979-4830-bc5b-2a5941e7db53&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=qSKaB&pd_rd_r=fa46839b-c128-4ee6-8881-cfd4fdc56721&ref_=pd_hp_d_hero_unk
+                  - img "op" [ref=e247]
+          - button "Next slide" [ref=e249] [cursor=pointer]:
+            - generic [ref=e251]: Next slide
+    - generic [ref=e252]:
+      - generic [ref=e253]:
+        - generic [ref=e255]:
+          - heading "60% तक की छूट | महिलाओं के लिए स्टाइल" [level=2] [ref=e257]
+          - generic [ref=e258]:
+            - generic [ref=e259]:
+              - link "Women's Clothing" [ref=e261] [cursor=pointer]:
+                - /url: /-/hi/b/?_encoding=UTF8&node=1953602031&pd_rd_w=JjzQR&content-id=amzn1.sym.b05d720b-c501-448b-ade6-271fe4eb1a2c&pf_rd_p=b05d720b-c501-448b-ade6-271fe4eb1a2c&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=NXAxp&pd_rd_r=867bd339-4dd6-473e-875f-486a455a063c&ref_=pd_hp_d_atf_unk
+                - img "Women's Clothing" [ref=e263]
+                - generic [ref=e265]: महिलाओं के कपड़े
+              - link "Footwear+handbags" [ref=e267] [cursor=pointer]:
+                - /url: /-/hi/b/?_encoding=UTF8&node=18982337031&pd_rd_w=JjzQR&content-id=amzn1.sym.b05d720b-c501-448b-ade6-271fe4eb1a2c&pf_rd_p=b05d720b-c501-448b-ade6-271fe4eb1a2c&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=NXAxp&pd_rd_r=867bd339-4dd6-473e-875f-486a455a063c&ref_=pd_hp_d_atf_unk
+                - img "Footwear+handbags" [ref=e269]
+                - generic [ref=e271]: जूते + हैंडबैग
+            - generic [ref=e272]:
+              - link "Watches" [ref=e274] [cursor=pointer]:
+                - /url: /-/hi/s/ref=mega_sv_s23_1_3_1_1/?_encoding=UTF8&rh=i%3Awatches%2Cn%3A2563505031&ie=UTF8&lo=watches&pd_rd_w=JjzQR&content-id=amzn1.sym.b05d720b-c501-448b-ade6-271fe4eb1a2c&pf_rd_p=b05d720b-c501-448b-ade6-271fe4eb1a2c&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=NXAxp&pd_rd_r=867bd339-4dd6-473e-875f-486a455a063c&ref_=pd_hp_d_atf_unk
+                - img "Watches" [ref=e276]
+                - generic [ref=e278]: घड़ियाँ
+              - link "Fashion jewellery" [ref=e280] [cursor=pointer]:
+                - /url: /-/hi/b/?_encoding=UTF8&node=5210079031&pd_rd_w=JjzQR&content-id=amzn1.sym.b05d720b-c501-448b-ade6-271fe4eb1a2c&pf_rd_p=b05d720b-c501-448b-ade6-271fe4eb1a2c&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=NXAxp&pd_rd_r=867bd339-4dd6-473e-875f-486a455a063c&ref_=pd_hp_d_atf_unk
+                - img "Fashion jewellery" [ref=e282]
+                - generic [ref=e284]: फैशन ज्वैलरी
+          - link "60% तक की छूट | महिलाओं के लिए स्टाइल - सभी देखें" [ref=e286] [cursor=pointer]:
+            - /url: /-/hi/b/ref=surl_fashion/?_encoding=UTF8&node=6648217031&pd_rd_w=JjzQR&content-id=amzn1.sym.b05d720b-c501-448b-ade6-271fe4eb1a2c&pf_rd_p=b05d720b-c501-448b-ade6-271fe4eb1a2c&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=NXAxp&pd_rd_r=867bd339-4dd6-473e-875f-486a455a063c&ref_=pd_hp_d_atf_unk
+            - generic [ref=e287]:
+              - generic [ref=e288]: सभी देखें
+              - generic [ref=e289]: सभी देखें
+        - generic [ref=e291]:
+          - heading "60% तक की छूट | रोज़ की ज़रूरत का सामान" [level=2] [ref=e293]
+          - generic [ref=e294]:
+            - generic [ref=e295]:
+              - link "सफ़ाई और घर की देखभाल का सामान" [ref=e297] [cursor=pointer]:
+                - /url: /-/hi/b/?_encoding=UTF8&ie=UTF8&node=1374515031&pd_rd_w=PQo5v&content-id=amzn1.sym.0e38dc62-2739-4c75-9d72-6b5f3a75bbf3&pf_rd_p=0e38dc62-2739-4c75-9d72-6b5f3a75bbf3&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=NXAxp&pd_rd_r=867bd339-4dd6-473e-875f-486a455a063c&ref_=pd_hp_d_atf_unk
+                - img "सफ़ाई और घर की देखभाल का सामान" [ref=e299]
+                - generic [ref=e301]: सफ़ाई और घर की देखभाल का सामान
+              - link "फ़ूड और बेवरेज" [ref=e303] [cursor=pointer]:
+                - /url: /-/hi/b/?_encoding=UTF8&ie=UTF8&node=2454178031&pd_rd_w=PQo5v&content-id=amzn1.sym.0e38dc62-2739-4c75-9d72-6b5f3a75bbf3&pf_rd_p=0e38dc62-2739-4c75-9d72-6b5f3a75bbf3&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=NXAxp&pd_rd_r=867bd339-4dd6-473e-875f-486a455a063c&ref_=pd_hp_d_atf_unk
+                - img "फ़ूड और बेवरेज" [ref=e305]
+                - generic [ref=e307]: फ़ूड और बेवरेज
+            - generic [ref=e308]:
+              - link "बच्चों की देखभाल का सामान" [ref=e310] [cursor=pointer]:
+                - /url: /-/hi/b/?_encoding=UTF8&ie=UTF8&node=1571274031&pd_rd_w=PQo5v&content-id=amzn1.sym.0e38dc62-2739-4c75-9d72-6b5f3a75bbf3&pf_rd_p=0e38dc62-2739-4c75-9d72-6b5f3a75bbf3&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=NXAxp&pd_rd_r=867bd339-4dd6-473e-875f-486a455a063c&ref_=pd_hp_d_atf_unk
+                - img "बच्चों की देखभाल का सामान" [ref=e312]
+                - generic [ref=e314]: बच्चों की देखभाल का सामान
+              - link "पालतू जानवरों की देखभाल" [ref=e316] [cursor=pointer]:
+                - /url: /-/hi/b/?_encoding=UTF8&node=2454181031&pd_rd_w=PQo5v&content-id=amzn1.sym.0e38dc62-2739-4c75-9d72-6b5f3a75bbf3&pf_rd_p=0e38dc62-2739-4c75-9d72-6b5f3a75bbf3&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=NXAxp&pd_rd_r=867bd339-4dd6-473e-875f-486a455a063c&ref_=pd_hp_d_atf_unk
+                - img "पालतू जानवरों की देखभाल" [ref=e318]
+                - generic [ref=e320]: पालतू जानवरों की देखभाल
+          - link "60% तक की छूट | रोज़ की ज़रूरत का सामान - सभी ऑफ़र देखें" [ref=e322] [cursor=pointer]:
+            - /url: /-/hi/b/?_encoding=UTF8&ie=UTF8&node=6802110031&pd_rd_w=PQo5v&content-id=amzn1.sym.0e38dc62-2739-4c75-9d72-6b5f3a75bbf3&pf_rd_p=0e38dc62-2739-4c75-9d72-6b5f3a75bbf3&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=NXAxp&pd_rd_r=867bd339-4dd6-473e-875f-486a455a063c&ref_=pd_hp_d_atf_unk
+            - generic [ref=e323]:
+              - generic [ref=e324]: सभी ऑफ़र देखें
+              - generic [ref=e325]: सभी ऑफ़र देखें
+        - generic [ref=e327]:
+          - heading "₹99 से शुरू | स्पोर्ट और आउटडोर" [level=2] [ref=e329]
+          - generic [ref=e330]:
+            - generic [ref=e331]:
+              - link "फ़िटनेस और स्पोर्ट" [ref=e333] [cursor=pointer]:
+                - /url: /-/hi/b/?_encoding=UTF8&node=1984443031&pd_rd_w=yeQJs&content-id=amzn1.sym.3b1dc9d9-b7f0-411c-b3cf-ba3ceb1de69c&pf_rd_p=3b1dc9d9-b7f0-411c-b3cf-ba3ceb1de69c&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=NXAxp&pd_rd_r=867bd339-4dd6-473e-875f-486a455a063c&ref_=pd_hp_d_atf_unk
+                - img "फ़िटनेस और स्पोर्ट" [ref=e335]
+                - generic [ref=e337]: फ़िटनेस और स्पोर्ट
+              - link "ऑटोमोबाइल" [ref=e339] [cursor=pointer]:
+                - /url: /-/hi/b/?_encoding=UTF8&node=4772060031&pd_rd_w=yeQJs&content-id=amzn1.sym.3b1dc9d9-b7f0-411c-b3cf-ba3ceb1de69c&pf_rd_p=3b1dc9d9-b7f0-411c-b3cf-ba3ceb1de69c&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=NXAxp&pd_rd_r=867bd339-4dd6-473e-875f-486a455a063c&ref_=pd_hp_d_atf_unk
+                - img "ऑटोमोबाइल" [ref=e341]
+                - generic [ref=e343]: ऑटोमोबाइल
+            - generic [ref=e344]:
+              - link "सुरक्षा और औजार" [ref=e346] [cursor=pointer]:
+                - /url: /-/hi/b/?_encoding=UTF8&ie=UTF8&node=5866078031&pd_rd_w=yeQJs&content-id=amzn1.sym.3b1dc9d9-b7f0-411c-b3cf-ba3ceb1de69c&pf_rd_p=3b1dc9d9-b7f0-411c-b3cf-ba3ceb1de69c&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=NXAxp&pd_rd_r=867bd339-4dd6-473e-875f-486a455a063c&ref_=pd_hp_d_atf_unk
+                - img "सुरक्षा और औजार" [ref=e348]
+                - generic [ref=e350]: सुरक्षा और औजार
+              - link "बगीचा और आउटडोर" [ref=e352] [cursor=pointer]:
+                - /url: /-/hi/b/?_encoding=UTF8&node=2454175031&pd_rd_w=yeQJs&content-id=amzn1.sym.3b1dc9d9-b7f0-411c-b3cf-ba3ceb1de69c&pf_rd_p=3b1dc9d9-b7f0-411c-b3cf-ba3ceb1de69c&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=NXAxp&pd_rd_r=867bd339-4dd6-473e-875f-486a455a063c&ref_=pd_hp_d_atf_unk
+                - img "बगीचा और आउटडोर" [ref=e354]
+                - generic [ref=e356]: बगीचा और आउटडोर
+          - link "₹99 से शुरू | स्पोर्ट और आउटडोर - सभी देखें" [ref=e358] [cursor=pointer]:
+            - /url: /-/hi/l/976442031/?_encoding=UTF8&pd_rd_w=yeQJs&content-id=amzn1.sym.3b1dc9d9-b7f0-411c-b3cf-ba3ceb1de69c&pf_rd_p=3b1dc9d9-b7f0-411c-b3cf-ba3ceb1de69c&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=NXAxp&pd_rd_r=867bd339-4dd6-473e-875f-486a455a063c&ref_=pd_hp_d_atf_unk
+            - generic [ref=e359]:
+              - generic [ref=e360]: सभी देखें
+              - generic [ref=e361]: सभी देखें
+        - generic [ref=e363]:
+          - heading "रोज़मर्रा की ज़रूरत का सामान" [level=2] [ref=e365]
+          - generic [ref=e366]:
+            - generic [ref=e367]:
+              - link "किराने का ज़रूरी सामान" [ref=e369] [cursor=pointer]:
+                - /url: /-/hi/b/?_encoding=UTF8&node=21246959031&pd_rd_w=wsjkq&content-id=amzn1.sym.da4d0273-40be-45af-9382-0736c5d0b406&pf_rd_p=da4d0273-40be-45af-9382-0736c5d0b406&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=NXAxp&pd_rd_r=867bd339-4dd6-473e-875f-486a455a063c&ref_=pd_hp_d_atf_unk
+                - img "किराने का ज़रूरी सामान" [ref=e371]
+                - generic [ref=e373]: किराने का ज़रूरी सामान
+              - link "मास्क और पर्सनल हाइजीन" [ref=e375] [cursor=pointer]:
+                - /url: /-/hi/b/?_encoding=UTF8&node=21254488031&pd_rd_w=wsjkq&content-id=amzn1.sym.da4d0273-40be-45af-9382-0736c5d0b406&pf_rd_p=da4d0273-40be-45af-9382-0736c5d0b406&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=NXAxp&pd_rd_r=867bd339-4dd6-473e-875f-486a455a063c&ref_=pd_hp_d_atf_unk
+                - img "मास्क और पर्सनल हाइजीन" [ref=e377]
+                - generic [ref=e379]: मास्क और पर्सनल हाइजीन
+            - generic [ref=e380]:
+              - link "घर का सामान और पर्सनल केयर" [ref=e382] [cursor=pointer]:
+                - /url: /-/hi/b/?_encoding=UTF8&node=21246965031&pd_rd_w=wsjkq&content-id=amzn1.sym.da4d0273-40be-45af-9382-0736c5d0b406&pf_rd_p=da4d0273-40be-45af-9382-0736c5d0b406&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=NXAxp&pd_rd_r=867bd339-4dd6-473e-875f-486a455a063c&ref_=pd_hp_d_atf_unk
+                - img "घर का सामान और पर्सनल केयर" [ref=e384]
+                - generic [ref=e386]: घर का सामान और पर्सनल केयर
+              - link "बच्चों का सामान और पालतू जानवरों का सामान" [ref=e388] [cursor=pointer]:
+                - /url: /-/hi/b/?_encoding=UTF8&node=21246816031&pd_rd_w=wsjkq&content-id=amzn1.sym.da4d0273-40be-45af-9382-0736c5d0b406&pf_rd_p=da4d0273-40be-45af-9382-0736c5d0b406&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=NXAxp&pd_rd_r=867bd339-4dd6-473e-875f-486a455a063c&ref_=pd_hp_d_atf_unk
+                - img "बच्चों का सामान और पालतू जानवरों का सामान" [ref=e390]
+                - generic [ref=e392]: बच्चों का सामान और पालतू जानवरों का सामान
+          - link "रोज़मर्रा की ज़रूरत का सामान - और देखें" [ref=e394] [cursor=pointer]:
+            - /url: /-/hi/s/?_encoding=UTF8&srs=21246965031&rh=i%3Aspecialty-aps&ie=UTF8&pd_rd_w=wsjkq&content-id=amzn1.sym.da4d0273-40be-45af-9382-0736c5d0b406&pf_rd_p=da4d0273-40be-45af-9382-0736c5d0b406&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=NXAxp&pd_rd_r=867bd339-4dd6-473e-875f-486a455a063c&ref_=pd_hp_d_atf_unk
+            - generic [ref=e395]:
+              - generic [ref=e396]: और देखें
+              - generic [ref=e397]: और देखें
+      - generic [ref=e399]:
+        - generic [ref=e402]:
+          - generic [ref=e403]:
+            - heading "50% तक की छूट | स्टाइलिश फर्नीचर से अपने स्थान को बदल दें" [level=2] [ref=e404]
+            - link "See all offers" [ref=e406] [cursor=pointer]:
+              - /url: /-/hi/b/?_encoding=UTF8&node=28253258031&pd_rd_w=UkLmi&content-id=amzn1.sym.f5d119fd-0c8c-4242-9dd8-ae1e6a659a98&pf_rd_p=f5d119fd-0c8c-4242-9dd8-ae1e6a659a98&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+          - generic [ref=e407]:
+            - list [ref=e409]:
+              - listitem [ref=e410]:
+                - link "SOCOZI Anton 3 सीटर मॉड्यूलर L शेप सोफा सेट ओटोमन के साथ | सॉफ्ट वेलवेट साबर फैब्रिक | आधुनिक डिज़ाइन | लिविंग रूम के..." [ref=e412] [cursor=pointer]:
+                  - /url: /-/hi/SOCOZI-%E0%A4%AE%E0%A5%89%E0%A4%A1%E0%A5%8D%E0%A4%AF%E0%A5%82%E0%A4%B2%E0%A4%B0-%E0%A4%AB%E0%A5%88%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%95-%E0%A4%A1%E0%A4%BF%E0%A4%9C%E0%A4%BC%E0%A4%BE%E0%A4%87%E0%A4%A8-%E0%A4%95%E0%A4%AE%E0%A5%8D%E0%A4%AB%E0%A4%B0%E0%A5%8D%E0%A4%9F/dp/B0G4B5KTLY/?_encoding=UTF8&pd_rd_w=UkLmi&content-id=amzn1.sym.f5d119fd-0c8c-4242-9dd8-ae1e6a659a98&pf_rd_p=f5d119fd-0c8c-4242-9dd8-ae1e6a659a98&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "SOCOZI Anton 3 सीटर मॉड्यूलर L शेप सोफा सेट ओटोमन के साथ | सॉफ्ट वेलवेट साबर फैब्रिक | आधुनिक डिज़ाइन | लिविंग रूम के..." [ref=e413]
+              - listitem [ref=e414]:
+                - link "FRIENDS LIFE सोफा बेड 5X6 फीट आराम सभी के लिए 3 व्यक्ति के लिए 3 सीटर डबल फोल्ड आउट सोफा कम बेड 3 तकिया के साथ" [ref=e416] [cursor=pointer]:
+                  - /url: /-/hi/FRIENDS-LIFE-%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%BF-%E0%A4%AB%E0%A5%8B%E0%A4%B2%E0%A5%8D%E0%A4%A1-%E0%A4%A4%E0%A4%95%E0%A4%BF%E0%A4%AF%E0%A4%BE/dp/B0CTG65M5S/?_encoding=UTF8&pd_rd_w=UkLmi&content-id=amzn1.sym.f5d119fd-0c8c-4242-9dd8-ae1e6a659a98&pf_rd_p=f5d119fd-0c8c-4242-9dd8-ae1e6a659a98&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "FRIENDS LIFE सोफा बेड 5X6 फीट आराम सभी के लिए 3 व्यक्ति के लिए 3 सीटर डबल फोल्ड आउट सोफा कम बेड 3 तकिया के साथ" [ref=e417]
+              - listitem [ref=e418]:
+                - link "Homeaccex बीन बैग फिलर 2 Kg बीन बैग बीन्स रीफिल थर्मोकोल बॉल्स वर्जिन EPS बीन्स, 2 KG बीन्स" [ref=e420] [cursor=pointer]:
+                  - /url: /-/hi/Homeaccex-%E0%A4%AC%E0%A5%80%E0%A4%A8%E0%A5%8D%E0%A4%B8-%E0%A4%B0%E0%A5%80%E0%A4%AB%E0%A4%BF%E0%A4%B2-%E0%A4%A5%E0%A4%B0%E0%A5%8D%E0%A4%AE%E0%A5%8B%E0%A4%95%E0%A5%8B%E0%A4%B2-%E0%A4%B5%E0%A4%B0%E0%A5%8D%E0%A4%9C%E0%A4%BF%E0%A4%A8/dp/B0F7Z33WYB/?_encoding=UTF8&pd_rd_w=UkLmi&content-id=amzn1.sym.f5d119fd-0c8c-4242-9dd8-ae1e6a659a98&pf_rd_p=f5d119fd-0c8c-4242-9dd8-ae1e6a659a98&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "Homeaccex बीन बैग फिलर 2 Kg बीन बैग बीन्स रीफिल थर्मोकोल बॉल्स वर्जिन EPS बीन्स, 2 KG बीन्स" [ref=e421]
+              - listitem [ref=e422]:
+                - link "Torque Moscow 2 सीटर फ़ैब्रिक सोफा (गहरा ग्रे) 2 व्यक्ति सोफा, लकड़ी का सोफा सेट, लिविंग रूम के लिए काउच | 3 साल की वारंटी" [ref=e424] [cursor=pointer]:
+                  - /url: /-/hi/Torque-Moscow-%E0%A4%AB%E0%A4%BC%E0%A5%88%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%95-%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%BF-%E0%A4%B2%E0%A4%BF%E0%A4%B5%E0%A4%BF%E0%A4%82%E0%A4%97/dp/B0B568HD2X/?_encoding=UTF8&pd_rd_w=UkLmi&content-id=amzn1.sym.f5d119fd-0c8c-4242-9dd8-ae1e6a659a98&pf_rd_p=f5d119fd-0c8c-4242-9dd8-ae1e6a659a98&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "Torque Moscow 2 सीटर फ़ैब्रिक सोफा (गहरा ग्रे) 2 व्यक्ति सोफा, लकड़ी का सोफा सेट, लिविंग रूम के लिए काउच | 3 साल की वारंटी" [ref=e425]
+              - listitem [ref=e426]:
+                - link "CARTIQUE लिविंग रूम के लिए वुडन रूम डिवाइडर विभाजन लकड़ी के स्क्रीन विभाजन हॉल विभाजन मेकअप स्टूडियो प्राइवेसी डिवाइडर..." [ref=e428] [cursor=pointer]:
+                  - /url: /-/hi/CARTIQUE-%E0%A4%A1%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%87%E0%A4%A1%E0%A4%B0-%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%A8-%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%82%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A5%8B-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%87%E0%A4%B5%E0%A5%87%E0%A4%B8%E0%A5%80/dp/B0DRWCY86T/?_encoding=UTF8&pd_rd_w=UkLmi&content-id=amzn1.sym.f5d119fd-0c8c-4242-9dd8-ae1e6a659a98&pf_rd_p=f5d119fd-0c8c-4242-9dd8-ae1e6a659a98&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "CARTIQUE लिविंग रूम के लिए वुडन रूम डिवाइडर विभाजन लकड़ी के स्क्रीन विभाजन हॉल विभाजन मेकअप स्टूडियो प्राइवेसी डिवाइडर..." [ref=e429]
+              - listitem [ref=e430]:
+                - link "VDIX हैंडमेड वुडन आउटडोर एडिरोंडैक नेचुरल ब्राउन फोल्डेबल कॉफी टेबल, पूलसाइड गार्डन के लिए आंगन एंड टेबल, लिविंग रूम,..." [ref=e432] [cursor=pointer]:
+                  - /url: /-/hi/VDIX-%E0%A4%B9%E0%A5%88%E0%A4%82%E0%A4%A1%E0%A4%AE%E0%A5%87%E0%A4%A1-%E0%A4%8F%E0%A4%A1%E0%A4%BF%E0%A4%B0%E0%A5%8B%E0%A4%82%E0%A4%A1%E0%A5%88%E0%A4%95-%E0%A4%AB%E0%A5%8B%E0%A4%B2%E0%A5%8D%E0%A4%A1%E0%A5%87%E0%A4%AC%E0%A4%B2-%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%AF%E0%A4%B0/dp/B0CHK5BKV6/?_encoding=UTF8&pd_rd_w=UkLmi&content-id=amzn1.sym.f5d119fd-0c8c-4242-9dd8-ae1e6a659a98&pf_rd_p=f5d119fd-0c8c-4242-9dd8-ae1e6a659a98&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "VDIX हैंडमेड वुडन आउटडोर एडिरोंडैक नेचुरल ब्राउन फोल्डेबल कॉफी टेबल, पूलसाइड गार्डन के लिए आंगन एंड टेबल, लिविंग रूम,..." [ref=e433]
+              - listitem [ref=e434]:
+                - link "Biggie Bean Bag Chair 4XL with Beans Filled-Duo Pop Sofa-Two Tone One Vibe-Crafted for Comfort-Styled for Elegance with..." [ref=e436] [cursor=pointer]:
+                  - /url: /-/hi/Biggie-Bean-Ember-Dark-Grey-Black/dp/B0FF36YVLK/?_encoding=UTF8&pd_rd_w=UkLmi&content-id=amzn1.sym.f5d119fd-0c8c-4242-9dd8-ae1e6a659a98&pf_rd_p=f5d119fd-0c8c-4242-9dd8-ae1e6a659a98&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "Biggie Bean Bag Chair 4XL with Beans Filled-Duo Pop Sofa-Two Tone One Vibe-Crafted for Comfort-Styled for Elegance with..." [ref=e437]
+              - listitem [ref=e438]:
+                - link "Sweetcrispy कॉफी टेबल ब्राउन, लिविंग रूम के लिए लिफ्ट टॉप कॉफी टेबल, स्टोरेज शेल्फ और हिडन कम्पार्टमेंट के साथ छोटे..." [ref=e440] [cursor=pointer]:
+                  - /url: /-/hi/Sweetcrispy-%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%9C-%E0%A4%95%E0%A4%AE%E0%A5%8D%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%9F%E0%A4%AE%E0%A5%87%E0%A4%82%E0%A4%9F-%E0%A4%B0%E0%A4%BE%E0%A4%87%E0%A4%9C%E0%A4%BF%E0%A4%82%E0%A4%97-%E0%A4%A1%E0%A4%BE%E0%A4%87%E0%A4%A8%E0%A4%BF%E0%A4%82%E0%A4%97/dp/B0C5X64YMX/?_encoding=UTF8&pd_rd_w=UkLmi&content-id=amzn1.sym.f5d119fd-0c8c-4242-9dd8-ae1e6a659a98&pf_rd_p=f5d119fd-0c8c-4242-9dd8-ae1e6a659a98&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "Sweetcrispy कॉफी टेबल ब्राउन, लिविंग रूम के लिए लिफ्ट टॉप कॉफी टेबल, स्टोरेज शेल्फ और हिडन कम्पार्टमेंट के साथ छोटे..." [ref=e441]
+              - listitem [ref=e442]:
+                - link "CHAIR KING घर के लिए फ्लोरल पिलो के साथ वेलवेट चेयर | गोल्डन लेग्स के साथ सॉफ्ट वेलवेट फ़ैब्रिक में मॉडर्न एक्सेंट..." [ref=e444] [cursor=pointer]:
+                  - /url: /-/hi/CHAIR-KING-%E0%A4%AB%E0%A4%BC%E0%A5%88%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%95-%E0%A4%86%E0%A4%B0%E0%A5%8D%E0%A4%AE%E0%A4%9A%E0%A5%87%E0%A4%AF%E0%A4%B0-%E0%A4%B0%E0%A5%87%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%B0%E0%A4%BE%E0%A4%82/dp/B0DV6T6K62/?_encoding=UTF8&pd_rd_w=UkLmi&content-id=amzn1.sym.f5d119fd-0c8c-4242-9dd8-ae1e6a659a98&pf_rd_p=f5d119fd-0c8c-4242-9dd8-ae1e6a659a98&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "CHAIR KING घर के लिए फ्लोरल पिलो के साथ वेलवेट चेयर | गोल्डन लेग्स के साथ सॉफ्ट वेलवेट फ़ैब्रिक में मॉडर्न एक्सेंट..." [ref=e445]
+              - listitem [ref=e446]:
+                - link "CraftsX2Z लकड़ी के तह समायोज्य ब्राउन एंड टेबल/कॉफी टेबल/लैंप स्टैंड/प्लांट टेबल (गोल, 12 इंच)" [ref=e448] [cursor=pointer]:
+                  - /url: /-/hi/CraftsX2Z-%E0%A4%B8%E0%A4%AE%E0%A4%BE%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A5%8D%E0%A4%AF-%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%89%E0%A4%A8-%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%88%E0%A4%82%E0%A4%A1-%E0%A4%AA%E0%A5%8D%E0%A4%B2%E0%A4%BE%E0%A4%82%E0%A4%9F/dp/B0BM6L79W5/?_encoding=UTF8&pd_rd_w=UkLmi&content-id=amzn1.sym.f5d119fd-0c8c-4242-9dd8-ae1e6a659a98&pf_rd_p=f5d119fd-0c8c-4242-9dd8-ae1e6a659a98&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "CraftsX2Z लकड़ी के तह समायोज्य ब्राउन एंड टेबल/कॉफी टेबल/लैंप स्टैंड/प्लांट टेबल (गोल, 12 इंच)" [ref=e449]
+              - listitem [ref=e450]:
+                - link "uberlyfe 3 सीटर सोफा कम बेड | 1 साल की वारंटी | क्वीन मैट्रेस, फोल्डेबल सोफा बेड | 15\" सोफा ऊंचाई | 2 कुशन झारोखा पैटर्न..." [ref=e452] [cursor=pointer]:
+                  - /url: /-/hi/uberlyfe-%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A4%82%E0%A4%9F%E0%A5%80-%E0%A4%AE%E0%A5%88%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8-%E0%A4%AB%E0%A5%8B%E0%A4%B2%E0%A5%8D%E0%A4%A1%E0%A5%87%E0%A4%AC%E0%A4%B2-%E0%A4%AB%E0%A5%88%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%95/dp/B0C2YR3BWC/?_encoding=UTF8&pd_rd_w=UkLmi&content-id=amzn1.sym.f5d119fd-0c8c-4242-9dd8-ae1e6a659a98&pf_rd_p=f5d119fd-0c8c-4242-9dd8-ae1e6a659a98&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "uberlyfe 3 सीटर सोफा कम बेड | 1 साल की वारंटी | क्वीन मैट्रेस, फोल्डेबल सोफा बेड | 15\" सोफा ऊंचाई | 2 कुशन झारोखा पैटर्न..." [ref=e453]
+              - listitem [ref=e454]:
+                - link "Studio Kook Casa कॉफी टेबल स्टोरेज ड्रॉअर के साथ, कंटेम्परेरी सेंटर टेबल, मैट फ़िनिश (जंगलवुड)" [ref=e456] [cursor=pointer]:
+                  - /url: /-/hi/Studio-Kook-Casa-%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%9C-%E0%A4%95%E0%A4%82%E0%A4%9F%E0%A5%87%E0%A4%AE%E0%A5%8D%E0%A4%AA%E0%A4%B0%E0%A5%87%E0%A4%B0%E0%A5%80/dp/B0FMFG9ZGB/?_encoding=UTF8&pd_rd_w=UkLmi&content-id=amzn1.sym.f5d119fd-0c8c-4242-9dd8-ae1e6a659a98&pf_rd_p=f5d119fd-0c8c-4242-9dd8-ae1e6a659a98&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "Studio Kook Casa कॉफी टेबल स्टोरेज ड्रॉअर के साथ, कंटेम्परेरी सेंटर टेबल, मैट फ़िनिश (जंगलवुड)" [ref=e457]
+              - listitem [ref=e458]:
+                - link "uberlyfe 3 सीटर सोफा कम बेड | जूट फ़ैब्रिक वॉशेबल कवर | 2 कुशन फॉल लीव्स पैटर्न | गहरा ग्रे (धूसर) | 6' X 6' फीट" [ref=e460] [cursor=pointer]:
+                  - /url: /-/hi/uberlyfe-%E0%A4%AB%E0%A4%BC%E0%A5%88%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%95-%E0%A4%B5%E0%A5%89%E0%A4%B6%E0%A5%87%E0%A4%AC%E0%A4%B2-%E0%A4%B2%E0%A5%80%E0%A4%B5%E0%A5%8D%E0%A4%B8-%E0%A4%AA%E0%A5%88%E0%A4%9F%E0%A4%B0%E0%A5%8D%E0%A4%A8/dp/B0B53KC1FR/?_encoding=UTF8&pd_rd_w=UkLmi&content-id=amzn1.sym.f5d119fd-0c8c-4242-9dd8-ae1e6a659a98&pf_rd_p=f5d119fd-0c8c-4242-9dd8-ae1e6a659a98&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "uberlyfe 3 सीटर सोफा कम बेड | जूट फ़ैब्रिक वॉशेबल कवर | 2 कुशन फॉल लीव्स पैटर्न | गहरा ग्रे (धूसर) | 6' X 6' फीट" [ref=e461]
+              - listitem [ref=e462]:
+                - link "CASARIO Stova Luxe Velvet-Suede फ़ैब्रिक 8 सीटर LHS L शेप सोफा सेट | 2 ओटोमन और सेंटर टेबल के साथ | आरामदायक और विशाल..." [ref=e464] [cursor=pointer]:
+                  - /url: /-/hi/CASARIO-Velvet-Suede-%E0%A4%AB%E0%A4%BC%E0%A5%88%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%95-%E0%A4%86%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%A6%E0%A4%BE%E0%A4%AF%E0%A4%95-%E0%A4%B2%E0%A4%BF%E0%A4%B5%E0%A4%BF%E0%A4%82%E0%A4%97/dp/B0GLQQS9VP/?_encoding=UTF8&pd_rd_w=UkLmi&content-id=amzn1.sym.f5d119fd-0c8c-4242-9dd8-ae1e6a659a98&pf_rd_p=f5d119fd-0c8c-4242-9dd8-ae1e6a659a98&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "CASARIO Stova Luxe Velvet-Suede फ़ैब्रिक 8 सीटर LHS L शेप सोफा सेट | 2 ओटोमन और सेंटर टेबल के साथ | आरामदायक और विशाल..." [ref=e465]
+              - listitem [ref=e466]:
+                - link "FURNEASER Jiva इंजीनियर्ड वुड वॉल माउंट TV यूनिट/TV स्टैंड/TV कैबिनेट/TV एंटरटेनमेंट यूनिट/सेट टॉप बॉक्स स्टैंड (55 इंच..." [ref=e468] [cursor=pointer]:
+                  - /url: /-/hi/FURNEASER-%E0%A4%87%E0%A4%82%E0%A4%9C%E0%A5%80%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%B0%E0%A5%8D%E0%A4%A1-%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%88%E0%A4%82%E0%A4%A1-%E0%A4%95%E0%A5%88%E0%A4%AC%E0%A4%BF%E0%A4%A8%E0%A5%87%E0%A4%9F-%E0%A4%8F%E0%A4%82%E0%A4%9F%E0%A4%B0%E0%A4%9F%E0%A5%87%E0%A4%A8%E0%A4%AE%E0%A5%87%E0%A4%82%E0%A4%9F/dp/B0F9TM5T6Q/?_encoding=UTF8&pd_rd_w=UkLmi&content-id=amzn1.sym.f5d119fd-0c8c-4242-9dd8-ae1e6a659a98&pf_rd_p=f5d119fd-0c8c-4242-9dd8-ae1e6a659a98&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "FURNEASER Jiva इंजीनियर्ड वुड वॉल माउंट TV यूनिट/TV स्टैंड/TV कैबिनेट/TV एंटरटेनमेंट यूनिट/सेट टॉप बॉक्स स्टैंड (55 इंच..." [ref=e469]
+              - listitem [ref=e470]:
+                - 'link "Biggie Bean Bag बीन्स के साथ चेयर भरा हुआ 4XL बीन बैग सोफा फ़्री कुशन और फुटरेस्ट के साथ - ऑफिशियल: पफ्लक्स कॉम्बो..." [ref=e472] [cursor=pointer]':
+                  - /url: /-/hi/Biggie-Bean-Bag-%E0%A4%AC%E0%A5%80%E0%A4%A8%E0%A5%8D%E0%A4%B8-%E0%A4%AB%E0%A5%81%E0%A4%9F%E0%A4%B0%E0%A5%87%E0%A4%B8%E0%A5%8D%E0%A4%9F/dp/B0CR487W6J/?_encoding=UTF8&pd_rd_w=UkLmi&content-id=amzn1.sym.f5d119fd-0c8c-4242-9dd8-ae1e6a659a98&pf_rd_p=f5d119fd-0c8c-4242-9dd8-ae1e6a659a98&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - 'img "Biggie Bean Bag बीन्स के साथ चेयर भरा हुआ 4XL बीन बैग सोफा फ़्री कुशन और फुटरेस्ट के साथ - ऑफिशियल: पफ्लक्स कॉम्बो..." [ref=e473]'
+              - listitem [ref=e474]:
+                - link "Ikea स्टाइलिश और मेटल फ़ोल्ड करने योग्य, आसान कैरी चेयर (काला)" [ref=e476] [cursor=pointer]:
+                  - /url: /-/hi/Ikea-%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A4%BE%E0%A4%87%E0%A4%B2%E0%A4%BF%E0%A4%B6-%E0%A4%AE%E0%A5%87%E0%A4%9F%E0%A4%B2-%E0%A4%AB%E0%A4%BC%E0%A5%8B%E0%A4%B2%E0%A5%8D%E0%A4%A1-%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A5%8D%E0%A4%AF/dp/B0BBMVG41B/?_encoding=UTF8&pd_rd_w=UkLmi&content-id=amzn1.sym.f5d119fd-0c8c-4242-9dd8-ae1e6a659a98&pf_rd_p=f5d119fd-0c8c-4242-9dd8-ae1e6a659a98&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "Ikea स्टाइलिश और मेटल फ़ोल्ड करने योग्य, आसान कैरी चेयर (काला)" [ref=e477]
+              - listitem [ref=e478]:
+                - link "FURNEASER Medina Bookshelf किताबों के लिए, मल्टीपर्पस बुककेस, लकड़ी का मॉडर्न बुक डिस्प्ले रैक, घर, स्टडी रूम और ऑफिस के..." [ref=e480] [cursor=pointer]:
+                  - /url: /-/hi/FURNEASER-Bookshelf-%E0%A4%AE%E0%A4%B2%E0%A5%8D%E0%A4%9F%E0%A5%80%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%AA%E0%A4%B8-%E0%A4%A1%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%AA%E0%A5%8D%E0%A4%B2%E0%A5%87-%E0%A4%8F%E0%A4%95%E0%A5%8D%E0%A4%B8%E0%A5%8B%E0%A4%9F%E0%A4%BF%E0%A4%95/dp/B0F6NS3DQ3/?_encoding=UTF8&pd_rd_w=UkLmi&content-id=amzn1.sym.f5d119fd-0c8c-4242-9dd8-ae1e6a659a98&pf_rd_p=f5d119fd-0c8c-4242-9dd8-ae1e6a659a98&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "FURNEASER Medina Bookshelf किताबों के लिए, मल्टीपर्पस बुककेस, लकड़ी का मॉडर्न बुक डिस्प्ले रैक, घर, स्टडी रूम और ऑफिस के..." [ref=e481]
+              - listitem [ref=e482]:
+                - link "UberLyfe 8 Inches फ़ोल्ड करने योग्य सोफा कम बेड - फ़ोम ट्राई-फोल्ड गेस्ट सोफा कम बेड वॉशेबल कवर के साथ (70 x 72 x 8 Inches)" [ref=e484] [cursor=pointer]:
+                  - /url: /-/hi/UberLyfe-Inches-%E0%A4%AB%E0%A4%BC%E0%A5%8B%E0%A4%B2%E0%A5%8D%E0%A4%A1-%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87-%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A5%8D%E0%A4%AF/dp/B07YNQZ3M8/?_encoding=UTF8&pd_rd_w=UkLmi&content-id=amzn1.sym.f5d119fd-0c8c-4242-9dd8-ae1e6a659a98&pf_rd_p=f5d119fd-0c8c-4242-9dd8-ae1e6a659a98&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "UberLyfe 8 Inches फ़ोल्ड करने योग्य सोफा कम बेड - फ़ोम ट्राई-फोल्ड गेस्ट सोफा कम बेड वॉशेबल कवर के साथ (70 x 72 x 8 Inches)" [ref=e485]
+              - listitem [ref=e486]:
+                - 'link "Ikea Adde चेयर पैक (2, काला) (लेग फ्रेम/क्रॉस रेल: स्टील, एपॉक्सी/पॉलिएस्टर पाउडर कोटिंग सीट/बैकरेस्ट: पॉलीप्रोपाइलीन..." [ref=e488] [cursor=pointer]':
+                  - /url: /-/hi/Ikea-Adde-%E0%A4%9A%E0%A5%87%E0%A4%AF%E0%A4%B0-%E0%A4%AB%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%AE-%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A5%89%E0%A4%B8/dp/B0943967P8/?_encoding=UTF8&pd_rd_w=UkLmi&content-id=amzn1.sym.f5d119fd-0c8c-4242-9dd8-ae1e6a659a98&pf_rd_p=f5d119fd-0c8c-4242-9dd8-ae1e6a659a98&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - 'img "Ikea Adde चेयर पैक (2, काला) (लेग फ्रेम/क्रॉस रेल: स्टील, एपॉक्सी/पॉलिएस्टर पाउडर कोटिंग सीट/बैकरेस्ट: पॉलीप्रोपाइलीन..." [ref=e489]'
+              - listitem [ref=e490]:
+                - link "Adorn India प्रीमियम चमक 3 सीटर | वेलवेट साबर फ़ैब्रिक | 3 साल की वारंटी | गोल्डन लेग्स और स्ट्राइप्ड पैटर्न कुशन के साथ..." [ref=e492] [cursor=pointer]:
+                  - /url: /-/hi/Adorn-India-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AE%E0%A4%BF%E0%A4%AF%E0%A4%AE-%E0%A4%AB%E0%A4%BC%E0%A5%88%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%95-%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%87%E0%A4%AA%E0%A5%8D%E0%A4%A1/dp/B0DZHJKFVQ/?_encoding=UTF8&pd_rd_w=UkLmi&content-id=amzn1.sym.f5d119fd-0c8c-4242-9dd8-ae1e6a659a98&pf_rd_p=f5d119fd-0c8c-4242-9dd8-ae1e6a659a98&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "Adorn India प्रीमियम चमक 3 सीटर | वेलवेट साबर फ़ैब्रिक | 3 साल की वारंटी | गोल्डन लेग्स और स्ट्राइप्ड पैटर्न कुशन के साथ..." [ref=e493]
+              - listitem [ref=e494]:
+                - link "BURLINGTONHANDIGIFT लकड़ी के तह कक्ष डिवाइडर | लिविंग रूम, घर कार्यालय और पूजा कक्ष के लिए प्रीमियम स्टाइलिश विभाजन..." [ref=e496] [cursor=pointer]:
+                  - /url: /-/hi/BURLINGTONHANDIGIFT-%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B2%E0%A4%AF-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AE%E0%A4%BF%E0%A4%AF%E0%A4%AE-%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A4%BE%E0%A4%87%E0%A4%B2%E0%A4%BF%E0%A4%B6-%E0%A4%B8%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%9A%E0%A4%BF%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%A3/dp/B0GF89XV5H/?_encoding=UTF8&pd_rd_w=UkLmi&content-id=amzn1.sym.f5d119fd-0c8c-4242-9dd8-ae1e6a659a98&pf_rd_p=f5d119fd-0c8c-4242-9dd8-ae1e6a659a98&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "BURLINGTONHANDIGIFT लकड़ी के तह कक्ष डिवाइडर | लिविंग रूम, घर कार्यालय और पूजा कक्ष के लिए प्रीमियम स्टाइलिश विभाजन..." [ref=e497]
+            - link [ref=e498] [cursor=pointer]:
+              - /url: "#"
+            - link [ref=e500] [cursor=pointer]:
+              - /url: "#"
+        - separator [ref=e504]
+        - generic [ref=e507]:
+          - heading "कपड़े और एक्सेसरीज़ में सर्वाधिक बिकने वाले" [level=2] [ref=e509]
+          - list [ref=e512]:
+            - listitem [ref=e513]:
+              - link "KLOSIA महिलाओं के लिए रेयॉन प्रिंटेड अनारकली कुर्ता और पैंट दुपट्टे के सेट के साथ" [ref=e515] [cursor=pointer]:
+                - /url: /-/hi/KLOSIA-%E0%A4%AE%E0%A4%B9%E0%A4%BF%E0%A4%B2%E0%A4%BE%E0%A4%93%E0%A4%82-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%82%E0%A4%9F%E0%A5%87%E0%A4%A1-%E0%A4%85%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%95%E0%A4%B2%E0%A5%80-%E0%A4%A6%E0%A5%81%E0%A4%AA%E0%A4%9F%E0%A5%8D%E0%A4%9F%E0%A5%87/dp/B0FDW55HNT/?_encoding=UTF8&pd_rd_w=0ewLH&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1571271031
+                - img "KLOSIA महिलाओं के लिए रेयॉन प्रिंटेड अनारकली कुर्ता और पैंट दुपट्टे के सेट के साथ" [ref=e516]
+            - listitem [ref=e517]:
+              - link "SWAGR 12 पेयर स्पोर्ट्स कॉटन एंकल लेंथ सॉक्स पुरुषों के लिए, 12 का पैक. असॉर्टेड, बहुरंग, फ़्री साइज़" [ref=e519] [cursor=pointer]:
+                - /url: /-/hi/SWAGR-%E0%A4%B8%E0%A5%8D%E0%A4%AA%E0%A5%8B%E0%A4%B0%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B8-%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%B7%E0%A5%8B%E0%A4%82-%E0%A4%85%E0%A4%B8%E0%A5%89%E0%A4%B0%E0%A5%8D%E0%A4%9F%E0%A5%87%E0%A4%A1-%E0%A4%AC%E0%A4%B9%E0%A5%81%E0%A4%B0%E0%A4%82%E0%A4%97/dp/B0DGX12XXV/?_encoding=UTF8&pd_rd_w=0ewLH&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1571271031
+                - img "SWAGR 12 पेयर स्पोर्ट्स कॉटन एंकल लेंथ सॉक्स पुरुषों के लिए, 12 का पैक. असॉर्टेड, बहुरंग, फ़्री साइज़" [ref=e520]
+            - listitem [ref=e521]:
+              - link "Amazon Brand - Symbol पुरुषों की कॉटन रिच सॉलिड पोलो टीशर्ट | कॉलर टी-शर्ट | हाफ स्लीव | प्लेन-रेगुलर फिट (प्लस साइज़..." [ref=e523] [cursor=pointer]:
+                - /url: /-/hi/Amazon-%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%82%E0%A4%A1-Symbol-%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%B7%E0%A5%8B%E0%A4%82-%E0%A4%B0%E0%A5%87%E0%A4%97%E0%A5%81%E0%A4%B2%E0%A4%B0/dp/B07MZM26XG/?_encoding=UTF8&pd_rd_w=0ewLH&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1571271031
+                - img "Amazon Brand - Symbol पुरुषों की कॉटन रिच सॉलिड पोलो टीशर्ट | कॉलर टी-शर्ट | हाफ स्लीव | प्लेन-रेगुलर फिट (प्लस साइज़..." [ref=e524]
+            - listitem [ref=e525]:
+              - link "Allen Solly Men’s Polo T Shirt | Comfortable Rich Cotton Blend, Band Collar, Regular Fit | Stylish & Premium All Day Wear" [ref=e527] [cursor=pointer]:
+                - /url: /-/hi/Allen-Solly-%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%B7%E0%A5%8B%E0%A4%82-%E0%A4%AA%E0%A5%8B%E0%A4%B2%E0%A5%8B-%E0%A4%AC%E0%A5%8D%E0%A4%B2%E0%A5%88%E0%A4%95/dp/B06Y2FG6R7/?_encoding=UTF8&pd_rd_w=0ewLH&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1571271031
+                - img "Allen Solly Men’s Polo T Shirt | Comfortable Rich Cotton Blend, Band Collar, Regular Fit | Stylish & Premium All Day Wear" [ref=e528]
+            - listitem [ref=e529]:
+              - link "Van Heusen Men's Cotton Solid Regular Fit Collar Polo T-Shirt" [ref=e531] [cursor=pointer]:
+                - /url: /-/hi/Van-Heusen-%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%B7%E0%A5%8B%E0%A4%82-%E0%A4%B8%E0%A5%89%E0%A4%B2%E0%A4%BF%E0%A4%A1-%E0%A4%B0%E0%A5%87%E0%A4%97%E0%A5%81%E0%A4%B2%E0%A4%B0/dp/B076CNJ1YN/?_encoding=UTF8&pd_rd_w=0ewLH&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1571271031
+                - img "Van Heusen Men's Cotton Solid Regular Fit Collar Polo T-Shirt" [ref=e532]
+            - listitem [ref=e533]:
+              - link "Boldfit हाथ आस्तीन यूवी संरक्षण हाथ आस्तीन अंगूठे यूनिसेक्स के साथ, काला, फ़्री" [ref=e535] [cursor=pointer]:
+                - /url: /-/hi/Boldfit-%E0%A4%86%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%80%E0%A4%A8-%E0%A4%B8%E0%A4%82%E0%A4%B0%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A3-%E0%A4%85%E0%A4%82%E0%A4%97%E0%A5%82%E0%A4%A0%E0%A5%87-%E0%A4%AF%E0%A5%82%E0%A4%A8%E0%A4%BF%E0%A4%B8%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%B8/dp/B0CNKNMSBL/?_encoding=UTF8&pd_rd_w=0ewLH&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1571271031
+                - img "Boldfit हाथ आस्तीन यूवी संरक्षण हाथ आस्तीन अंगूठे यूनिसेक्स के साथ, काला, फ़्री" [ref=e536]
+            - listitem [ref=e537]:
+              - link "Jockey पुरुषों के लिए कॉटन वेस्ट 8820(असॉर्टेड 3 का पैक)" [ref=e539] [cursor=pointer]:
+                - /url: /-/hi/Jockey-%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%B7%E0%A5%8B%E0%A4%82-%E0%A4%86%E0%A4%A7%E0%A5%81%E0%A4%A8%E0%A4%BF%E0%A4%95-%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%BE%E0%A4%B8%E0%A4%BF%E0%A4%95-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%82%E0%A4%9F/dp/B00W04OTYM/?_encoding=UTF8&pd_rd_w=0ewLH&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1571271031
+                - img "Jockey पुरुषों के लिए कॉटन वेस्ट 8820(असॉर्टेड 3 का पैक)" [ref=e540]
+            - listitem [ref=e541]:
+              - link "ANNI Designer प्योर कॉटन एम्ब्रॉयडरी किया हुआ कुर्ता सेट महिलाओं के लिए | पैंट और दुपट्टे के साथ रस्ट ऑरेंज (नारंगी)..." [ref=e543] [cursor=pointer]:
+                - /url: /-/hi/ANNI-Designer-%E0%A4%8F%E0%A4%AE%E0%A5%8D%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A5%89%E0%A4%AF%E0%A4%A1%E0%A4%B0%E0%A5%80-%E0%A4%AE%E0%A4%B9%E0%A4%BF%E0%A4%B2%E0%A4%BE%E0%A4%93%E0%A4%82-%E0%A4%A6%E0%A5%81%E0%A4%AA%E0%A4%9F%E0%A5%8D%E0%A4%9F%E0%A5%87/dp/B0FTX3WDH8/?_encoding=UTF8&pd_rd_w=0ewLH&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1571271031
+                - img "ANNI Designer प्योर कॉटन एम्ब्रॉयडरी किया हुआ कुर्ता सेट महिलाओं के लिए | पैंट और दुपट्टे के साथ रस्ट ऑरेंज (नारंगी)..." [ref=e544]
+            - listitem [ref=e545]:
+              - link "KLOSIA महिलाओं के लिए एम्ब्रॉयडरी सॉलिड अनारकली कुर्ता और पैंट सेट दुपट्टे के साथ" [ref=e547] [cursor=pointer]:
+                - /url: /-/hi/KLOSIA-%E0%A4%AE%E0%A4%B9%E0%A4%BF%E0%A4%B2%E0%A4%BE%E0%A4%93%E0%A4%82-%E0%A4%8F%E0%A4%AE%E0%A5%8D%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A5%89%E0%A4%AF%E0%A4%A1%E0%A4%B0%E0%A5%80-%E0%A4%85%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%95%E0%A4%B2%E0%A5%80-%E0%A4%A6%E0%A5%81%E0%A4%AA%E0%A4%9F%E0%A5%8D%E0%A4%9F%E0%A5%87/dp/B0FMYKFFQ4/?_encoding=UTF8&pd_rd_w=0ewLH&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1571271031
+                - img "KLOSIA महिलाओं के लिए एम्ब्रॉयडरी सॉलिड अनारकली कुर्ता और पैंट सेट दुपट्टे के साथ" [ref=e548]
+            - listitem [ref=e549]:
+              - link "PARTHVI महिलाओं के लिए प्योर कॉटन प्रिंटेड स्ट्रेट कुर्ता सेट पलाज़ो पैंट और दुपट्टे के साथ- एथनिक वियर, हरा" [ref=e551] [cursor=pointer]:
+                - /url: /-/hi/PARTHVI-%E0%A4%AE%E0%A4%B9%E0%A4%BF%E0%A4%B2%E0%A4%BE%E0%A4%93%E0%A4%82-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%82%E0%A4%9F%E0%A5%87%E0%A4%A1-%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%9F-%E0%A4%A6%E0%A5%81%E0%A4%AA%E0%A4%9F%E0%A5%8D%E0%A4%9F%E0%A5%87/dp/B0FVSFPD6N/?_encoding=UTF8&pd_rd_w=0ewLH&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1571271031
+                - img "PARTHVI महिलाओं के लिए प्योर कॉटन प्रिंटेड स्ट्रेट कुर्ता सेट पलाज़ो पैंट और दुपट्टे के साथ- एथनिक वियर, हरा" [ref=e552]
+            - listitem [ref=e553]:
+              - link "ANNI Designer महिलाओं के लिए रेयॉन विस्कोस स्ट्रेट प्रिंटेड एम्ब्रॉयडरी कुर्ता पैंट और दुपट्टे के साथ | महिलाओं के लिए..." [ref=e555] [cursor=pointer]:
+                - /url: /-/hi/ANNI-Designer-%E0%A4%AE%E0%A4%B9%E0%A4%BF%E0%A4%B2%E0%A4%BE%E0%A4%93%E0%A4%82-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%82%E0%A4%9F%E0%A5%87%E0%A4%A1-%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%A1%E0%A4%BF%E0%A4%B6%E0%A4%A8%E0%A4%B2/dp/B0G524ZZ58/?_encoding=UTF8&pd_rd_w=0ewLH&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1571271031
+                - img "ANNI Designer महिलाओं के लिए रेयॉन विस्कोस स्ट्रेट प्रिंटेड एम्ब्रॉयडरी कुर्ता पैंट और दुपट्टे के साथ | महिलाओं के लिए..." [ref=e556]
+            - listitem [ref=e557]:
+              - link "Lux Cozi पुरुषों के लिए सफ़ेद गोल नेक स्लीवलेस कॉटन रेगुलर फिट वेस्ट (3 का पैक)" [ref=e559] [cursor=pointer]:
+                - /url: /-/hi/Lux-Cozi-%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%B7%E0%A5%8B%E0%A4%82-%E0%A4%B5%E0%A5%87%E0%A4%B8%E0%A5%8D%E0%A4%9F-%E0%A4%B8%E0%A4%AB%E0%A4%BC%E0%A5%87%E0%A4%A6/dp/B071KKRY5N/?_encoding=UTF8&pd_rd_w=0ewLH&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1571271031
+                - img "Lux Cozi पुरुषों के लिए सफ़ेद गोल नेक स्लीवलेस कॉटन रेगुलर फिट वेस्ट (3 का पैक)" [ref=e560]
+            - listitem [ref=e561]:
+              - link "GoSriKi महिलाओं के लिए रेयॉन विस्कोस प्रिंटेड स्ट्रेट कुर्ता पैंट और दुपट्टे के साथ | महिलाओं के लिए 3 पीस एथनिक कुर्ता..." [ref=e563] [cursor=pointer]:
+                - /url: /-/hi/GoSriKi-%E0%A4%AE%E0%A4%B9%E0%A4%BF%E0%A4%B2%E0%A4%BE%E0%A4%93%E0%A4%82-%E0%A4%B5%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%8B%E0%A4%B8-%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%9F-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%82%E0%A4%9F%E0%A5%87%E0%A4%A1/dp/B0F8ZWPQPT/?_encoding=UTF8&pd_rd_w=0ewLH&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1571271031
+                - img "GoSriKi महिलाओं के लिए रेयॉन विस्कोस प्रिंटेड स्ट्रेट कुर्ता पैंट और दुपट्टे के साथ | महिलाओं के लिए 3 पीस एथनिक कुर्ता..." [ref=e564]
+            - listitem [ref=e565]:
+              - link "Toonyport लड़कों के समर टी-शर्ट और शॉर्ट्स कॉम्बो सेट के 3 पैक (मल्टीकलर)" [ref=e567] [cursor=pointer]:
+                - /url: /-/hi/Toonyport-%E0%A4%9F%E0%A5%80-%E0%A4%B6%E0%A4%B0%E0%A5%8D%E0%A4%9F-%E0%A4%B6%E0%A5%89%E0%A4%B0%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B8-%E0%A4%AE%E0%A4%B2%E0%A5%8D%E0%A4%9F%E0%A5%80%E0%A4%95%E0%A4%B2%E0%A4%B0-%E0%A4%AC%E0%A4%B9%E0%A5%81%E0%A4%B0%E0%A4%82%E0%A4%97%E0%A5%80/dp/B0D8TMC378/?_encoding=UTF8&pd_rd_w=0ewLH&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1571271031
+                - img "Toonyport लड़कों के समर टी-शर्ट और शॉर्ट्स कॉम्बो सेट के 3 पैक (मल्टीकलर)" [ref=e568]
+            - listitem [ref=e569]:
+              - link "KOTTY पुरुषों के लिए रेगुलर फिट | स्टाइलिश लुक के साथ क्लासिक डिज़ाइन | दिन का आराम|माइड राइज़ स्ट्रैचेबल जीन्स" [ref=e571] [cursor=pointer]:
+                - /url: /-/hi/KOTTY-%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%B7%E0%A5%8B%E0%A4%82-%E0%A4%A1%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8%E0%A5%8D%E0%A4%A1-%E0%A4%AB%E0%A5%88%E0%A4%B6%E0%A4%A8%E0%A5%87%E0%A4%AC%E0%A4%B2-%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%A1%E0%A5%80/dp/B0DWK2B887/?_encoding=UTF8&pd_rd_w=0ewLH&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1571271031
+                - img "KOTTY पुरुषों के लिए रेगुलर फिट | स्टाइलिश लुक के साथ क्लासिक डिज़ाइन | दिन का आराम|माइड राइज़ स्ट्रैचेबल जीन्स" [ref=e572]
+            - listitem [ref=e573]:
+              - link "GoSriKi महिलाओं के लिए रेयॉन विस्कोस अनारकली प्रिंटेड कुर्ता पलाज़ो और दुपट्टे के साथ" [ref=e575] [cursor=pointer]:
+                - /url: /-/hi/GoSriKi-%E0%A4%AE%E0%A4%B9%E0%A4%BF%E0%A4%B2%E0%A4%BE%E0%A4%93%E0%A4%82-%E0%A4%B5%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%8B%E0%A4%B8-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%82%E0%A4%9F%E0%A5%87%E0%A4%A1-%E0%A4%85%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%95%E0%A4%B2%E0%A5%80/dp/B0DD79575R/?_encoding=UTF8&pd_rd_w=0ewLH&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1571271031
+                - img "GoSriKi महिलाओं के लिए रेयॉन विस्कोस अनारकली प्रिंटेड कुर्ता पलाज़ो और दुपट्टे के साथ" [ref=e576]
+            - listitem [ref=e577]:
+              - link "Louis Luxe महिलाओं के लिए कोरियाई नाइट ड्रेस || फुल पजामा सेट || कोरियाई नाइटसूट || महिलाओं के लिए नाइटवियर || गोल नेक..." [ref=e579] [cursor=pointer]:
+                - /url: /-/hi/%E0%A4%AE%E0%A4%B9%E0%A4%BF%E0%A4%B2%E0%A4%BE%E0%A4%93%E0%A4%82-%E0%A4%A8%E0%A4%BE%E0%A4%87%E0%A4%9F%E0%A4%B5%E0%A4%BF%E0%A4%AF%E0%A4%B0-%E0%A4%B2%E0%A4%BE%E0%A4%89%E0%A4%82%E0%A4%9C%E0%A4%B5%E0%A4%BF%E0%A4%AF%E0%A4%B0-%E0%A4%A8%E0%A4%BE%E0%A4%87%E0%A4%9F%E0%A4%A1%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8-ND-10/dp/B0FNWR7KX3/?_encoding=UTF8&pd_rd_w=0ewLH&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1571271031
+                - img "Louis Luxe महिलाओं के लिए कोरियाई नाइट ड्रेस || फुल पजामा सेट || कोरियाई नाइटसूट || महिलाओं के लिए नाइटवियर || गोल नेक..." [ref=e580]
+            - listitem [ref=e581]:
+              - link "ANNI DESIGNER Pure कॉटन मैरून कुर्ता पैंट सेट दुपट्टे के साथ महिलाओं के लिए | 3 पीस गोल्ड हैंड ब्लॉक प्रिंटेड सूट सेट |..." [ref=e583] [cursor=pointer]:
+                - /url: /-/hi/ANNI-DESIGNER-%E0%A4%A6%E0%A5%81%E0%A4%AA%E0%A4%9F%E0%A5%8D%E0%A4%9F%E0%A5%87-%E0%A4%AE%E0%A4%B9%E0%A4%BF%E0%A4%B2%E0%A4%BE%E0%A4%93%E0%A4%82-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%82%E0%A4%9F%E0%A5%87%E0%A4%A1/dp/B0F8ZR5LLB/?_encoding=UTF8&pd_rd_w=0ewLH&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1571271031
+                - img "ANNI DESIGNER Pure कॉटन मैरून कुर्ता पैंट सेट दुपट्टे के साथ महिलाओं के लिए | 3 पीस गोल्ड हैंड ब्लॉक प्रिंटेड सूट सेट |..." [ref=e584]
+            - listitem [ref=e585]:
+              - link "पुरुषों के लिए कॉटन बैगी ट्रैकपैंट | ओवरसाइज़्ड फिट स्ट्रीटवियर और जिम वियर | पुरुषों के लिए आरामदायक कैज़ुअल जॉगर" [ref=e587] [cursor=pointer]:
+                - /url: /-/hi/%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%B7%E0%A5%8B%E0%A4%82-%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%88%E0%A4%95%E0%A4%AA%E0%A5%88%E0%A4%82%E0%A4%9F-%E0%A4%93%E0%A4%B5%E0%A4%B0%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%9C%E0%A4%BC%E0%A5%8D%E0%A4%A1-%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%9F%E0%A4%B5%E0%A4%BF%E0%A4%AF%E0%A4%B0-%E0%A4%86%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%A6%E0%A4%BE%E0%A4%AF%E0%A4%95/dp/B0FVY7GNBN/?_encoding=UTF8&pd_rd_w=0ewLH&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1571271031
+                - img "पुरुषों के लिए कॉटन बैगी ट्रैकपैंट | ओवरसाइज़्ड फिट स्ट्रीटवियर और जिम वियर | पुरुषों के लिए आरामदायक कैज़ुअल जॉगर" [ref=e588]
+            - listitem [ref=e589]:
+              - link "SWAGR 12 पेयर सॉलिड कॉटन एंकल लेंथ सॉक्स पुरुषों के लिए, 12 का पैक. असॉर्टेड, बहुरंग, फ़्री साइज़" [ref=e591] [cursor=pointer]:
+                - /url: /-/hi/SWAGR-%E0%A4%B8%E0%A5%89%E0%A4%B2%E0%A4%BF%E0%A4%A1-%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%B7%E0%A5%8B%E0%A4%82-%E0%A4%85%E0%A4%B8%E0%A5%89%E0%A4%B0%E0%A5%8D%E0%A4%9F%E0%A5%87%E0%A4%A1-%E0%A4%AC%E0%A4%B9%E0%A5%81%E0%A4%B0%E0%A4%82%E0%A4%97/dp/B0DC14CYKR/?_encoding=UTF8&pd_rd_w=0ewLH&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1571271031
+                - img "SWAGR 12 पेयर सॉलिड कॉटन एंकल लेंथ सॉक्स पुरुषों के लिए, 12 का पैक. असॉर्टेड, बहुरंग, फ़्री साइज़" [ref=e592]
+            - listitem [ref=e593]:
+              - link "HELLCAT Boys Round Neck Printed Blended Cotton Tshirt -Combo Pack of 2 - Orange/Blue" [ref=e595] [cursor=pointer]:
+                - /url: /-/hi/HELLCAT-%E0%A4%B2%E0%A4%A1%E0%A4%BC%E0%A4%95%E0%A5%8B%E0%A4%82-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%82%E0%A4%9F%E0%A5%87%E0%A4%A1-%E0%A4%AC%E0%A5%8D%E0%A4%B2%E0%A5%87%E0%A4%82%E0%A4%A1%E0%A5%87%E0%A4%A1-%E0%A4%9F%E0%A5%80%E0%A4%B6%E0%A4%B0%E0%A5%8D%E0%A4%9F/dp/B0BXQ37P33/?_encoding=UTF8&pd_rd_w=0ewLH&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1571271031
+                - img "HELLCAT Boys Round Neck Printed Blended Cotton Tshirt -Combo Pack of 2 - Orange/Blue" [ref=e596]
+        - separator [ref=e598]
+        - generic [ref=e600]:
+          - heading "Customers’ Most-Loved Fashion for you" [level=2] [ref=e602]:
+            - generic [ref=e603]:
+              - generic [ref=e604]: Customers’ Most-Loved Fashion for you
+              - generic [ref=e605]: Customers’ Most-Loved Fashion for you
+          - generic [ref=e607]:
+            - link "XYXX पुरुषों के लिए Nova 100% कॉम्ब कॉटन रेगुलर फिट पोलो टी-शर्ट, इंडियन ब्लू, XL" [ref=e609] [cursor=pointer]:
+              - /url: /-/hi/XYXX-%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%B7%E0%A5%8B%E0%A4%82-%E0%A4%B0%E0%A5%87%E0%A4%97%E0%A5%81%E0%A4%B2%E0%A4%B0-%E0%A4%9F%E0%A5%80-%E0%A4%B6%E0%A4%B0%E0%A5%8D%E0%A4%9F-%E0%A4%87%E0%A4%82%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A4%A8/dp/B0CBBB5843/?_encoding=UTF8&pd_rd_w=KDSoY&content-id=amzn1.sym.de84ee3f-a07f-47cd-ac44-50f5d6cbb587&pf_rd_p=de84ee3f-a07f-47cd-ac44-50f5d6cbb587&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_a2i_gw_cml
+              - img "XYXX पुरुषों के लिए Nova 100% कॉम्ब कॉटन रेगुलर फिट पोलो टी-शर्ट, इंडियन ब्लू, XL" [ref=e611]
+            - link "Skechers महिला शिखर सम्मेलन स्नीकर, नौसेना/मल्टी, 3 यूके (6 यूएस)" [ref=e613] [cursor=pointer]:
+              - /url: /-/hi/Skechers-%E0%A4%AE%E0%A4%B9%E0%A4%BF%E0%A4%B2%E0%A4%BE-%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AE%E0%A5%87%E0%A4%B2%E0%A4%A8-%E0%A4%B8%E0%A5%8D%E0%A4%A8%E0%A5%80%E0%A4%95%E0%A4%B0-%E0%A4%A8%E0%A5%8C%E0%A4%B8%E0%A5%87%E0%A4%A8%E0%A4%BE/dp/B0CBVN2SCS/?_encoding=UTF8&pd_rd_w=KDSoY&content-id=amzn1.sym.de84ee3f-a07f-47cd-ac44-50f5d6cbb587&pf_rd_p=de84ee3f-a07f-47cd-ac44-50f5d6cbb587&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_a2i_gw_cml
+              - img "Skechers महिला शिखर सम्मेलन स्नीकर, नौसेना/मल्टी, 3 यूके (6 यूएस)" [ref=e615]
+            - link "Jockey AW88 महिलाओं के लिए सुपर कॉम्ब कॉटन रिच रिलैक्स फिट सॉलिड कर्व्ड हेम स्टाइल हाफ स्लीव टी-शर्ट, सफ़ेद, XL" [ref=e617] [cursor=pointer]:
+              - /url: /-/hi/Jockey-AW88-%E0%A4%AE%E0%A4%B9%E0%A4%BF%E0%A4%B2%E0%A4%BE%E0%A4%93%E0%A4%82-%E0%A4%B0%E0%A4%BF%E0%A4%B2%E0%A5%88%E0%A4%95%E0%A5%8D%E0%A4%B8-%E0%A4%9F%E0%A5%80-%E0%A4%B6%E0%A4%B0%E0%A5%8D%E0%A4%9F/dp/B09MFMVVK5/?_encoding=UTF8&pd_rd_w=KDSoY&content-id=amzn1.sym.de84ee3f-a07f-47cd-ac44-50f5d6cbb587&pf_rd_p=de84ee3f-a07f-47cd-ac44-50f5d6cbb587&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_a2i_gw_cml
+              - img "Jockey AW88 महिलाओं के लिए सुपर कॉम्ब कॉटन रिच रिलैक्स फिट सॉलिड कर्व्ड हेम स्टाइल हाफ स्लीव टी-शर्ट, सफ़ेद, XL" [ref=e619]
+            - link "Skechers पुरुषों के शिखर सम्मेलन - ब्रिस्बेन आरामदायक जूता, काला" [ref=e621] [cursor=pointer]:
+              - /url: /-/hi/Skechers-%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%B7%E0%A5%8B%E0%A4%82-%E0%A4%B6%E0%A4%BF%E0%A4%96%E0%A4%B0-%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AE%E0%A5%87%E0%A4%B2%E0%A4%A8-%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%AC%E0%A5%87%E0%A4%A8/dp/B09XXPS6MB/?_encoding=UTF8&pd_rd_w=KDSoY&content-id=amzn1.sym.de84ee3f-a07f-47cd-ac44-50f5d6cbb587&pf_rd_p=de84ee3f-a07f-47cd-ac44-50f5d6cbb587&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_a2i_gw_cml
+              - img "Skechers पुरुषों के शिखर सम्मेलन - ब्रिस्बेन आरामदायक जूता, काला" [ref=e623]
+          - link "Customers’ Most-Loved Fashion for you - Explore more" [ref=e625] [cursor=pointer]:
+            - /url: /-/hi/s/?_encoding=UTF8&node=50916365031&pd_rd_w=KDSoY&content-id=amzn1.sym.de84ee3f-a07f-47cd-ac44-50f5d6cbb587&pf_rd_p=de84ee3f-a07f-47cd-ac44-50f5d6cbb587&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_a2i_gw_cml
+            - generic [ref=e626]:
+              - generic [ref=e627]: Explore more
+              - generic [ref=e628]: Explore more
+        - generic [ref=e630]:
+          - heading "कंप्यूटर और एक्सेसरी में सर्वाधिक बिकने वाले" [level=2] [ref=e632]:
+            - generic [ref=e633]:
+              - generic [ref=e634]: कंप्यूटर और एक्सेसरी में सर्वाधिक बिकने वाले
+              - generic [ref=e635]: कंप्यूटर और एक्सेसरी में सर्वाधिक बिकने वाले
+          - generic [ref=e637]:
+            - link "Ambrane अटूट 60W / 3A फास्ट चार्जिंग 1.5m ब्रेडेड टाइप C केबल स्मार्टफोन, टैबलेट, लैपटॉप और अन्य टाइप C डिवाइस, PD टेक्नोलॉजी, 480Mbps डेटा सिंक, क्विक चार्ज 3.0 (RCT15A, काला)" [ref=e639] [cursor=pointer]:
+              - /url: /-/hi/Ambrane-%E0%A4%9A%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%9C%E0%A4%BF%E0%A4%82%E0%A4%97-%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%A1%E0%A5%87%E0%A4%A1-%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%9F%E0%A4%AB%E0%A5%8B%E0%A4%A8-%E0%A4%9F%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%A8%E0%A5%8B%E0%A4%B2%E0%A5%89%E0%A4%9C%E0%A5%80/dp/B098NS6PVG/?_encoding=UTF8&pd_rd_w=FsJTh&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_976392031
+              - img "Ambrane अटूट 60W / 3A फास्ट चार्जिंग 1.5m ब्रेडेड टाइप C केबल स्मार्टफोन, टैबलेट, लैपटॉप और अन्य टाइप C डिवाइस, PD टेक्नोलॉजी, 480Mbps डेटा सिंक, क्विक चार्ज 3.0 (RCT15A, काला)" [ref=e641]
+            - link "Safari Omega Pro 35L लैपटॉप बैकपैक रेनकोट के साथ, 3 कम्पार्टमेंट, बोतल होल्डर, ऑर्गनाइज़र, लड़कों और लड़कियों के लिए स्कूल बैग, महिलाओं और पुरुषों के लिए कॉलेज बैग, ऑफिस बैग, ट्रैवल बैग, काला, L" [ref=e643] [cursor=pointer]:
+              - /url: /-/hi/Safari-%E0%A4%95%E0%A4%AE%E0%A5%8D%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%9F%E0%A4%AE%E0%A5%87%E0%A4%82%E0%A4%9F-%E0%A4%91%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A4%A8%E0%A4%BE%E0%A4%87%E0%A4%9C%E0%A4%BC%E0%A4%B0-%E0%A4%B2%E0%A4%A1%E0%A4%BC%E0%A4%95%E0%A4%BF%E0%A4%AF%E0%A5%8B%E0%A4%82-%E0%A4%AE%E0%A4%B9%E0%A4%BF%E0%A4%B2%E0%A4%BE%E0%A4%93%E0%A4%82/dp/B097JJ2CK6/?_encoding=UTF8&pd_rd_w=FsJTh&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_976392031
+              - img "Safari Omega Pro 35L लैपटॉप बैकपैक रेनकोट के साथ, 3 कम्पार्टमेंट, बोतल होल्डर, ऑर्गनाइज़र, लड़कों और लड़कियों के लिए स्कूल बैग, महिलाओं और पुरुषों के लिए कॉलेज बैग, ऑफिस बैग, ट्रैवल बैग, काला, L" [ref=e645]
+            - link "ZEBRONICS Blanc स्लिम वायरलेस माउस रिचार्जेबल बैटरी के साथ, BT + 2.4GHz, 4 बटन, 800/1200/1600 DPI, साइलेंट ऑपरेशन, मल्टीकलर LED लाइट" [ref=e647] [cursor=pointer]:
+              - /url: /-/hi/ZEBRONICS-%E0%A4%B5%E0%A4%BE%E0%A4%AF%E0%A4%B0%E0%A4%B2%E0%A5%87%E0%A4%B8-%E0%A4%B0%E0%A4%BF%E0%A4%9A%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%9C%E0%A5%87%E0%A4%AC%E0%A4%B2-%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%B2%E0%A5%87%E0%A4%82%E0%A4%9F-%E0%A4%AE%E0%A4%B2%E0%A5%8D%E0%A4%9F%E0%A5%80%E0%A4%95%E0%A4%B2%E0%A4%B0/dp/B0CQRNWJM2/?_encoding=UTF8&pd_rd_w=FsJTh&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_976392031
+              - img "ZEBRONICS Blanc स्लिम वायरलेस माउस रिचार्जेबल बैटरी के साथ, BT + 2.4GHz, 4 बटन, 800/1200/1600 DPI, साइलेंट ऑपरेशन, मल्टीकलर LED लाइट" [ref=e649]
+            - link "Dyazo 6 एंगल एडजस्टेबल एल्युमीनियम एर्गोनोमिक फ़ोल्ड करने योग्य पोर्टेबल टेबलटॉप लैपटॉप/डेस्कटॉप रिसर स्टैंड होल्डर MacBook, HP, Dell, Lenovo और अन्य सभी नोटबुक (सिल्वर) के लिए इस्तेमाल होने वाला" [ref=e651] [cursor=pointer]:
+              - /url: /-/hi/Dyazo-%E0%A4%8F%E0%A4%A1%E0%A4%9C%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%87%E0%A4%AC%E0%A4%B2-%E0%A4%8F%E0%A4%B2%E0%A5%8D%E0%A4%AF%E0%A5%81%E0%A4%AE%E0%A5%80%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%AE-%E0%A4%8F%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A5%8B%E0%A4%A8%E0%A5%8B%E0%A4%AE%E0%A4%BF%E0%A4%95-%E0%A4%AA%E0%A5%8B%E0%A4%B0%E0%A5%8D%E0%A4%9F%E0%A5%87%E0%A4%AC%E0%A4%B2/dp/B08LHTJTBB/?_encoding=UTF8&pd_rd_w=FsJTh&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_976392031
+              - img "Dyazo 6 एंगल एडजस्टेबल एल्युमीनियम एर्गोनोमिक फ़ोल्ड करने योग्य पोर्टेबल टेबलटॉप लैपटॉप/डेस्कटॉप रिसर स्टैंड होल्डर MacBook, HP, Dell, Lenovo और अन्य सभी नोटबुक (सिल्वर) के लिए इस्तेमाल होने वाला" [ref=e653]
+        - generic [ref=e655]:
+          - heading "₹99 से शुरू| पर्सनल सेफ्टी सप्लाई" [level=2] [ref=e657]
+          - link "Mask & sanitizer" [ref=e659] [cursor=pointer]:
+            - /url: /-/hi/l/21433333031/?_encoding=UTF8&pd_rd_w=C40O3&content-id=amzn1.sym.17fed8a5-b8bb-4e15-a12b-e106e196f101&pf_rd_p=17fed8a5-b8bb-4e15-a12b-e106e196f101&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_unk
+            - img "Mask & sanitizer" [ref=e661]
+          - link "₹99 से शुरू| पर्सनल सेफ्टी सप्लाई - सभी देखें" [ref=e663] [cursor=pointer]:
+            - /url: /-/hi/s/?_encoding=UTF8&srs=21433333031&rh=i%3Aspecialty-aps&ie=UTF8&pd_rd_w=C40O3&content-id=amzn1.sym.17fed8a5-b8bb-4e15-a12b-e106e196f101&pf_rd_p=17fed8a5-b8bb-4e15-a12b-e106e196f101&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_unk
+            - generic [ref=e664]:
+              - generic [ref=e665]: सभी देखें
+              - generic [ref=e666]: सभी देखें
+        - generic [ref=e668]:
+          - heading "न्यूनतम 35% छूट | महिलाओं द्वारा संचालित ब्रांडों से चुनिंदा उत्पाद" [level=2] [ref=e670]:
+            - generic [ref=e671]:
+              - generic [ref=e672]: न्यूनतम 35% छूट | महिलाओं द्वारा संचालित ब्रांडों से चुनिंदा उत्पाद
+              - generic [ref=e673]: न्यूनतम 35% छूट | महिलाओं द्वारा संचालित ब्रांडों से चुनिं…
+          - generic [ref=e675]:
+            - link "hago रेफ्रिजरेटर ऑर्गनाइज़र कंटेनर 6 ग्रिड कम्पार्टमेंट के साथ | सब्जियों और फलों के लिए 1200 ML फ्रिज स्टोरेज बॉक्स | फ्रिज संगठन के लिए BPA फ़्री किचन स्टोरेज कंटेनर" [ref=e677] [cursor=pointer]:
+              - /url: /-/hi/hago-%E0%A4%B0%E0%A5%87%E0%A4%AB%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%9C%E0%A4%B0%E0%A5%87%E0%A4%9F%E0%A4%B0-%E0%A4%91%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A4%A8%E0%A4%BE%E0%A4%87%E0%A4%9C%E0%A4%BC%E0%A4%B0-%E0%A4%95%E0%A4%AE%E0%A5%8D%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%9F%E0%A4%AE%E0%A5%87%E0%A4%82%E0%A4%9F-%E0%A4%B8%E0%A4%AC%E0%A5%8D%E0%A4%9C%E0%A4%BF%E0%A4%AF%E0%A5%8B%E0%A4%82/dp/B0CQ1XDP1T/?_encoding=UTF8&pd_rd_w=J5L7T&content-id=amzn1.sym.70de13a8-a9ed-48a1-83ec-f16f38a474af&pf_rd_p=70de13a8-a9ed-48a1-83ec-f16f38a474af&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_sah_gw_pc_en_
+              - img "hago रेफ्रिजरेटर ऑर्गनाइज़र कंटेनर 6 ग्रिड कम्पार्टमेंट के साथ | सब्जियों और फलों के लिए 1200 ML फ्रिज स्टोरेज बॉक्स | फ्रिज संगठन के लिए BPA फ़्री किचन स्टोरेज कंटेनर" [ref=e679]
+            - link "Satpurush मल्टीपर्पस बाथरूम एक्सेसरीज़ किचन बाथरूम शेल्फ वॉल होल्डर स्टोरेज रैक Bathro0om ऑर्गनाइज़र रैक स्टोरेज बॉक्स मजबूत चिपकने वाला स्टिकर शावर रैक शेल्फ (4 बाथ ब्लू)" [ref=e681] [cursor=pointer]:
+              - /url: /-/hi/Satpurush-%E0%A4%AE%E0%A4%B2%E0%A5%8D%E0%A4%9F%E0%A5%80%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%AA%E0%A4%B8-%E0%A4%8F%E0%A4%95%E0%A5%8D%E0%A4%B8%E0%A5%87%E0%A4%B8%E0%A4%B0%E0%A5%80%E0%A4%9C%E0%A4%BC-Bathro0om-%E0%A4%91%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A4%A8%E0%A4%BE%E0%A4%87%E0%A4%9C%E0%A4%BC%E0%A4%B0/dp/B095C981FC/?_encoding=UTF8&pd_rd_w=J5L7T&content-id=amzn1.sym.70de13a8-a9ed-48a1-83ec-f16f38a474af&pf_rd_p=70de13a8-a9ed-48a1-83ec-f16f38a474af&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_sah_gw_pc_en_
+              - img "Satpurush मल्टीपर्पस बाथरूम एक्सेसरीज़ किचन बाथरूम शेल्फ वॉल होल्डर स्टोरेज रैक Bathro0om ऑर्गनाइज़र रैक स्टोरेज बॉक्स मजबूत चिपकने वाला स्टिकर शावर रैक शेल्फ (4 बाथ ब्लू)" [ref=e683]
+            - link "HAGO लैपटॉप एक्सेसरीज़ - वाटरप्रूफ गेमिंग माउस पैड, वेगन PU लेदर टेबल मैट, वर्क और गेमिंग के लिए आदर्श (35 * 60, भूरा और ग्रे (धूसर))" [ref=e685] [cursor=pointer]:
+              - /url: /-/hi/HAGO-%E0%A4%B2%E0%A5%88%E0%A4%AA%E0%A4%9F%E0%A5%89%E0%A4%AA-%E0%A4%8F%E0%A4%95%E0%A5%8D%E0%A4%B8%E0%A5%87%E0%A4%B8%E0%A4%B0%E0%A5%80%E0%A4%9C%E0%A4%BC-%E0%A4%B5%E0%A4%BE%E0%A4%9F%E0%A4%B0%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%82%E0%A4%AB-%E0%A4%97%E0%A5%87%E0%A4%AE%E0%A4%BF%E0%A4%82%E0%A4%97/dp/B0CMT9CZQ3/?_encoding=UTF8&pd_rd_w=J5L7T&content-id=amzn1.sym.70de13a8-a9ed-48a1-83ec-f16f38a474af&pf_rd_p=70de13a8-a9ed-48a1-83ec-f16f38a474af&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_sah_gw_pc_en_
+              - img "HAGO लैपटॉप एक्सेसरीज़ - वाटरप्रूफ गेमिंग माउस पैड, वेगन PU लेदर टेबल मैट, वर्क और गेमिंग के लिए आदर्श (35 * 60, भूरा और ग्रे (धूसर))" [ref=e687]
+            - link "Satpurush बाथरूम के लिए सेल्फ-एडहेसिव सोप होल्डर (2 का पैक) वॉल माउंटेड नो-ड्रिल सोप स्टैंड वाटर ड्रेनेज के साथ | वॉश बेसिन और किचन के लिए मजबूत स्टिकर प्लास्टिक सोप डिश (सफेद और ग्रे)" [ref=e689] [cursor=pointer]:
+              - /url: /-/hi/Satpurush-%E0%A4%B8%E0%A5%87%E0%A4%B2%E0%A5%8D%E0%A4%AB-%E0%A4%8F%E0%A4%A1%E0%A4%B9%E0%A5%87%E0%A4%B8%E0%A4%BF%E0%A4%B5-%E0%A4%AE%E0%A4%BE%E0%A4%89%E0%A4%82%E0%A4%9F%E0%A5%87%E0%A4%A1-%E0%A4%A8%E0%A5%8B-%E0%A4%A1%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%B2-%E0%A4%AA%E0%A5%8D%E0%A4%B2%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A4%BF%E0%A4%95/dp/B0C862QPZ7/?_encoding=UTF8&pd_rd_w=J5L7T&content-id=amzn1.sym.70de13a8-a9ed-48a1-83ec-f16f38a474af&pf_rd_p=70de13a8-a9ed-48a1-83ec-f16f38a474af&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_sah_gw_pc_en_
+              - img "Satpurush बाथरूम के लिए सेल्फ-एडहेसिव सोप होल्डर (2 का पैक) वॉल माउंटेड नो-ड्रिल सोप स्टैंड वाटर ड्रेनेज के साथ | वॉश बेसिन और किचन के लिए मजबूत स्टिकर प्लास्टिक सोप डिश (सफेद और ग्रे)" [ref=e691]
+        - separator [ref=e692]
+        - generic [ref=e695]:
+          - heading "ब्यूटी में सर्वाधिक बिकने वाले" [level=2] [ref=e697]
+          - list [ref=e700]:
+            - listitem [ref=e701]:
+              - link "The Derma Co 1% Hyaluronic सनस्क्रीन एक्वा जेल SPF 50 PA++++ | हाइड्रेटिंग, लाइटवेट और नॉन-ग्रीसी | कोई सफेद कास्ट नहीं..." [ref=e703] [cursor=pointer]:
+                - /url: /-/hi/Derma-Co-Hyaluronic-%E0%A4%B9%E0%A4%BE%E0%A4%87%E0%A4%A1%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%9F%E0%A4%BF%E0%A4%82%E0%A4%97-%E0%A4%A8%E0%A5%89%E0%A4%A8-%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%B8%E0%A5%80/dp/B095CRM8NF/?_encoding=UTF8&pd_rd_w=th8aA&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1355016031
+                - img "The Derma Co 1% Hyaluronic सनस्क्रीन एक्वा जेल SPF 50 PA++++ | हाइड्रेटिंग, लाइटवेट और नॉन-ग्रीसी | कोई सफेद कास्ट नहीं..." [ref=e704]
+            - listitem [ref=e705]:
+              - link "Cetaphil जेंटल स्किन क्लींजर" [ref=e707] [cursor=pointer]:
+                - /url: /-/hi/Cetaphil-8903531091702-%E0%A4%9C%E0%A5%87%E0%A4%82%E0%A4%9F%E0%A4%B2-%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%BF%E0%A4%A8-%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A5%80%E0%A4%82%E0%A4%9C%E0%A4%B0/dp/B01CCGW4OE/?_encoding=UTF8&pd_rd_w=th8aA&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1355016031
+                - img "Cetaphil जेंटल स्किन क्लींजर" [ref=e708]
+            - listitem [ref=e709]:
+              - link "Deconstruct Gel Sunscreen for Oily skin SPF 50 PA++++ |100% Photostable Sunscreen |4 New Gen UV Filters |In-Vivo..." [ref=e711] [cursor=pointer]:
+                - /url: /-/hi/Deconstruct-deconstruct_LightweightGelsunscreen_50gm/dp/B0B45RB1RV/?_encoding=UTF8&pd_rd_w=th8aA&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1355016031
+                - img "Deconstruct Gel Sunscreen for Oily skin SPF 50 PA++++ |100% Photostable Sunscreen |4 New Gen UV Filters |In-Vivo..." [ref=e712]
+            - listitem [ref=e713]:
+              - link "Minimalist क्रीम सनस्क्रीन एसपीएफ 50 लाइटवेट मल्टी-विटामिन के साथ, कोई सफेद कास्ट, ब्रॉड स्पेक्ट्रम पीए ++++ मुँहासे..." [ref=e715] [cursor=pointer]:
+                - /url: /-/hi/Minimalist-%E0%A4%B8%E0%A4%A8%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%A8-%E0%A4%AE%E0%A4%B2%E0%A5%8D%E0%A4%9F%E0%A5%80-%E0%A4%B5%E0%A4%BF%E0%A4%9F%E0%A4%BE%E0%A4%AE%E0%A4%BF%E0%A4%A8-%E0%A4%B8%E0%A5%8D%E0%A4%AA%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A4%AE-%E0%A4%AF%E0%A5%82%E0%A4%A8%E0%A4%BF%E0%A4%B8%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%B8/dp/B09FPS9D5T/?_encoding=UTF8&pd_rd_w=th8aA&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1355016031
+                - img "Minimalist क्रीम सनस्क्रीन एसपीएफ 50 लाइटवेट मल्टी-विटामिन के साथ, कोई सफेद कास्ट, ब्रॉड स्पेक्ट्रम पीए ++++ मुँहासे..." [ref=e716]
+            - listitem [ref=e717]:
+              - link "L'Oreal Paris एक्सीलेंस क्रीम हेयर कलर" [ref=e719] [cursor=pointer]:
+                - /url: /-/hi/LOreal-Paris-%E0%A4%8F%E0%A4%95%E0%A5%8D%E0%A4%B8%E0%A5%80%E0%A4%B2%E0%A5%87%E0%A4%82%E0%A4%B8-%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AE-%E0%A4%B9%E0%A5%87%E0%A4%AF%E0%A4%B0/dp/B006QHB88O/?_encoding=UTF8&pd_rd_w=th8aA&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1355016031
+                - img "L'Oreal Paris एक्सीलेंस क्रीम हेयर कलर" [ref=e720]
+            - listitem [ref=e721]:
+              - link "Bare Anatomy एंटी-डैंड्रफ शैम्पू | 100% तक डैंड्रफ रिडक्शन | ZPTO-फ़्री | pH 5.3 | सैलिसिलिक एसिड, पिरोक्टोन ओलामाइन और..." [ref=e723] [cursor=pointer]:
+                - /url: /-/hi/Bare-Anatomy-%E0%A4%8F%E0%A4%82%E0%A4%9F%E0%A5%80-%E0%A4%A1%E0%A5%88%E0%A4%82%E0%A4%A1%E0%A5%8D%E0%A4%B0%E0%A4%AB-ZPTO-%E0%A4%AB%E0%A4%BC%E0%A5%8D%E0%A4%B0%E0%A5%80-%E0%A4%A8%E0%A5%89%E0%A4%A8-%E0%A4%A1%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%88%E0%A4%BF%E0%A4%82%E0%A4%97/dp/B0F5BLYYCN/?_encoding=UTF8&pd_rd_w=th8aA&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1355016031
+                - img "Bare Anatomy एंटी-डैंड्रफ शैम्पू | 100% तक डैंड्रफ रिडक्शन | ZPTO-फ़्री | pH 5.3 | सैलिसिलिक एसिड, पिरोक्टोन ओलामाइन और..." [ref=e724]
+            - listitem [ref=e725]:
+              - link "L'Oreal Paris ताजा Hyaluron नमी 72HR नमी सील कंडीशनर Hyaluronic एसिड द्वारा संचालित, फ्रिज़-फ्री, हाइड्रेटेड और उछालभरी..." [ref=e727] [cursor=pointer]:
+                - /url: /-/hi/LOreal-Paris-Hyaluronic-%E0%A4%AB%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%9C%E0%A4%BC-%E0%A4%AB%E0%A5%8D%E0%A4%B0%E0%A5%80-%E0%A4%B9%E0%A4%BE%E0%A4%87%E0%A4%A1%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%9F%E0%A5%87%E0%A4%A1/dp/B0B6Y3FNV7/?_encoding=UTF8&pd_rd_w=th8aA&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1355016031
+                - img "L'Oreal Paris ताजा Hyaluron नमी 72HR नमी सील कंडीशनर Hyaluronic एसिड द्वारा संचालित, फ्रिज़-फ्री, हाइड्रेटेड और उछालभरी..." [ref=e728]
+            - listitem [ref=e729]:
+              - link "Be Bodywise डिओडोरेंट पर 6% AHA BHA अंडरआर्म रोल, फ्लोरा फ्रैग्रेंस, 1% मैंडेलिक, 4% लैक्टिक, 1% सैलिसिलिक और कोजिक..." [ref=e731] [cursor=pointer]:
+                - /url: /-/hi/Be-Bodywise-%E0%A4%AB%E0%A5%8D%E0%A4%B0%E0%A5%88%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%B8-%E0%A4%AA%E0%A4%BF%E0%A4%97%E0%A4%AE%E0%A5%87%E0%A4%82%E0%A4%9F%E0%A5%87%E0%A4%B6%E0%A4%A8-%E0%A4%AC%E0%A5%88%E0%A4%95%E0%A5%8D%E0%A4%9F%E0%A5%80%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%BE/dp/B0DVSNG7NC/?_encoding=UTF8&pd_rd_w=th8aA&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1355016031
+                - img "Be Bodywise डिओडोरेंट पर 6% AHA BHA अंडरआर्म रोल, फ्लोरा फ्रैग्रेंस, 1% मैंडेलिक, 4% लैक्टिक, 1% सैलिसिलिक और कोजिक..." [ref=e732]
+            - listitem [ref=e733]:
+              - link "L'Oreal Paris महिलाओं और पुरुषों के लिए विशेष तेल बालों के लिए सीरम" [ref=e735] [cursor=pointer]:
+                - /url: /-/hi/LOreal-Paris-%E0%A4%AE%E0%A4%B9%E0%A4%BF%E0%A4%B2%E0%A4%BE%E0%A4%93%E0%A4%82-%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%B7%E0%A5%8B%E0%A4%82-%E0%A4%B5%E0%A4%BF%E0%A4%B6%E0%A5%87%E0%A4%B7/dp/B08FW1GJ4F/?_encoding=UTF8&pd_rd_w=th8aA&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1355016031
+                - img "L'Oreal Paris महिलाओं और पुरुषों के लिए विशेष तेल बालों के लिए सीरम" [ref=e736]
+            - listitem [ref=e737]:
+              - link "Dettol pH-संतुलित स्किनकेयर लिक्विड हैंडवॉश रीफिल सुपर सेवर पैक , गुलाबी , 1" [ref=e739] [cursor=pointer]:
+                - /url: /-/hi/Dettol-pH-%E0%A4%B8%E0%A4%82%E0%A4%A4%E0%A5%81%E0%A4%B2%E0%A4%BF%E0%A4%A4-%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%BF%E0%A4%A8%E0%A4%95%E0%A5%87%E0%A4%AF%E0%A4%B0-%E0%A4%B2%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B5%E0%A4%BF%E0%A4%A1-%E0%A4%B9%E0%A5%88%E0%A4%82%E0%A4%A1%E0%A4%B5%E0%A5%89%E0%A4%B6/dp/B07M9XYH9K/?_encoding=UTF8&pd_rd_w=th8aA&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1355016031
+                - img "Dettol pH-संतुलित स्किनकेयर लिक्विड हैंडवॉश रीफिल सुपर सेवर पैक , गुलाबी , 1" [ref=e740]
+            - listitem [ref=e741]:
+              - link "Minimalist एंटी-एक्ने सैलिसिलिक एसिड 2% फेस वॉश तैलीय और मुँहासे प्रवण त्वचा के लिए | LHA के साथ पोर क्लींजिंग, ऑयल..." [ref=e743] [cursor=pointer]:
+                - /url: /-/hi/Minimalist-%E0%A4%8F%E0%A4%82%E0%A4%9F%E0%A5%80-%E0%A4%8F%E0%A4%95%E0%A5%8D%E0%A4%A8%E0%A5%87-%E0%A4%B8%E0%A5%88%E0%A4%B2%E0%A4%BF%E0%A4%B8%E0%A4%BF%E0%A4%B2%E0%A4%BF%E0%A4%95-%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A5%80%E0%A4%82%E0%A4%9C%E0%A4%BF%E0%A4%82%E0%A4%97-%E0%A4%B0%E0%A5%87%E0%A4%97%E0%A5%81%E0%A4%B2%E0%A5%87%E0%A4%B6%E0%A4%A8/dp/B096PJMGPL/?_encoding=UTF8&pd_rd_w=th8aA&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1355016031
+                - img "Minimalist एंटी-एक्ने सैलिसिलिक एसिड 2% फेस वॉश तैलीय और मुँहासे प्रवण त्वचा के लिए | LHA के साथ पोर क्लींजिंग, ऑयल..." [ref=e744]
+            - listitem [ref=e745]:
+              - link "WishCare हेयर ग्रोथ सीरम कॉन्सेंट्रेट | Redensyl, Anagain और रोज़मेरी | नई ग्रोथ और कंट्रोल हेयरफॉल को बढ़ाता है |..." [ref=e747] [cursor=pointer]:
+                - /url: /-/hi/WishCare-%E0%A4%95%E0%A5%89%E0%A4%A8%E0%A5%8D%E0%A4%B8%E0%A5%87%E0%A4%82%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%9F-Redensyl-Anagain-%E0%A4%B0%E0%A5%8B%E0%A4%9C%E0%A4%BC%E0%A4%AE%E0%A5%87%E0%A4%B0%E0%A5%80/dp/B0B573QW21/?_encoding=UTF8&pd_rd_w=th8aA&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1355016031
+                - img "WishCare हेयर ग्रोथ सीरम कॉन्सेंट्रेट | Redensyl, Anagain और रोज़मेरी | नई ग्रोथ और कंट्रोल हेयरफॉल को बढ़ाता है |..." [ref=e748]
+            - listitem [ref=e749]:
+              - link "L'Oreal Paris Casting Creme ग्लॉस हेयर कलर" [ref=e751] [cursor=pointer]:
+                - /url: /-/hi/LOreal-Paris-Casting-Creme-%E0%A4%97%E0%A5%8D%E0%A4%B2%E0%A5%89%E0%A4%B8/dp/B006QHB9GK/?_encoding=UTF8&pd_rd_w=th8aA&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1355016031
+                - img "L'Oreal Paris Casting Creme ग्लॉस हेयर कलर" [ref=e752]
+            - listitem [ref=e753]:
+              - link "MARS मैट लिप लाइनर | एक स्वाइप स्मूथ एप्लीकेशन | लंबे समय तक चलने वाली लिप पेंसिल (1.4 ग्राम) (04-स्कैंडल ब्राउन)" [ref=e755] [cursor=pointer]:
+                - /url: /-/hi/MARS-%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%87%E0%A4%AA-%E0%A4%8F%E0%A4%AA%E0%A5%8D%E0%A4%B2%E0%A5%80%E0%A4%95%E0%A5%87%E0%A4%B6%E0%A4%A8-%E0%A4%AA%E0%A5%87%E0%A4%82%E0%A4%B8%E0%A4%BF%E0%A4%B2-04-%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%88%E0%A4%82%E0%A4%A1%E0%A4%B2/dp/B0C9MRVXC2/?_encoding=UTF8&pd_rd_w=th8aA&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1355016031
+                - img "MARS मैट लिप लाइनर | एक स्वाइप स्मूथ एप्लीकेशन | लंबे समय तक चलने वाली लिप पेंसिल (1.4 ग्राम) (04-स्कैंडल ब्राउन)" [ref=e756]
+            - listitem [ref=e757]:
+              - link "Nivea Body Lotion, Nourishing Body Milk, बहुत शुष्क त्वचा के लिए" [ref=e759] [cursor=pointer]:
+                - /url: /-/hi/Nivea-Lotion-Nourishing-%E0%A4%B6%E0%A5%81%E0%A4%B7%E0%A5%8D%E0%A4%95-%E0%A4%A4%E0%A5%8D%E0%A4%B5%E0%A4%9A%E0%A4%BE/dp/B07VKM2HR5/?_encoding=UTF8&pd_rd_w=th8aA&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1355016031
+                - img "Nivea Body Lotion, Nourishing Body Milk, बहुत शुष्क त्वचा के लिए" [ref=e760]
+            - listitem [ref=e761]:
+              - link "एल ओरियल पेरिस नमी भरने शैम्पू, हयालूरोनिक एसिड के साथ, सूखे और निर्जलित बालों के लिए, शाइन और बाउंस जोड़ता है, Hyaluron..." [ref=e763] [cursor=pointer]:
+                - /url: /-/hi/%E0%A4%B6%E0%A5%88%E0%A4%AE%E0%A5%8D%E0%A4%AA%E0%A5%82-%E0%A4%B9%E0%A4%AF%E0%A4%BE%E0%A4%B2%E0%A5%82%E0%A4%B0%E0%A5%8B%E0%A4%A8%E0%A4%BF%E0%A4%95-%E0%A4%A8%E0%A4%BF%E0%A4%B0%E0%A5%8D%E0%A4%9C%E0%A4%B2%E0%A4%BF%E0%A4%A4-%E0%A4%9C%E0%A5%8B%E0%A4%A1%E0%A4%BC%E0%A4%A4%E0%A4%BE-Hyaluron/dp/B0B6XQGXJW/?_encoding=UTF8&pd_rd_w=th8aA&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1355016031
+                - img "एल ओरियल पेरिस नमी भरने शैम्पू, हयालूरोनिक एसिड के साथ, सूखे और निर्जलित बालों के लिए, शाइन और बाउंस जोड़ता है, Hyaluron..." [ref=e764]
+            - listitem [ref=e765]:
+              - link "Muuchstac पुरुषों के लिए Ocean फ़ेस वॉश | मुँहासे और पिंपल्स से लड़ें, चमकदार त्वचा, साफ़ गंदगी, तेल नियंत्रण,..." [ref=e767] [cursor=pointer]:
+                - /url: /-/hi/Muuchstac-%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%B7%E0%A5%8B%E0%A4%82-%E0%A4%AE%E0%A5%81%E0%A4%81%E0%A4%B9%E0%A4%BE%E0%A4%B8%E0%A5%87-%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%A3-%E0%A4%B0%E0%A4%BF%E0%A4%AB%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B6%E0%A4%BF%E0%A4%82%E0%A4%97/dp/B09TZTHHBC/?_encoding=UTF8&pd_rd_w=th8aA&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1355016031
+                - img "Muuchstac पुरुषों के लिए Ocean फ़ेस वॉश | मुँहासे और पिंपल्स से लड़ें, चमकदार त्वचा, साफ़ गंदगी, तेल नियंत्रण,..." [ref=e768]
+            - listitem [ref=e769]:
+              - link "FLiCKA सिल्क टच 3 इन 1 मॉइस्चराइज़र और चेहरे के लिए प्राइमर | हाइड्रेटिंग, लाइटवेट, लंबे समय तक चलने वाला | पोर..." [ref=e771] [cursor=pointer]:
+                - /url: /-/hi/FLiCKA-%E0%A4%AE%E0%A5%89%E0%A4%87%E0%A4%B8%E0%A5%8D%E0%A4%9A%E0%A4%B0%E0%A4%BE%E0%A4%87%E0%A4%9C%E0%A4%BC%E0%A4%B0-%E0%A4%B9%E0%A4%BE%E0%A4%87%E0%A4%A1%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%9F%E0%A4%BF%E0%A4%82%E0%A4%97-%E0%A4%AE%E0%A4%BF%E0%A4%A8%E0%A4%BF%E0%A4%AE%E0%A4%BE%E0%A4%87%E0%A4%9C%E0%A4%BC%E0%A4%B0-%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A5%82%E0%A4%B0%E0%A4%A4%E0%A4%BE-%E0%A4%AE%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%A4/dp/B0DHH8M8S1/?_encoding=UTF8&pd_rd_w=th8aA&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1355016031
+                - img "FLiCKA सिल्क टच 3 इन 1 मॉइस्चराइज़र और चेहरे के लिए प्राइमर | हाइड्रेटिंग, लाइटवेट, लंबे समय तक चलने वाला | पोर..." [ref=e772]
+            - listitem [ref=e773]:
+              - link "The Derma Co Sali-Cinamide एंटी-एक्ने फेस वॉश 2% सैलिसिलिक एसिड और 2% नियासिनमाइड के साथ - 80 ml | मुँहासे और निशान साफ़..." [ref=e775] [cursor=pointer]:
+                - /url: /-/hi/Derma-Co-Sali-Cinamide-%E0%A4%8F%E0%A4%82%E0%A4%9F%E0%A5%80-%E0%A4%8F%E0%A4%95%E0%A5%8D%E0%A4%A8%E0%A5%87-%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%B8%E0%A4%BF%E0%A4%A8%E0%A4%AE%E0%A4%BE%E0%A4%87%E0%A4%A1/dp/B0C3RBDLS1/?_encoding=UTF8&pd_rd_w=th8aA&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1355016031
+                - img "The Derma Co Sali-Cinamide एंटी-एक्ने फेस वॉश 2% सैलिसिलिक एसिड और 2% नियासिनमाइड के साथ - 80 ml | मुँहासे और निशान साफ़..." [ref=e776]
+            - listitem [ref=e777]:
+              - link "Dot & Key सामान्य, सूखी, संयोजन और संवेदनशील त्वचा के लिए बैरियर रिपेयर मॉइस्चराइज़र | 120 घंटे मॉइस्चराइजेशन, 5..." [ref=e779] [cursor=pointer]:
+                - /url: /-/hi/%E0%A4%AE%E0%A5%89%E0%A4%87%E0%A4%B8%E0%A5%8D%E0%A4%9A%E0%A4%B0%E0%A4%BE%E0%A4%87%E0%A4%9C%E0%A4%BC%E0%A4%B0-%E0%A4%AE%E0%A5%89%E0%A4%87%E0%A4%B8%E0%A5%8D%E0%A4%9A%E0%A4%B0%E0%A4%BE%E0%A4%87%E0%A4%9C%E0%A5%87%E0%A4%B6%E0%A4%A8-%E0%A4%B8%E0%A5%87%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%E0%A4%87%E0%A4%A1%E0%A5%8D%E0%A4%B8-%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A4%E0%A4%BF%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%A4-%E0%A4%97%E0%A5%88%E0%A4%B0-%E0%A4%95%E0%A5%89%E0%A4%AE%E0%A5%87%E0%A4%A1%E0%A5%8B%E0%A4%9C%E0%A5%87%E0%A4%A8%E0%A4%BF%E0%A4%95/dp/B0BDVG99J5/?_encoding=UTF8&pd_rd_w=th8aA&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1355016031
+                - img "Dot & Key सामान्य, सूखी, संयोजन और संवेदनशील त्वचा के लिए बैरियर रिपेयर मॉइस्चराइज़र | 120 घंटे मॉइस्चराइजेशन, 5..." [ref=e780]
+            - listitem [ref=e781]:
+              - link "Minimalist 10% विटामिन C फेस सीरम | एथिल एस्कॉर्बिक एसिड और PHA के साथ संवेदनशील त्वचा के लिए तैयार और परीक्षण किया गया..." [ref=e783] [cursor=pointer]:
+                - /url: /-/hi/Minimalist-%E0%A4%8F%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%89%E0%A4%B0%E0%A5%8D%E0%A4%AC%E0%A4%BF%E0%A4%95-%E0%A4%B8%E0%A4%82%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%A8%E0%A4%B6%E0%A5%80%E0%A4%B2-%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%87%E0%A4%9F%E0%A4%A8%E0%A4%BF%E0%A4%82%E0%A4%97-%E0%A4%B9%E0%A4%BE%E0%A4%87%E0%A4%A1%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%9F%E0%A4%BF%E0%A4%82%E0%A4%97/dp/B0CW1M1BC1/?_encoding=UTF8&pd_rd_w=th8aA&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1355016031
+                - img "Minimalist 10% विटामिन C फेस सीरम | एथिल एस्कॉर्बिक एसिड और PHA के साथ संवेदनशील त्वचा के लिए तैयार और परीक्षण किया गया..." [ref=e784]
+            - listitem [ref=e785]:
+              - link "WishCare टिंटेड लिप बाम एसपीएफ 50 पीए +++ | डार्क लिप्स के लिए ब्राइटनिंग लिप बाम | कोजिक एसिड और नियासिनमाइड | महिलाओं..." [ref=e787] [cursor=pointer]:
+                - /url: /-/hi/WishCare-%E0%A4%9F%E0%A4%BF%E0%A4%82%E0%A4%9F%E0%A5%87%E0%A4%A1-%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%87%E0%A4%9F%E0%A4%A8%E0%A4%BF%E0%A4%82%E0%A4%97-%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%B8%E0%A4%BF%E0%A4%A8%E0%A4%AE%E0%A4%BE%E0%A4%87%E0%A4%A1-%E0%A4%AE%E0%A4%B9%E0%A4%BF%E0%A4%B2%E0%A4%BE%E0%A4%93%E0%A4%82/dp/B0CND1VF2W/?_encoding=UTF8&pd_rd_w=th8aA&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1355016031
+                - img "WishCare टिंटेड लिप बाम एसपीएफ 50 पीए +++ | डार्क लिप्स के लिए ब्राइटनिंग लिप बाम | कोजिक एसिड और नियासिनमाइड | महिलाओं..." [ref=e788]
+            - listitem [ref=e789]:
+              - link "Pilgrim चमकती त्वचा के लिए 10% विटामिन सी सीरम 30ml | 5% नियासिनमाइड, हयालूरोनिक और ग्लाइकोलिक एसिड के साथ | डार्क..." [ref=e791] [cursor=pointer]:
+                - /url: /-/hi/Pilgrim-%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%B8%E0%A4%BF%E0%A4%A8%E0%A4%AE%E0%A4%BE%E0%A4%87%E0%A4%A1-%E0%A4%B9%E0%A4%AF%E0%A4%BE%E0%A4%B2%E0%A5%82%E0%A4%B0%E0%A5%8B%E0%A4%A8%E0%A4%BF%E0%A4%95-%E0%A4%97%E0%A5%8D%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%95%E0%A5%8B%E0%A4%B2%E0%A4%BF%E0%A4%95-%E0%A4%AA%E0%A4%BF%E0%A4%97%E0%A5%8D%E0%A4%AE%E0%A5%87%E0%A4%82%E0%A4%9F%E0%A5%87%E0%A4%B6%E0%A4%A8/dp/B0D5D945Q4/?_encoding=UTF8&pd_rd_w=th8aA&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1355016031
+                - img "Pilgrim चमकती त्वचा के लिए 10% विटामिन सी सीरम 30ml | 5% नियासिनमाइड, हयालूरोनिक और ग्लाइकोलिक एसिड के साथ | डार्क..." [ref=e792]
+            - listitem [ref=e793]:
+              - link "Dettol लिक्विड हैंडवाश, , ,, 1" [ref=e795] [cursor=pointer]:
+                - /url: /-/hi/Dettol-8901396334507-For-Pantry-%E0%A4%B2%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B5%E0%A4%BF%E0%A4%A1/dp/B01LNA2MQK/?_encoding=UTF8&pd_rd_w=th8aA&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1355016031
+                - img "Dettol लिक्विड हैंडवाश, , ,, 1" [ref=e796]
+            - listitem [ref=e797]:
+              - link "Parachute 100% प्योर कोकोनट ऑयल, 300 ml (बोतल)" [ref=e799] [cursor=pointer]:
+                - /url: /-/hi/Parachute-100-%E0%A4%AA%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B0-%E0%A4%95%E0%A5%8B%E0%A4%95%E0%A5%8B%E0%A4%A8%E0%A4%9F-%E0%A4%AC%E0%A5%8B%E0%A4%A4%E0%A4%B2/dp/B07BDNCTFC/?_encoding=UTF8&pd_rd_w=th8aA&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1355016031
+                - img "Parachute 100% प्योर कोकोनट ऑयल, 300 ml (बोतल)" [ref=e800]
+            - listitem [ref=e801]:
+              - link "Nivea क्रीम, सॉफ्ट लाइट मॉइस्चराइज़र विटामिन E के साथ" [ref=e803] [cursor=pointer]:
+                - /url: /-/hi/Nivea-%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AE-%E0%A4%B8%E0%A5%89%E0%A4%AB%E0%A5%8D%E0%A4%9F-%E0%A4%AE%E0%A5%89%E0%A4%87%E0%A4%B8%E0%A5%8D%E0%A4%9A%E0%A4%B0%E0%A4%BE%E0%A4%87%E0%A4%9C%E0%A4%BC%E0%A4%B0-%E0%A4%B5%E0%A4%BF%E0%A4%9F%E0%A4%BE%E0%A4%AE%E0%A4%BF%E0%A4%A8/dp/B00E96N6O8/?_encoding=UTF8&pd_rd_w=th8aA&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1355016031
+                - img "Nivea क्रीम, सॉफ्ट लाइट मॉइस्चराइज़र विटामिन E के साथ" [ref=e804]
+            - listitem [ref=e805]:
+              - link "Dot & Key तरबूज कूलिंग सनस्क्रीन इन - विवो ने एसपीएफ 50+ पीए ++++ का परीक्षण किया | हयालूरोनिक एसिड के साथ, तुरंत त्वचा..." [ref=e807] [cursor=pointer]:
+                - /url: /-/hi/Dot-Key-%E0%A4%A4%E0%A4%B0%E0%A4%AC%E0%A5%82%E0%A4%9C-%E0%A4%95%E0%A5%82%E0%A4%B2%E0%A4%BF%E0%A4%82%E0%A4%97-%E0%A4%B8%E0%A4%A8%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%A8/dp/B0BQN2YWN5/?_encoding=UTF8&pd_rd_w=th8aA&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1355016031
+                - img "Dot & Key तरबूज कूलिंग सनस्क्रीन इन - विवो ने एसपीएफ 50+ पीए ++++ का परीक्षण किया | हयालूरोनिक एसिड के साथ, तुरंत त्वचा..." [ref=e808]
+        - separator [ref=e810]
+        - generic [ref=e813]:
+          - heading "घर और किचन में सर्वाधिक बिकने वाले" [level=2] [ref=e815]
+          - list [ref=e818]:
+            - listitem [ref=e819]:
+              - link "Amazon ब्रांड - प्रेस्टो! कचरा बैग | मीडियम | 180 काउंट | 30 बैग X 6 रोल | 19 X 21 इंच | सूखे और गीले कचरे के लिए | काला" [ref=e821] [cursor=pointer]:
+                - /url: /-/hi/Amazon-%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%82%E0%A4%A1-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8B-%E0%A4%AE%E0%A5%80%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A4%AE-%E0%A4%95%E0%A4%BE%E0%A4%89%E0%A4%82%E0%A4%9F/dp/B0821PN8L4/?_encoding=UTF8&pd_rd_w=4sP8V&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_976442031
+                - img "Amazon ब्रांड - प्रेस्टो! कचरा बैग | मीडियम | 180 काउंट | 30 बैग X 6 रोल | 19 X 21 इंच | सूखे और गीले कचरे के लिए | काला" [ref=e822]
+            - listitem [ref=e823]:
+              - link "Aliston बिजली वाला किचन डिजिटल वजन का पैमाना (10kg) - सफ़ेद (SF400)" [ref=e825] [cursor=pointer]:
+                - /url: /-/hi/Aliston-%E0%A4%AC%E0%A4%BF%E0%A4%9C%E0%A4%B2%E0%A5%80-%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A4%BE-%E0%A4%A1%E0%A4%BF%E0%A4%9C%E0%A4%BF%E0%A4%9F%E0%A4%B2-%E0%A4%AA%E0%A5%88%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A4%BE/dp/B083C6XMKQ/?_encoding=UTF8&pd_rd_w=4sP8V&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_976442031
+                - img "Aliston बिजली वाला किचन डिजिटल वजन का पैमाना (10kg) - सफ़ेद (SF400)" [ref=e826]
+            - listitem [ref=e827]:
+              - link "Storite कपड़े के लिए 2 पैक नमी प्रूफ नायलॉन बड़े आकार के अंडरबेड स्टोरेज बैग (54 x 46 x 28 cm) - काला, आयताकार" [ref=e829] [cursor=pointer]:
+                - /url: /-/hi/Storite-%E0%A4%95%E0%A4%AA%E0%A4%A1%E0%A4%BC%E0%A5%87-%E0%A4%A8%E0%A4%BE%E0%A4%AF%E0%A4%B2%E0%A5%89%E0%A4%A8-%E0%A4%85%E0%A4%82%E0%A4%A1%E0%A4%B0%E0%A4%AC%E0%A5%87%E0%A4%A1-%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%9C/dp/B07B8K3RQK/?_encoding=UTF8&pd_rd_w=4sP8V&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_976442031
+                - img "Storite कपड़े के लिए 2 पैक नमी प्रूफ नायलॉन बड़े आकार के अंडरबेड स्टोरेज बैग (54 x 46 x 28 cm) - काला, आयताकार" [ref=e830]
+            - listitem [ref=e831]:
+              - link "amazon basics हैंड पंप के साथ वैक्यूम कम्प्रेशन स्टोरेज बैग - मीडियम, 5-पैक" [ref=e833] [cursor=pointer]:
+                - /url: /-/hi/amazon-basics-%E0%A4%B5%E0%A5%88%E0%A4%95%E0%A5%8D%E0%A4%AF%E0%A5%82%E0%A4%AE-%E0%A4%95%E0%A4%AE%E0%A5%8D%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B6%E0%A4%A8-%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%9C/dp/B07RTJV6G4/?_encoding=UTF8&pd_rd_w=4sP8V&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_976442031
+                - img "amazon basics हैंड पंप के साथ वैक्यूम कम्प्रेशन स्टोरेज बैग - मीडियम, 5-पैक" [ref=e834]
+            - listitem [ref=e835]:
+              - link "Homestrap पारदर्शी विंडो के साथ कपड़े के लिए 6 नॉन-वोवन प्रिंटेड साड़ी कवर/क्लॉथ स्टोरेज/वॉर्डरोब ऑर्गनाइज़र का सेट..." [ref=e837] [cursor=pointer]:
+                - /url: /-/hi/Homestrap-%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%B0%E0%A5%8D%E0%A4%B6%E0%A5%80-%E0%A4%A8%E0%A5%89%E0%A4%A8-%E0%A4%B5%E0%A5%8B%E0%A4%B5%E0%A4%A8-%E0%A4%91%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A4%A8%E0%A4%BE%E0%A4%87%E0%A4%9C%E0%A4%BC%E0%A4%B0-45cmx33cmx22cm/dp/B08LQRXXNB/?_encoding=UTF8&pd_rd_w=4sP8V&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_976442031
+                - img "Homestrap पारदर्शी विंडो के साथ कपड़े के लिए 6 नॉन-वोवन प्रिंटेड साड़ी कवर/क्लॉथ स्टोरेज/वॉर्डरोब ऑर्गनाइज़र का सेट..." [ref=e838]
+            - listitem [ref=e839]:
+              - link "NutriPro जूसर मिक्सर ग्राइंडर - स्मूदी मेकर - 500 वॉट (2 जार और 1 ब्लेड, सिल्वर) - 2 साल की वारंटी" [ref=e841] [cursor=pointer]:
+                - /url: /-/hi/NutriPro-%E0%A4%9C%E0%A5%82%E0%A4%B8%E0%A4%B0-%E0%A4%AE%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B8%E0%A4%B0-%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%87%E0%A4%82%E0%A4%A1%E0%A4%B0-%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A5%82%E0%A4%A6%E0%A5%80/dp/B09J2T124D/?_encoding=UTF8&pd_rd_w=4sP8V&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_976442031
+                - img "NutriPro जूसर मिक्सर ग्राइंडर - स्मूदी मेकर - 500 वॉट (2 जार और 1 ब्लेड, सिल्वर) - 2 साल की वारंटी" [ref=e842]
+            - listitem [ref=e843]:
+              - link "PEXPO पानी की बोतल 1 ltr स्टेनलेस स्टील स्पोर्ट्स/फ्रिज की बोतल सिपर कैप के साथ | सिंगल वॉल | घर, ऑफिस, जिम, यात्रा के..." [ref=e845] [cursor=pointer]:
+                - /url: /-/hi/PEXPO-%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%87%E0%A4%A8%E0%A4%B2%E0%A5%87%E0%A4%B8-%E0%A4%B8%E0%A5%8D%E0%A4%AA%E0%A5%8B%E0%A4%B0%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B8-%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%9F%E0%A4%B5%E0%A5%87%E0%A4%9F-%E0%A4%97%E0%A5%81%E0%A4%B2%E0%A4%BE%E0%A4%AC%E0%A5%80-%E0%A4%AC%E0%A5%88%E0%A4%82%E0%A4%97%E0%A4%A8%E0%A5%80/dp/B0DRCYP93L/?_encoding=UTF8&pd_rd_w=4sP8V&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_976442031
+                - img "PEXPO पानी की बोतल 1 ltr स्टेनलेस स्टील स्पोर्ट्स/फ्रिज की बोतल सिपर कैप के साथ | सिंगल वॉल | घर, ऑफिस, जिम, यात्रा के..." [ref=e846]
+            - listitem [ref=e847]:
+              - link "Amazon ब्रांड - प्रेस्टो! कचरा बैग | बड़ा | 90 काउंट | 15 बैग X 6 रोल | 24 X 32 इंच | सूखे और गीले कचरे के लिए | काला" [ref=e849] [cursor=pointer]:
+                - /url: /-/hi/Amazon-%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%82%E0%A4%A1-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8B-%E0%A4%95%E0%A4%9A%E0%A4%B0%E0%A4%BE-%E0%A4%95%E0%A4%BE%E0%A4%89%E0%A4%82%E0%A4%9F/dp/B0821PYKVK/?_encoding=UTF8&pd_rd_w=4sP8V&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_976442031
+                - img "Amazon ब्रांड - प्रेस्टो! कचरा बैग | बड़ा | 90 काउंट | 15 बैग X 6 रोल | 24 X 32 इंच | सूखे और गीले कचरे के लिए | काला" [ref=e850]
+            - listitem [ref=e851]:
+              - link "Godrej aer matic, ऑटोमैटिक एयर फ्रेशनर किट फ्लेक्सी कंट्रोल के साथ - वायलेट वैली ब्लूम (225 ml), , ,, 1" [ref=e853] [cursor=pointer]:
+                - /url: /-/hi/Godrej-aer-%E0%A4%91%E0%A4%9F%E0%A5%8B%E0%A4%AE%E0%A5%88%E0%A4%9F%E0%A4%BF%E0%A4%95-%E0%A4%AB%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B6%E0%A4%A8%E0%A4%B0-%E0%A4%AB%E0%A5%8D%E0%A4%B2%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%B8%E0%A5%80/dp/B07FPKJ7MP/?_encoding=UTF8&pd_rd_w=4sP8V&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_976442031
+                - img "Godrej aer matic, ऑटोमैटिक एयर फ्रेशनर किट फ्लेक्सी कंट्रोल के साथ - वायलेट वैली ब्लूम (225 ml), , ,, 1" [ref=e854]
+            - listitem [ref=e855]:
+              - link "Ezee गार्बेज बैग - 19x21 इंच (3 का पैक, 90 पीस, छोटा)" [ref=e857] [cursor=pointer]:
+                - /url: /-/hi/Ezee-%E0%A4%97%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AC%E0%A5%87%E0%A4%9C-%E0%A4%AC%E0%A5%88%E0%A4%97-19x21-%E0%A4%9B%E0%A5%8B%E0%A4%9F%E0%A4%BE/dp/B06VX8YR6Q/?_encoding=UTF8&pd_rd_w=4sP8V&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_976442031
+                - img "Ezee गार्बेज बैग - 19x21 इंच (3 का पैक, 90 पीस, छोटा)" [ref=e858]
+            - listitem [ref=e859]:
+              - link "Trance 100% वाटरप्रूफ प्रीमियम कॉटन फील मैट्रेस प्रोटेक्टर किंग साइज़, 78x72 इंच | हवा पार होने योग्य और हाइपोएलर्जेनिक..." [ref=e861] [cursor=pointer]:
+                - /url: /-/hi/Trance-%E0%A4%B5%E0%A4%BE%E0%A4%9F%E0%A4%B0%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%82%E0%A4%AB-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AE%E0%A4%BF%E0%A4%AF%E0%A4%AE-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%8B%E0%A4%9F%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%9F%E0%A4%B0-%E0%A4%B9%E0%A4%BE%E0%A4%87%E0%A4%AA%E0%A5%8B%E0%A4%8F%E0%A4%B2%E0%A4%B0%E0%A5%8D%E0%A4%9C%E0%A5%87%E0%A4%A8%E0%A4%BF%E0%A4%95/dp/B01A57IV58/?_encoding=UTF8&pd_rd_w=4sP8V&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_976442031
+                - img "Trance 100% वाटरप्रूफ प्रीमियम कॉटन फील मैट्रेस प्रोटेक्टर किंग साइज़, 78x72 इंच | हवा पार होने योग्य और हाइपोएलर्जेनिक..." [ref=e862]
+            - listitem [ref=e863]:
+              - link "JIALTO हैंगिंग स्ट्रॉन्ग के लिए वॉल हुक, वॉल हैवी ड्यूटी के लिए चिपकने वाला हुक, वॉल हैंगिंग, किचन एक्सेसरीज़ आइटम,..." [ref=e865] [cursor=pointer]:
+                - /url: /-/hi/JIALTO-%E0%A4%B9%E0%A5%88%E0%A4%82%E0%A4%97%E0%A4%BF%E0%A4%82%E0%A4%97-%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%89%E0%A4%A8%E0%A5%8D%E0%A4%97-%E0%A4%8F%E0%A4%95%E0%A5%8D%E0%A4%B8%E0%A5%87%E0%A4%B8%E0%A4%B0%E0%A5%80%E0%A4%9C%E0%A4%BC-20/dp/B0BSRX7P6F/?_encoding=UTF8&pd_rd_w=4sP8V&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_976442031
+                - img "JIALTO हैंगिंग स्ट्रॉन्ग के लिए वॉल हुक, वॉल हैवी ड्यूटी के लिए चिपकने वाला हुक, वॉल हैंगिंग, किचन एक्सेसरीज़ आइटम,..." [ref=e866]
+            - listitem [ref=e867]:
+              - link "Crompton SUREBREEZE SEA SAPPHIRA 1200 mm सीलिंग फैन घर के लिए | BEE स्टार रेटेड एनर्जी एफिशिएंट फैन | सुपीरियर एयर..." [ref=e869] [cursor=pointer]:
+                - /url: /-/hi/Crompton-SUREBREEZE-SAPPHIRA-%E0%A4%8F%E0%A4%AB%E0%A4%BF%E0%A4%B6%E0%A4%BF%E0%A4%8F%E0%A4%82%E0%A4%9F-%E0%A4%B8%E0%A5%81%E0%A4%AA%E0%A5%80%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%B0/dp/B0GC54GBWJ/?_encoding=UTF8&pd_rd_w=4sP8V&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_976442031
+                - img "Crompton SUREBREEZE SEA SAPPHIRA 1200 mm सीलिंग फैन घर के लिए | BEE स्टार रेटेड एनर्जी एफिशिएंट फैन | सुपीरियर एयर..." [ref=e870]
+            - listitem [ref=e871]:
+              - link "Zulaxy बिना ड्रिलिंग के दीवार के लिए फोटो फ्रेम हुक, वॉल के लिए 10 पैक सेल्फ एडहेसिव हुक हैवी ड्यूटी स्ट्रॉन्ग नेल फ़्री..." [ref=e873] [cursor=pointer]:
+                - /url: /-/hi/Zulaxy-%E0%A4%A1%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%B2%E0%A4%BF%E0%A4%82%E0%A4%97-%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%89%E0%A4%A8%E0%A5%8D%E0%A4%97-%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%B0%E0%A5%8D%E0%A4%B6%E0%A5%80-%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%87%E0%A4%A8%E0%A4%B2%E0%A5%87%E0%A4%B8/dp/B0CCM8L54V/?_encoding=UTF8&pd_rd_w=4sP8V&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_976442031
+                - img "Zulaxy बिना ड्रिलिंग के दीवार के लिए फोटो फ्रेम हुक, वॉल के लिए 10 पैक सेल्फ एडहेसिव हुक हैवी ड्यूटी स्ट्रॉन्ग नेल फ़्री..." [ref=e874]
+            - listitem [ref=e875]:
+              - link "One94Store अंतरिक्ष यात्री गैलेक्सी प्रोजेक्टर नाइट लाइट - रिमोट कंट्रोल, टाइमर और एडजस्टेबल हेड के साथ 360° रोटेटिंग..." [ref=e877] [cursor=pointer]:
+                - /url: /-/hi/One94Store-%E0%A4%85%E0%A4%82%E0%A4%A4%E0%A4%B0%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7-%E0%A4%AF%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%80-%E0%A4%97%E0%A5%88%E0%A4%B2%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%B8%E0%A5%80-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%8B%E0%A4%9C%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%9F%E0%A4%B0/dp/B0DN1RWNSQ/?_encoding=UTF8&pd_rd_w=4sP8V&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_976442031
+                - img "One94Store अंतरिक्ष यात्री गैलेक्सी प्रोजेक्टर नाइट लाइट - रिमोट कंट्रोल, टाइमर और एडजस्टेबल हेड के साथ 360° रोटेटिंग..." [ref=e878]
+            - listitem [ref=e879]:
+              - link "Stovekraft द्वारा Pigeon Amaze Plus केतली स्टेनलेस स्टील बॉडी के साथ पानी, इंस्टेंट नूडल्स, सूप आदि के लिए बॉयलर" [ref=e881] [cursor=pointer]:
+                - /url: /-/hi/Stovekraft-%E0%A4%A6%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A4%BE-Pigeon-%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%87%E0%A4%A8%E0%A4%B2%E0%A5%87%E0%A4%B8-%E0%A4%87%E0%A4%82%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%87%E0%A4%82%E0%A4%9F/dp/B07WMS7TWB/?_encoding=UTF8&pd_rd_w=4sP8V&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_976442031
+                - img "Stovekraft द्वारा Pigeon Amaze Plus केतली स्टेनलेस स्टील बॉडी के साथ पानी, इंस्टेंट नूडल्स, सूप आदि के लिए बॉयलर" [ref=e882]
+            - listitem [ref=e883]:
+              - link "CareFoam मेमोरी फ़ोम सरवाइकल नेक पिलो | 2 साल की वारंटी | दर्द से राहत नींद, मुद्रा रीढ़ की हड्डी के संरेखण में सुधार,..." [ref=e885] [cursor=pointer]:
+                - /url: /-/hi/CareFoam-%E0%A4%AE%E0%A5%87%E0%A4%AE%E0%A5%8B%E0%A4%B0%E0%A5%80-%E0%A4%B8%E0%A4%B0%E0%A4%B5%E0%A4%BE%E0%A4%87%E0%A4%95%E0%A4%B2-%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A4%82%E0%A4%9F%E0%A5%80-%E0%A4%9C%E0%A5%88%E0%A4%95%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A1/dp/B0DXBCP7M4/?_encoding=UTF8&pd_rd_w=4sP8V&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_976442031
+                - img "CareFoam मेमोरी फ़ोम सरवाइकल नेक पिलो | 2 साल की वारंटी | दर्द से राहत नींद, मुद्रा रीढ़ की हड्डी के संरेखण में सुधार,..." [ref=e886]
+            - listitem [ref=e887]:
+              - link "Milton Aura 1000 थर्मोस्टील वाटर बोतल, 24 Hr हॉट एंड कोल्ड I लीक प्रूफ ढक्कन, ISI प्रमाणित I वैक्यूम इंसुलेटेड I ऑफिस,..." [ref=e889] [cursor=pointer]:
+                - /url: /-/hi/Milton-%E0%A4%A5%E0%A4%B0%E0%A5%8D%E0%A4%AE%E0%A5%8B%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%80%E0%A4%B2-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A4%BE%E0%A4%A3%E0%A4%BF%E0%A4%A4-%E0%A4%B5%E0%A5%88%E0%A4%95%E0%A5%8D%E0%A4%AF%E0%A5%82%E0%A4%AE-%E0%A4%87%E0%A4%82%E0%A4%B8%E0%A5%81%E0%A4%B2%E0%A5%87%E0%A4%9F%E0%A5%87%E0%A4%A1/dp/B0B4RZX4YN/?_encoding=UTF8&pd_rd_w=4sP8V&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_976442031
+                - img "Milton Aura 1000 थर्मोस्टील वाटर बोतल, 24 Hr हॉट एंड कोल्ड I लीक प्रूफ ढक्कन, ISI प्रमाणित I वैक्यूम इंसुलेटेड I ऑफिस,..." [ref=e890]
+            - listitem [ref=e891]:
+              - link "Wakefit 100% वाटरप्रूफ प्रीमियम कॉटन मैट्रेस प्रोटेक्टर | हवा पार होने योग्य और हाइपोएलर्जेनिक अल्ट्रा सॉफ्ट फिट बेड..." [ref=e893] [cursor=pointer]:
+                - /url: /-/hi/Wakefit-%E0%A4%B5%E0%A4%BE%E0%A4%9F%E0%A4%B0%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%82%E0%A4%AB-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AE%E0%A4%BF%E0%A4%AF%E0%A4%AE-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%8B%E0%A4%9F%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%9F%E0%A4%B0-%E0%A4%B9%E0%A4%BE%E0%A4%87%E0%A4%AA%E0%A5%8B%E0%A4%8F%E0%A4%B2%E0%A4%B0%E0%A5%8D%E0%A4%9C%E0%A5%87%E0%A4%A8%E0%A4%BF%E0%A4%95/dp/B0C1S894S3/?_encoding=UTF8&pd_rd_w=4sP8V&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_976442031
+                - img "Wakefit 100% वाटरप्रूफ प्रीमियम कॉटन मैट्रेस प्रोटेक्टर | हवा पार होने योग्य और हाइपोएलर्जेनिक अल्ट्रा सॉफ्ट फिट बेड..." [ref=e894]
+            - listitem [ref=e895]:
+              - link "CELLO H2O ग्लास पानी की बोतल कार्यालय और दैनिक उपयोग के लिए 3 पीस का सेट 1000 ml, पारदर्शी | टिकाऊ फ्रीजिंग और फ्रिज..." [ref=e897] [cursor=pointer]:
+                - /url: /-/hi/CELLO-H2O-%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B2%E0%A4%AF-%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%B0%E0%A5%8D%E0%A4%B6%E0%A5%80-%E0%A4%AB%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%9C%E0%A4%BF%E0%A4%82%E0%A4%97/dp/B09TH441TQ/?_encoding=UTF8&pd_rd_w=4sP8V&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_976442031
+                - img "CELLO H2O ग्लास पानी की बोतल कार्यालय और दैनिक उपयोग के लिए 3 पीस का सेट 1000 ml, पारदर्शी | टिकाऊ फ्रीजिंग और फ्रिज..." [ref=e898]
+            - listitem [ref=e899]:
+              - link "Misamo Enterprise ग्लास ऑयल स्प्रेयर और डिस्पेंसर बोतल, 500ml क्षमता, 2-इन -1 डिज़ाइन, काला" [ref=e901] [cursor=pointer]:
+                - /url: /-/hi/Misamo-Enterprise-%E0%A4%B8%E0%A5%8D%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%AF%E0%A4%B0-%E0%A4%A1%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%AA%E0%A5%87%E0%A4%82%E0%A4%B8%E0%A4%B0-%E0%A4%A1%E0%A4%BF%E0%A4%9C%E0%A4%BC%E0%A4%BE%E0%A4%87%E0%A4%A8/dp/B0DH4WS3B4/?_encoding=UTF8&pd_rd_w=4sP8V&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_976442031
+                - img "Misamo Enterprise ग्लास ऑयल स्प्रेयर और डिस्पेंसर बोतल, 500ml क्षमता, 2-इन -1 डिज़ाइन, काला" [ref=e902]
+            - listitem [ref=e903]:
+              - link "amazon basics इलेक्ट्रिक एग बॉयलर | 350 वॉट | 7 अंडे तक उबालता है | स्वचालित संचालन, 3 उबलते मोड | ओवरहीट प्रोटेक्शन |..." [ref=e905] [cursor=pointer]:
+                - /url: /-/hi/amazon-basics-%E0%A4%87%E0%A4%B2%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%95-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%8B%E0%A4%9F%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%B6%E0%A4%A8-%E0%A4%AA%E0%A5%8D%E0%A4%B2%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A4%BF%E0%A4%95/dp/B0BT1M24FN/?_encoding=UTF8&pd_rd_w=4sP8V&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_976442031
+                - img "amazon basics इलेक्ट्रिक एग बॉयलर | 350 वॉट | 7 अंडे तक उबालता है | स्वचालित संचालन, 3 उबलते मोड | ओवरहीट प्रोटेक्शन |..." [ref=e906]
+        - separator [ref=e908]
+        - generic [ref=e910]:
+          - heading "न्यूनतम 40% छूट | कारीगरों द्वारा हस्तनिर्मित उत्पाद" [level=2] [ref=e912]:
+            - generic [ref=e913]:
+              - generic [ref=e914]: न्यूनतम 40% छूट | कारीगरों द्वारा हस्तनिर्मित उत्पाद
+              - generic [ref=e915]: न्यूनतम 40% छूट | कारीगरों द्वारा हस्तनिर्मित उत्पाद
+          - generic [ref=e917]:
+            - link "CartaDen टिशू पेपर रोल स्टैंड ऑर्गनाइज़र और डिस्पेंसर बाथरूम, वैनिटी के लिए, शेल्फ, कैबिनेट संगठन - टिशू पेपर। (काला सुडौल 1 का सेट)" [ref=e919] [cursor=pointer]:
+              - /url: /-/hi/CartaDen-%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%88%E0%A4%82%E0%A4%A1-%E0%A4%91%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A4%A8%E0%A4%BE%E0%A4%87%E0%A4%9C%E0%A4%BC%E0%A4%B0-%E0%A4%A1%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%AA%E0%A5%87%E0%A4%82%E0%A4%B8%E0%A4%B0-%E0%A4%95%E0%A5%88%E0%A4%AC%E0%A4%BF%E0%A4%A8%E0%A5%87%E0%A4%9F/dp/B0B3GF27V3/?_encoding=UTF8&pd_rd_w=ZEGRe&content-id=amzn1.sym.039377bf-49e6-436c-8217-69b76620a0ea&pf_rd_p=039377bf-49e6-436c-8217-69b76620a0ea&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_kar_gw_pc_en_
+              - img "CartaDen टिशू पेपर रोल स्टैंड ऑर्गनाइज़र और डिस्पेंसर बाथरूम, वैनिटी के लिए, शेल्फ, कैबिनेट संगठन - टिशू पेपर। (काला सुडौल 1 का सेट)" [ref=e921]
+            - link "EthoweDen दस्तकारी लकड़ी के बैठने का स्टूल स्टेप स्टूल बेडसाइड स्टूल लिविंग रूम बेडरूम बाथरूम होम डेकोर फर्नीचर 7.5 इंच ऊंचाई के लिए" [ref=e923] [cursor=pointer]:
+              - /url: /-/hi/EthoweDen-%E0%A4%A6%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%80-%E0%A4%AC%E0%A5%87%E0%A4%A1%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%A1-%E0%A4%B2%E0%A4%BF%E0%A4%B5%E0%A4%BF%E0%A4%82%E0%A4%97-%E0%A4%AB%E0%A4%B0%E0%A5%8D%E0%A4%A8%E0%A5%80%E0%A4%9A%E0%A4%B0/dp/B0DC59WJ67/?_encoding=UTF8&pd_rd_w=ZEGRe&content-id=amzn1.sym.039377bf-49e6-436c-8217-69b76620a0ea&pf_rd_p=039377bf-49e6-436c-8217-69b76620a0ea&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_kar_gw_pc_en_
+              - img "EthoweDen दस्तकारी लकड़ी के बैठने का स्टूल स्टेप स्टूल बेडसाइड स्टूल लिविंग रूम बेडरूम बाथरूम होम डेकोर फर्नीचर 7.5 इंच ऊंचाई के लिए" [ref=e925]
+            - link "Hindcraft बालकनी और घर की सजावट के लिए लकड़ी की हवा की झंकार | लिविंग रूम के लिए 5 बेल हैंगिंग शोपीस | वास्तु और सकारात्मक ऊर्जा | महिलाओं और घर की सजावट के सामान के लिए हाउस वार्मिंग गिफ्ट" [ref=e927] [cursor=pointer]:
+              - /url: /-/hi/Hindcraft-%E0%A4%B9%E0%A5%88%E0%A4%82%E0%A4%97%E0%A4%BF%E0%A4%82%E0%A4%97-%E0%A4%B8%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%AE%E0%A4%95-%E0%A4%AE%E0%A4%B9%E0%A4%BF%E0%A4%B2%E0%A4%BE%E0%A4%93%E0%A4%82-%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AE%E0%A4%BF%E0%A4%82%E0%A4%97/dp/B0DLWN2V2G/?_encoding=UTF8&pd_rd_w=ZEGRe&content-id=amzn1.sym.039377bf-49e6-436c-8217-69b76620a0ea&pf_rd_p=039377bf-49e6-436c-8217-69b76620a0ea&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_kar_gw_pc_en_
+              - img "Hindcraft बालकनी और घर की सजावट के लिए लकड़ी की हवा की झंकार | लिविंग रूम के लिए 5 बेल हैंगिंग शोपीस | वास्तु और सकारात्मक ऊर्जा | महिलाओं और घर की सजावट के सामान के लिए हाउस वार्मिंग गिफ्ट" [ref=e929]
+            - link "EthoweDen चम्मच होल्डर कटलरी स्टैंड, मल्टीपर्पस स्टैंड, टेबल ऑर्गनाइज़र 3 लकड़ी के जार और एक आयरन स्टैंड के साथ. (शैली 2)" [ref=e931] [cursor=pointer]:
+              - /url: /-/hi/EthoweDen-%E0%A4%B9%E0%A5%8B%E0%A4%B2%E0%A5%8D%E0%A4%A1%E0%A4%B0-%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%88%E0%A4%82%E0%A4%A1-%E0%A4%AE%E0%A4%B2%E0%A5%8D%E0%A4%9F%E0%A5%80%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%AA%E0%A4%B8-%E0%A4%91%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A4%A8%E0%A4%BE%E0%A4%87%E0%A4%9C%E0%A4%BC%E0%A4%B0/dp/B0BHJPWFT2/?_encoding=UTF8&pd_rd_w=ZEGRe&content-id=amzn1.sym.039377bf-49e6-436c-8217-69b76620a0ea&pf_rd_p=039377bf-49e6-436c-8217-69b76620a0ea&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_kar_gw_pc_en_
+              - img "EthoweDen चम्मच होल्डर कटलरी स्टैंड, मल्टीपर्पस स्टैंड, टेबल ऑर्गनाइज़र 3 लकड़ी के जार और एक आयरन स्टैंड के साथ. (शैली 2)" [ref=e933]
+        - generic [ref=e935]:
+          - heading "किताबें में सर्वाधिक बिकने वाले" [level=2] [ref=e937]:
+            - generic [ref=e938]:
+              - generic [ref=e939]: किताबें में सर्वाधिक बिकने वाले
+              - generic [ref=e940]: किताबें में सर्वाधिक बिकने वाले
+          - generic [ref=e942]:
+            - 'link "It''s Easy to Be Healthy: Malaika''s Guide to Living a Good Life" [ref=e944] [cursor=pointer]':
+              - /url: /-/hi/Its-Easy-Be-Healthy-Malaikas/dp/9356405433/?_encoding=UTF8&pd_rd_w=Q8smC&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_976389031
+              - 'img "It''s Easy to Be Healthy: Malaika''s Guide to Living a Good Life" [ref=e946]'
+            - 'link "My First Library: Boxset of 10 Board Books for Kids (Pack 1) | Includes ABC, Numbers, Shapes, Colors, Wild Animals, Farm Animals & Pets, Birds, Fruits, Vegetables & Transport | Early Learning Board" [ref=e948] [cursor=pointer]':
+              - /url: /-/hi/My-First-Library-Vegetables-Transport/dp/9387779262/?_encoding=UTF8&pd_rd_w=Q8smC&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_976389031
+              - 'img "My First Library: Boxset of 10 Board Books for Kids (Pack 1) | Includes ABC, Numbers, Shapes, Colors, Wild Animals, Farm Animals & Pets, Birds, Fruits, Vegetables & Transport | Early Learning Board" [ref=e950]'
+            - link "Deewar Mein Ek Khidki Rahti Thi । दीवार में एक खिड़की रहती थी [ साहित्य अकादमी पुरस्कार से पुरस्कृत उपन्यास ]" [ref=e952] [cursor=pointer]:
+              - /url: /-/hi/Deewar-%E0%A4%B8%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%AF-%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%BE%E0%A4%B0-%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%83%E0%A4%A4-%E0%A4%89%E0%A4%AA%E0%A4%A8%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B8/dp/939282078X/?_encoding=UTF8&pd_rd_w=Q8smC&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_976389031
+              - img "Deewar Mein Ek Khidki Rahti Thi । दीवार में एक खिड़की रहती थी [ साहित्य अकादमी पुरस्कार से पुरस्कृत उपन्यास ]" [ref=e954]
+            - link "परमाणु आदतें - परमाणु आदतें (अंग्रेजी, पेपरबैक, स्पष्ट जेम्स)" [ref=e956] [cursor=pointer]:
+              - /url: /-/hi/%E0%A4%AA%E0%A4%B0%E0%A4%AE%E0%A4%BE%E0%A4%A3%E0%A5%81-%E0%A4%86%E0%A4%A6%E0%A4%A4%E0%A5%87%E0%A4%82-%E0%A4%85%E0%A4%82%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%9C%E0%A5%80-%E0%A4%AA%E0%A5%87%E0%A4%AA%E0%A4%B0%E0%A4%AC%E0%A5%88%E0%A4%95-%E0%A4%B8%E0%A5%8D%E0%A4%AA%E0%A4%B7%E0%A5%8D%E0%A4%9F/dp/1847941834/?_encoding=UTF8&pd_rd_w=Q8smC&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_976389031
+              - img "परमाणु आदतें - परमाणु आदतें (अंग्रेजी, पेपरबैक, स्पष्ट जेम्स)" [ref=e958]
+        - generic [ref=e960]:
+          - heading "50% तक की छूट | सरकारी एम्पोरियम से चुनिंदा कलेक्शन" [level=2] [ref=e962]:
+            - generic [ref=e963]:
+              - generic [ref=e964]: 50% तक की छूट | सरकारी एम्पोरियम से चुनिंदा कलेक्शन
+              - generic [ref=e965]: 50% तक की छूट | सरकारी एम्पोरियम से चुनिंदा कले…
+          - generic [ref=e967]:
+            - link "House of Himalayas Barnyard बाजरा बिस्कुट, झांगोरा बिस्कुट, 50% बिना पॉलिश किए हुए बाजरा, गुड़ मीठा, कोई परिष्कृत तेल नहीं, हस्तनिर्मित कुकीज़, स्वस्थ नाश्ता, महिलाओं के बने, उत्तराखंड से, 200g" [ref=e969] [cursor=pointer]:
+              - /url: /-/hi/House-Himalayas-Barnyard-%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%A8%E0%A4%BF%E0%A4%B0%E0%A5%8D%E0%A4%AE%E0%A4%BF%E0%A4%A4-%E0%A4%89%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0%E0%A4%BE%E0%A4%96%E0%A4%82%E0%A4%A1/dp/B0D7PPF7D2/?_encoding=UTF8&pd_rd_w=POdNc&content-id=amzn1.sym.627d1564-a0e7-4b43-932b-45033017495d&pf_rd_p=627d1564-a0e7-4b43-932b-45033017495d&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_kar_gw_pc_en_
+              - img "House of Himalayas Barnyard बाजरा बिस्कुट, झांगोरा बिस्कुट, 50% बिना पॉलिश किए हुए बाजरा, गुड़ मीठा, कोई परिष्कृत तेल नहीं, हस्तनिर्मित कुकीज़, स्वस्थ नाश्ता, महिलाओं के बने, उत्तराखंड से, 200g" [ref=e971]
+            - link "House of Himalayas पहाड़ी जाम्बू, प्राकृतिक सुगंधित हिमालयन जड़ी बूटी, प्याज लहसुन का विकल्प, धूप में सुखाया हुआ, महिलाओं द्वारा हाथ से काटा गया, उत्तराखंड से प्रामाणिक जड़ी बूटी, 20g" [ref=e973] [cursor=pointer]:
+              - /url: /-/hi/Himalayas-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%95%E0%A5%83%E0%A4%A4%E0%A4%BF%E0%A4%95-%E0%A4%B8%E0%A5%81%E0%A4%97%E0%A4%82%E0%A4%A7%E0%A4%BF%E0%A4%A4-%E0%A4%89%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0%E0%A4%BE%E0%A4%96%E0%A4%82%E0%A4%A1-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%E0%A4%A3%E0%A4%BF%E0%A4%95/dp/B0D7PP1W6W/?_encoding=UTF8&pd_rd_w=POdNc&content-id=amzn1.sym.627d1564-a0e7-4b43-932b-45033017495d&pf_rd_p=627d1564-a0e7-4b43-932b-45033017495d&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_kar_gw_pc_en_
+              - img "House of Himalayas पहाड़ी जाम्बू, प्राकृतिक सुगंधित हिमालयन जड़ी बूटी, प्याज लहसुन का विकल्प, धूप में सुखाया हुआ, महिलाओं द्वारा हाथ से काटा गया, उत्तराखंड से प्रामाणिक जड़ी बूटी, 20g" [ref=e975]
+            - link "Jash Pure Natural Mahua Nectar - 100% प्राकृतिक पेय मिश्रण, मल्टीविटामिन के साथ समृद्ध कोई अतिरिक्त चीनी/हनी/गुड़/दिनांक, बच्चों और वयस्कों के लिए, जशपुर की आदिवासी महिलाओं द्वारा तैयार की गई, 350g" [ref=e977] [cursor=pointer]:
+              - /url: /-/hi/Jash-Pure-Natural-Mahua-Nectar/dp/B0DS66J7QQ/?_encoding=UTF8&pd_rd_w=POdNc&content-id=amzn1.sym.627d1564-a0e7-4b43-932b-45033017495d&pf_rd_p=627d1564-a0e7-4b43-932b-45033017495d&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_kar_gw_pc_en_
+              - img "Jash Pure Natural Mahua Nectar - 100% प्राकृतिक पेय मिश्रण, मल्टीविटामिन के साथ समृद्ध कोई अतिरिक्त चीनी/हनी/गुड़/दिनांक, बच्चों और वयस्कों के लिए, जशपुर की आदिवासी महिलाओं द्वारा तैयार की गई, 350g" [ref=e979]
+            - link "House of Himalayas लाल चावल, उत्तराखंड से प्राकृतिक रूप से उगाए गए लाल चावल, ग्लूटेन फ्री, आयरन और फाइबर में उच्च, मधुमेह के अनुकूल, एंटीऑक्सीडेंट है, हिरलूम साबुत अनाज, 500g" [ref=e981] [cursor=pointer]:
+              - /url: /-/hi/House-Himalayas-%E0%A4%89%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0%E0%A4%BE%E0%A4%96%E0%A4%82%E0%A4%A1-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%95%E0%A5%83%E0%A4%A4%E0%A4%BF%E0%A4%95-%E0%A4%8F%E0%A4%82%E0%A4%9F%E0%A5%80%E0%A4%91%E0%A4%95%E0%A5%8D%E0%A4%B8%E0%A5%80%E0%A4%A1%E0%A5%87%E0%A4%82%E0%A4%9F/dp/B0D7PPN11X/?_encoding=UTF8&pd_rd_w=POdNc&content-id=amzn1.sym.627d1564-a0e7-4b43-932b-45033017495d&pf_rd_p=627d1564-a0e7-4b43-932b-45033017495d&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_kar_gw_pc_en_
+              - img "House of Himalayas लाल चावल, उत्तराखंड से प्राकृतिक रूप से उगाए गए लाल चावल, ग्लूटेन फ्री, आयरन और फाइबर में उच्च, मधुमेह के अनुकूल, एंटीऑक्सीडेंट है, हिरलूम साबुत अनाज, 500g" [ref=e983]
+        - generic [ref=e985]:
+          - heading "₹499 से कम में | पॉकेट फ्रेंडली फैशन" [level=2] [ref=e987]
+          - generic [ref=e988]:
+            - generic [ref=e989]:
+              - link "कपड़े" [ref=e991] [cursor=pointer]:
+                - /url: /-/hi/s/?_encoding=UTF8&bbn=1968256031&rh=n%3A1968256031%2Cp_36%3A-39900&pf_rd_i=1968256031&pf_rd_i=6648217031&pf_rd_m=A1K21FY43GMZF8&pf_rd_m=A1VBAL9TL5WCBF&pf_rd_s=merchandised-search-18&pf_rd_s=merchandised-search-7&pf_rd_t=101&ref=s9_acss_bw_cg_WWDTIMPC_2a1_w&pd_rd_w=33pNJ&content-id=amzn1.sym.dc9ba4a1-9cf5-4700-9ac0-f2f7dddad71c&pf_rd_p=dc9ba4a1-9cf5-4700-9ac0-f2f7dddad71c&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_unk
+                - img "कपड़े" [ref=e993]
+                - generic [ref=e995]: कपड़े
+              - link "बैकपैक्स" [ref=e997] [cursor=pointer]:
+                - /url: /-/hi/s/?_encoding=UTF8&i=shoes&bbn=1983338031&rh=n%3A1571283031%2Cn%3A1983338031%2Cn%3A17095063031%2Cp_36%3A-59900&dc=&pf_rd_i=6648217031&pf_rd_m=A1VBAL9TL5WCBF&pf_rd_s=merchandised-search-18&qid=1616412219&ref=sr_ex_p_n_feature_nineteen_0&pd_rd_w=33pNJ&content-id=amzn1.sym.dc9ba4a1-9cf5-4700-9ac0-f2f7dddad71c&pf_rd_p=dc9ba4a1-9cf5-4700-9ac0-f2f7dddad71c&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_unk
+                - img "बैकपैक्स" [ref=e999]
+                - generic [ref=e1001]: बैकपैक्स
+            - generic [ref=e1002]:
+              - link "जूते" [ref=e1004] [cursor=pointer]:
+                - /url: /-/hi/s/?_encoding=UTF8&i=shoes&bbn=1983338031&rh=n%3A1571283031%2Cn%3A1983338031%2Cn%3A17095063031%2Cp_36%3A-59900&dc=&pf_rd_i=6648217031&pf_rd_m=A1VBAL9TL5WCBF&pf_rd_s=merchandised-search-18&qid=1616412219&ref=sr_ex_p_n_feature_nineteen_0&pd_rd_w=33pNJ&content-id=amzn1.sym.dc9ba4a1-9cf5-4700-9ac0-f2f7dddad71c&pf_rd_p=dc9ba4a1-9cf5-4700-9ac0-f2f7dddad71c&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_unk
+                - img "जूते" [ref=e1006]
+                - generic [ref=e1008]: जूते
+              - link "सभी ऑफ़र देखें" [ref=e1010] [cursor=pointer]:
+                - /url: /-/hi/b/ref=sl_gw_feb20/?_encoding=UTF8&node=15124949031&pd_rd_w=33pNJ&content-id=amzn1.sym.dc9ba4a1-9cf5-4700-9ac0-f2f7dddad71c&pf_rd_p=dc9ba4a1-9cf5-4700-9ac0-f2f7dddad71c&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_unk
+                - img "सभी ऑफ़र देखें" [ref=e1012]
+                - generic [ref=e1014]: सभी ऑफ़र देखें
+          - link "₹499 से कम में | पॉकेट फ्रेंडली फैशन - सभी देखें" [ref=e1016] [cursor=pointer]:
+            - /url: /-/hi/b/?_encoding=UTF8&node=6648217031&pd_rd_w=33pNJ&content-id=amzn1.sym.dc9ba4a1-9cf5-4700-9ac0-f2f7dddad71c&pf_rd_p=dc9ba4a1-9cf5-4700-9ac0-f2f7dddad71c&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_unk
+            - generic [ref=e1017]:
+              - generic [ref=e1018]: सभी देखें
+              - generic [ref=e1019]: सभी देखें
+        - separator [ref=e1020]
+        - generic [ref=e1023]:
+          - generic [ref=e1024]:
+            - heading "₹70,348 से शुरू | मोटर बाइक" [level=2] [ref=e1025]
+            - link "See all offers" [ref=e1027] [cursor=pointer]:
+              - /url: /-/hi/b/?_encoding=UTF8&node=28253258031&pd_rd_w=aYXV6&content-id=amzn1.sym.45dd3a11-ea09-4f34-961f-5264e99fd4f7&pf_rd_p=45dd3a11-ea09-4f34-961f-5264e99fd4f7&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en4_
+          - list [ref=e1030]:
+            - listitem [ref=e1031]:
+              - link "HARLEY-DAVIDSON X एक्स-शोरूम के लिए 440 एस मोटरसाइकिल 440 सीसी मैट ब्लैक बुकिंग| 5 साल की वारंटी" [ref=e1033] [cursor=pointer]:
+                - /url: /-/hi/HARLEY-DAVIDSON-%E0%A4%8F%E0%A4%95%E0%A5%8D%E0%A4%B8-%E0%A4%B6%E0%A5%8B%E0%A4%B0%E0%A5%82%E0%A4%AE-%E0%A4%AE%E0%A5%8B%E0%A4%9F%E0%A4%B0%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%95%E0%A4%BF%E0%A4%B2-%E0%A4%AC%E0%A5%81%E0%A4%95%E0%A4%BF%E0%A4%82%E0%A4%97-%E0%A4%AE%E0%A5%87%E0%A4%B0%E0%A5%80-2025/dp/B0FDGY2KM1/?_encoding=UTF8&pd_rd_w=aYXV6&content-id=amzn1.sym.45dd3a11-ea09-4f34-961f-5264e99fd4f7&pf_rd_p=45dd3a11-ea09-4f34-961f-5264e99fd4f7&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en4_
+                - img "HARLEY-DAVIDSON X एक्स-शोरूम के लिए 440 एस मोटरसाइकिल 440 सीसी मैट ब्लैक बुकिंग| 5 साल की वारंटी" [ref=e1034]
+            - listitem [ref=e1035]:
+              - link "HARLEY-DAVIDSON X एक्स-शोरूम के लिए 440 ज्वलंत मोटरसाइकिल 440cc धातुई मोटी लाल बुकिंग | 5 साल की वारंटी" [ref=e1037] [cursor=pointer]:
+                - /url: /-/hi/HARLEY-DAVIDSON-%E0%A4%8F%E0%A4%95%E0%A5%8D%E0%A4%B8-%E0%A4%B6%E0%A5%8B%E0%A4%B0%E0%A5%82%E0%A4%AE-%E0%A4%9C%E0%A5%8D%E0%A4%B5%E0%A4%B2%E0%A4%82%E0%A4%A4-%E0%A4%AE%E0%A5%8B%E0%A4%9F%E0%A4%B0%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%95%E0%A4%BF%E0%A4%B2-%E0%A4%AE%E0%A5%87%E0%A4%B0%E0%A5%80-2025/dp/B0FDGWRMMN/?_encoding=UTF8&pd_rd_w=aYXV6&content-id=amzn1.sym.45dd3a11-ea09-4f34-961f-5264e99fd4f7&pf_rd_p=45dd3a11-ea09-4f34-961f-5264e99fd4f7&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en4_
+                - img "HARLEY-DAVIDSON X एक्स-शोरूम के लिए 440 ज्वलंत मोटरसाइकिल 440cc धातुई मोटी लाल बुकिंग | 5 साल की वारंटी" [ref=e1038]
+            - listitem [ref=e1039]:
+              - link "HARLEY-DAVIDSON X एक्स-शोरूम के लिए 440 एस मोटरसाइकिल 440 सीसी बाजा ऑरेंज बुकिंग| 5 साल की वारंटी" [ref=e1041] [cursor=pointer]:
+                - /url: /-/hi/HARLEY-DAVIDSON-%E0%A4%8F%E0%A4%95%E0%A5%8D%E0%A4%B8-%E0%A4%B6%E0%A5%8B%E0%A4%B0%E0%A5%82%E0%A4%AE-%E0%A4%AE%E0%A5%8B%E0%A4%9F%E0%A4%B0%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%95%E0%A4%BF%E0%A4%B2-%E0%A4%AC%E0%A5%81%E0%A4%95%E0%A4%BF%E0%A4%82%E0%A4%97-%E0%A4%AE%E0%A5%87%E0%A4%B0%E0%A5%80-2025/dp/B0FDGYB2T3/?_encoding=UTF8&pd_rd_w=aYXV6&content-id=amzn1.sym.45dd3a11-ea09-4f34-961f-5264e99fd4f7&pf_rd_p=45dd3a11-ea09-4f34-961f-5264e99fd4f7&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en4_
+                - img "HARLEY-DAVIDSON X एक्स-शोरूम के लिए 440 एस मोटरसाइकिल 440 सीसी बाजा ऑरेंज बुकिंग| 5 साल की वारंटी" [ref=e1042]
+            - listitem [ref=e1043]:
+              - link "HARLEY-DAVIDSON X एक्स-शोरूम के लिए 440 विविड मोटरसाइकिल 440cc गोल्डफिश सिल्वर बुकिंग | 5 साल की वारंटी" [ref=e1045] [cursor=pointer]:
+                - /url: /-/hi/HARLEY-DAVIDSON-%E0%A4%8F%E0%A4%95%E0%A5%8D%E0%A4%B8-%E0%A4%B6%E0%A5%8B%E0%A4%B0%E0%A5%82%E0%A4%AE-%E0%A4%AE%E0%A5%8B%E0%A4%9F%E0%A4%B0%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%95%E0%A4%BF%E0%A4%B2-%E0%A4%97%E0%A5%8B%E0%A4%B2%E0%A5%8D%E0%A4%A1%E0%A4%AB%E0%A4%BF%E0%A4%B6-%E0%A4%AE%E0%A5%87%E0%A4%B0%E0%A5%80-2025/dp/B0FDGV5VXF/?_encoding=UTF8&pd_rd_w=aYXV6&content-id=amzn1.sym.45dd3a11-ea09-4f34-961f-5264e99fd4f7&pf_rd_p=45dd3a11-ea09-4f34-961f-5264e99fd4f7&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en4_
+                - img "HARLEY-DAVIDSON X एक्स-शोरूम के लिए 440 विविड मोटरसाइकिल 440cc गोल्डफिश सिल्वर बुकिंग | 5 साल की वारंटी" [ref=e1046]
+            - listitem [ref=e1047]:
+              - link "HARLEY-DAVIDSON X एक्स-शोरूम के लिए 440 विविड मोटरसाइकिल 440cc मैटेलिक डार्क सिल्वर बुकिंग | 5 साल की वारंटी" [ref=e1049] [cursor=pointer]:
+                - /url: /-/hi/HARLEY-DAVIDSON-%E0%A4%8F%E0%A4%95%E0%A5%8D%E0%A4%B8-%E0%A4%B6%E0%A5%8B%E0%A4%B0%E0%A5%82%E0%A4%AE-%E0%A4%AE%E0%A5%8B%E0%A4%9F%E0%A4%B0%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%95%E0%A4%BF%E0%A4%B2-%E0%A4%AE%E0%A5%87%E0%A4%9F%E0%A5%88%E0%A4%B2%E0%A4%BF%E0%A4%95-%E0%A4%AE%E0%A5%87%E0%A4%B0%E0%A5%80-2025/dp/B0FDGY3Q18/?_encoding=UTF8&pd_rd_w=aYXV6&content-id=amzn1.sym.45dd3a11-ea09-4f34-961f-5264e99fd4f7&pf_rd_p=45dd3a11-ea09-4f34-961f-5264e99fd4f7&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en4_
+                - img "HARLEY-DAVIDSON X एक्स-शोरूम के लिए 440 विविड मोटरसाइकिल 440cc मैटेलिक डार्क सिल्वर बुकिंग | 5 साल की वारंटी" [ref=e1050]
+            - listitem [ref=e1051]:
+              - link "HARLEY-DAVIDSON X एक्स-शोरूम के लिए 440 विविड मोटरसाइकिल 440cc सरसों की बुकिंग | 5 साल की वारंटी" [ref=e1053] [cursor=pointer]:
+                - /url: /-/hi/HARLEY-DAVIDSON-%E0%A4%8F%E0%A4%95%E0%A5%8D%E0%A4%B8-%E0%A4%B6%E0%A5%8B%E0%A4%B0%E0%A5%82%E0%A4%AE-%E0%A4%AE%E0%A5%8B%E0%A4%9F%E0%A4%B0%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%95%E0%A4%BF%E0%A4%B2-%E0%A4%AC%E0%A5%81%E0%A4%95%E0%A4%BF%E0%A4%82%E0%A4%97-%E0%A4%AE%E0%A5%87%E0%A4%B0%E0%A5%80-2025/dp/B0FDGY3C8V/?_encoding=UTF8&pd_rd_w=aYXV6&content-id=amzn1.sym.45dd3a11-ea09-4f34-961f-5264e99fd4f7&pf_rd_p=45dd3a11-ea09-4f34-961f-5264e99fd4f7&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en4_
+                - img "HARLEY-DAVIDSON X एक्स-शोरूम के लिए 440 विविड मोटरसाइकिल 440cc सरसों की बुकिंग | 5 साल की वारंटी" [ref=e1054]
+            - listitem [ref=e1055]:
+              - link "Hero MotoCorp XTREME 125R FI ABS सीट DS (OBD2B) मोटरसाइकिलें/बाइक ब्लैक बुकिंग एक्स-शोरूम कीमत के लिए" [ref=e1057] [cursor=pointer]:
+                - /url: /-/hi/Hero-MotoCorp-XTREME-%E0%A4%AE%E0%A5%8B%E0%A4%9F%E0%A4%B0%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%95%E0%A4%BF%E0%A4%B2%E0%A5%87%E0%A4%82-%E0%A4%8F%E0%A4%95%E0%A5%8D%E0%A4%B8-%E0%A4%B6%E0%A5%8B%E0%A4%B0%E0%A5%82%E0%A4%AE/dp/B0FGY739Q2/?_encoding=UTF8&pd_rd_w=aYXV6&content-id=amzn1.sym.45dd3a11-ea09-4f34-961f-5264e99fd4f7&pf_rd_p=45dd3a11-ea09-4f34-961f-5264e99fd4f7&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en4_
+                - img "Hero MotoCorp XTREME 125R FI ABS सीट DS (OBD2B) मोटरसाइकिलें/बाइक ब्लैक बुकिंग एक्स-शोरूम कीमत के लिए" [ref=e1058]
+            - listitem [ref=e1059]:
+              - link "बजाज एवेंजर 220 क्रूज मोटरसाइकिल/मोटरबाइक - मून व्हाइट - एक्स-शोरूम" [ref=e1061] [cursor=pointer]:
+                - /url: /-/hi/%E0%A4%AC%E0%A4%9C%E0%A4%BE%E0%A4%9C-%E0%A4%8F%E0%A4%B5%E0%A5%87%E0%A4%82%E0%A4%9C%E0%A4%B0-%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A5%82%E0%A4%9C-%E0%A4%AE%E0%A5%8B%E0%A4%9F%E0%A4%B0%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%95%E0%A4%BF%E0%A4%B2-%E0%A4%AE%E0%A5%8B%E0%A4%9F%E0%A4%B0%E0%A4%AC%E0%A4%BE%E0%A4%87%E0%A4%95/dp/B0D988K4ZK/?_encoding=UTF8&pd_rd_w=aYXV6&content-id=amzn1.sym.45dd3a11-ea09-4f34-961f-5264e99fd4f7&pf_rd_p=45dd3a11-ea09-4f34-961f-5264e99fd4f7&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en4_
+                - img "बजाज एवेंजर 220 क्रूज मोटरसाइकिल/मोटरबाइक - मून व्हाइट - एक्स-शोरूम" [ref=e1062]
+            - listitem [ref=e1063]:
+              - link "बजाज एवेंजर 160 स्ट्रीट मोटरसाइकिल/मोटरबाइक - एबोनी ब्लैक (मेट) - एक्स-शोरूम" [ref=e1065] [cursor=pointer]:
+                - /url: /-/hi/%E0%A4%AC%E0%A4%9C%E0%A4%BE%E0%A4%9C-%E0%A4%8F%E0%A4%B5%E0%A5%87%E0%A4%82%E0%A4%9C%E0%A4%B0-%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%9F-%E0%A4%AE%E0%A5%8B%E0%A4%9F%E0%A4%B0%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%95%E0%A4%BF%E0%A4%B2-%E0%A4%AE%E0%A5%8B%E0%A4%9F%E0%A4%B0%E0%A4%AC%E0%A4%BE%E0%A4%87%E0%A4%95/dp/B0D987DGZH/?_encoding=UTF8&pd_rd_w=aYXV6&content-id=amzn1.sym.45dd3a11-ea09-4f34-961f-5264e99fd4f7&pf_rd_p=45dd3a11-ea09-4f34-961f-5264e99fd4f7&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en4_
+                - img "बजाज एवेंजर 160 स्ट्रीट मोटरसाइकिल/मोटरबाइक - एबोनी ब्लैक (मेट) - एक्स-शोरूम" [ref=e1066]
+            - listitem [ref=e1067]:
+              - link "Hero MotoCorp XTREME 125R ABS DSS (OBD2B) मोटरसाइकिल/बाइक ब्लैक बुकिंग एक्स-शोरूम कीमत के लिए" [ref=e1069] [cursor=pointer]:
+                - /url: /-/hi/Hero-MotoCorp-XTREME-%E0%A4%AE%E0%A5%8B%E0%A4%9F%E0%A4%B0%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%95%E0%A4%BF%E0%A4%B2-%E0%A4%8F%E0%A4%95%E0%A5%8D%E0%A4%B8-%E0%A4%B6%E0%A5%8B%E0%A4%B0%E0%A5%82%E0%A4%AE/dp/B0FGY7MNTK/?_encoding=UTF8&pd_rd_w=aYXV6&content-id=amzn1.sym.45dd3a11-ea09-4f34-961f-5264e99fd4f7&pf_rd_p=45dd3a11-ea09-4f34-961f-5264e99fd4f7&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en4_
+                - img "Hero MotoCorp XTREME 125R ABS DSS (OBD2B) मोटरसाइकिल/बाइक ब्लैक बुकिंग एक्स-शोरूम कीमत के लिए" [ref=e1070]
+            - listitem [ref=e1071]:
+              - link "बजाज पल्सर आरएस 200 बाइक/मोटरसाइकिल | सफेद" [ref=e1073] [cursor=pointer]:
+                - /url: /-/hi/%E0%A4%AC%E0%A4%9C%E0%A4%BE%E0%A4%9C-%E0%A4%AA%E0%A4%B2%E0%A5%8D%E0%A4%B8%E0%A4%B0-%E0%A4%86%E0%A4%B0%E0%A4%8F%E0%A4%B8-%E0%A4%AC%E0%A4%BE%E0%A4%87%E0%A4%95-%E0%A4%AE%E0%A5%8B%E0%A4%9F%E0%A4%B0%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%95%E0%A4%BF%E0%A4%B2/dp/B0D83Z7N75/?_encoding=UTF8&pd_rd_w=aYXV6&content-id=amzn1.sym.45dd3a11-ea09-4f34-961f-5264e99fd4f7&pf_rd_p=45dd3a11-ea09-4f34-961f-5264e99fd4f7&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en4_
+                - img "बजाज पल्सर आरएस 200 बाइक/मोटरसाइकिल | सफेद" [ref=e1074]
+            - listitem [ref=e1075]:
+              - link "बजाज डोमिनार डी 250 मोटरसाइकिल/मोटरबाइक - स्पार्कलींग ब्लैक - एक्स-शोरूम" [ref=e1077] [cursor=pointer]:
+                - /url: /-/hi/%E0%A4%AC%E0%A4%9C%E0%A4%BE%E0%A4%9C-%E0%A4%A1%E0%A5%8B%E0%A4%AE%E0%A4%BF%E0%A4%A8%E0%A4%BE%E0%A4%B0-250-%E0%A4%AE%E0%A5%8B%E0%A4%9F%E0%A4%B0%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%95%E0%A4%BF%E0%A4%B2-%E0%A4%AE%E0%A5%8B%E0%A4%9F%E0%A4%B0%E0%A4%AC%E0%A4%BE%E0%A4%87%E0%A4%95/dp/B0D83Z7KQJ/?_encoding=UTF8&pd_rd_w=aYXV6&content-id=amzn1.sym.45dd3a11-ea09-4f34-961f-5264e99fd4f7&pf_rd_p=45dd3a11-ea09-4f34-961f-5264e99fd4f7&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en4_
+                - img "बजाज डोमिनार डी 250 मोटरसाइकिल/मोटरबाइक - स्पार्कलींग ब्लैक - एक्स-शोरूम" [ref=e1078]
+            - listitem [ref=e1079]:
+              - link "बजाज पल्सर एनएस 125 मोटरसाइकिल/मोटरबाइक - फायर ऑरेंज - एक्स-शोरूम" [ref=e1081] [cursor=pointer]:
+                - /url: /-/hi/%E0%A4%AC%E0%A4%9C%E0%A4%BE%E0%A4%9C-%E0%A4%AA%E0%A4%B2%E0%A5%8D%E0%A4%B8%E0%A4%B0-%E0%A4%8F%E0%A4%A8%E0%A4%8F%E0%A4%B8-%E0%A4%AE%E0%A5%8B%E0%A4%9F%E0%A4%B0%E0%A4%B8%E0%A4%BE%E0%A4%87%E0%A4%95%E0%A4%BF%E0%A4%B2-%E0%A4%AE%E0%A5%8B%E0%A4%9F%E0%A4%B0%E0%A4%AC%E0%A4%BE%E0%A4%87%E0%A4%95/dp/B0F5XZDCPR/?_encoding=UTF8&pd_rd_w=aYXV6&content-id=amzn1.sym.45dd3a11-ea09-4f34-961f-5264e99fd4f7&pf_rd_p=45dd3a11-ea09-4f34-961f-5264e99fd4f7&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en4_
+                - img "बजाज पल्सर एनएस 125 मोटरसाइकिल/मोटरबाइक - फायर ऑरेंज - एक्स-शोरूम" [ref=e1082]
+        - separator [ref=e1084]
+        - generic [ref=e1087]:
+          - generic [ref=e1088]:
+            - heading "50% तक की छूट | घर और रसोई भंडारण" [level=2] [ref=e1089]
+            - link "See all offers" [ref=e1091] [cursor=pointer]:
+              - /url: /-/hi/b/?_encoding=UTF8&node=28253258031&pd_rd_w=RdWlM&content-id=amzn1.sym.2badecc8-9018-4568-9eec-d826a12284c1&pf_rd_p=2badecc8-9018-4568-9eec-d826a12284c1&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+          - list [ref=e1094]:
+            - listitem [ref=e1095]:
+              - link "Maison & Cuisine 12 शेल्फ फैंसी लेयर Collapsible ब्राउन वॉर्डरोब पोर्टेबल अलमीरा फ़ोल्ड करने योग्य रैक कपड़े के लिए..." [ref=e1097] [cursor=pointer]:
+                - /url: /-/hi/Maison-Cuisine-Collapsible-%E0%A4%91%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A4%A8%E0%A4%BE%E0%A4%87%E0%A4%9C%E0%A4%BC%E0%A4%B0-88370/dp/B0FZV2CRK3/?_encoding=UTF8&pd_rd_w=RdWlM&content-id=amzn1.sym.2badecc8-9018-4568-9eec-d826a12284c1&pf_rd_p=2badecc8-9018-4568-9eec-d826a12284c1&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "Maison & Cuisine 12 शेल्फ फैंसी लेयर Collapsible ब्राउन वॉर्डरोब पोर्टेबल अलमीरा फ़ोल्ड करने योग्य रैक कपड़े के लिए..." [ref=e1098]
+            - listitem [ref=e1099]:
+              - link "दस्तकारी लकड़ी का आयरन प्रेस होल्डर छोटे और मध्यम Ir0n के लिए - वॉल माउंट आयरन स्टैंड वायर ऑर्गनाइज़र के साथ | मैंगो वुड..." [ref=e1101] [cursor=pointer]:
+                - /url: /-/hi/%E0%A4%A6%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%80-%E0%A4%B2%E0%A4%95%E0%A4%A1%E0%A4%BC%E0%A5%80-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8-%E0%A4%B9%E0%A5%8B%E0%A4%B2%E0%A5%8D%E0%A4%A1%E0%A4%B0-%E0%A4%AE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%AE/dp/B0DQ1L1FSG/?_encoding=UTF8&pd_rd_w=RdWlM&content-id=amzn1.sym.2badecc8-9018-4568-9eec-d826a12284c1&pf_rd_p=2badecc8-9018-4568-9eec-d826a12284c1&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "दस्तकारी लकड़ी का आयरन प्रेस होल्डर छोटे और मध्यम Ir0n के लिए - वॉल माउंट आयरन स्टैंड वायर ऑर्गनाइज़र के साथ | मैंगो वुड..." [ref=e1102]
+            - listitem [ref=e1103]:
+              - link "ZOVIRA बड़े बंधनेवाला लाँड्री हैम्पर, 45L क्षमता, हैंडल के साथ सजावटी पैटर्न भंडारण टोकरी, कपड़े, खिलौने, बिस्तर के लिए..." [ref=e1105] [cursor=pointer]:
+                - /url: /-/hi/ZOVIRA-%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A4%A8%E0%A5%87%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A4%BE-%E0%A4%B2%E0%A4%BE%E0%A4%81%E0%A4%A1%E0%A5%8D%E0%A4%B0%E0%A5%80-%E0%A4%B9%E0%A5%88%E0%A4%AE%E0%A5%8D%E0%A4%AA%E0%A4%B0-%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%AE%E0%A4%A4%E0%A4%BE/dp/B0FV8QXXZ4/?_encoding=UTF8&pd_rd_w=RdWlM&content-id=amzn1.sym.2badecc8-9018-4568-9eec-d826a12284c1&pf_rd_p=2badecc8-9018-4568-9eec-d826a12284c1&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "ZOVIRA बड़े बंधनेवाला लाँड्री हैम्पर, 45L क्षमता, हैंडल के साथ सजावटी पैटर्न भंडारण टोकरी, कपड़े, खिलौने, बिस्तर के लिए..." [ref=e1106]
+            - listitem [ref=e1107]:
+              - link "Dwell dapper | बेलनाकार टूथब्रश होल्डर | हाथ से तैयार किया गया | बहुउद्देश्यीय पेन होल्डर, रिमोट होल्डर | कंक्रीट से बना..." [ref=e1109] [cursor=pointer]:
+                - /url: /-/hi/dapper-%E0%A4%AC%E0%A5%87%E0%A4%B2%E0%A4%A8%E0%A4%BE%E0%A4%95%E0%A4%BE%E0%A4%B0-%E0%A4%9F%E0%A5%82%E0%A4%A5%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%B6-%E0%A4%AC%E0%A4%B9%E0%A5%81%E0%A4%89%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%87%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A5%80%E0%A4%AF-%E0%A4%95%E0%A4%82%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%9F/dp/B0DBF6K4CP/?_encoding=UTF8&pd_rd_w=RdWlM&content-id=amzn1.sym.2badecc8-9018-4568-9eec-d826a12284c1&pf_rd_p=2badecc8-9018-4568-9eec-d826a12284c1&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "Dwell dapper | बेलनाकार टूथब्रश होल्डर | हाथ से तैयार किया गया | बहुउद्देश्यीय पेन होल्डर, रिमोट होल्डर | कंक्रीट से बना..." [ref=e1110]
+            - listitem [ref=e1111]:
+              - link "चिपकने वाला दीवार माउंट पारदर्शी (फोटो फ्रेम नाखून, 10.0, गणना)" [ref=e1113] [cursor=pointer]:
+                - /url: /-/hi/%E0%A4%9A%E0%A4%BF%E0%A4%AA%E0%A4%95%E0%A4%A8%E0%A5%87-%E0%A4%A6%E0%A5%80%E0%A4%B5%E0%A4%BE%E0%A4%B0-%E0%A4%AE%E0%A4%BE%E0%A4%89%E0%A4%82%E0%A4%9F-%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%B0%E0%A5%8D%E0%A4%B6%E0%A5%80-%E0%A4%AB%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%AE/dp/B0GKV2711X/?_encoding=UTF8&pd_rd_w=RdWlM&content-id=amzn1.sym.2badecc8-9018-4568-9eec-d826a12284c1&pf_rd_p=2badecc8-9018-4568-9eec-d826a12284c1&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "चिपकने वाला दीवार माउंट पारदर्शी (फोटो फ्रेम नाखून, 10.0, गणना)" [ref=e1114]
+            - listitem [ref=e1115]:
+              - link "IDITRI EXPORT -स्टैकेबल शू स्टोरेज बॉक्स फ्रंट ओपनिंग डोर के साथ, कोठरी के लिए पारदर्शी प्लास्टिक स्नीकर ऑर्गनाइज़र,..." [ref=e1117] [cursor=pointer]:
+                - /url: /-/hi/%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%88%E0%A4%95%E0%A5%87%E0%A4%AC%E0%A4%B2-%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%B0%E0%A5%8D%E0%A4%B6%E0%A5%80-%E0%A4%AA%E0%A5%8D%E0%A4%B2%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A4%BF%E0%A4%95-%E0%A4%91%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A4%A8%E0%A4%BE%E0%A4%87%E0%A4%9C%E0%A4%BC%E0%A4%B0-%E0%A4%AE%E0%A5%89%E0%A4%A1%E0%A5%8D%E0%A4%AF%E0%A5%82%E0%A4%B2%E0%A4%B0/dp/B0G34PKGKH/?_encoding=UTF8&pd_rd_w=RdWlM&content-id=amzn1.sym.2badecc8-9018-4568-9eec-d826a12284c1&pf_rd_p=2badecc8-9018-4568-9eec-d826a12284c1&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "IDITRI EXPORT -स्टैकेबल शू स्टोरेज बॉक्स फ्रंट ओपनिंग डोर के साथ, कोठरी के लिए पारदर्शी प्लास्टिक स्नीकर ऑर्गनाइज़र,..." [ref=e1118]
+            - listitem [ref=e1119]:
+              - link "AKX 4 लेयर प्लास्टिक स्टोरेज कंटेनर ढक्कन के साथ, मल्टीपर्पस क्लियर स्टैकेबल और कैरी बॉक्स, पोर्टेबल क्राफ्ट ऑर्गनाइज़र..." [ref=e1121] [cursor=pointer]:
+                - /url: /-/hi/%E0%A4%AA%E0%A5%8D%E0%A4%B2%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A4%BF%E0%A4%95-%E0%A4%AE%E0%A4%B2%E0%A5%8D%E0%A4%9F%E0%A5%80%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%AA%E0%A4%B8-%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%88%E0%A4%95%E0%A5%87%E0%A4%AC%E0%A4%B2-%E0%A4%AA%E0%A5%8B%E0%A4%B0%E0%A5%8D%E0%A4%9F%E0%A5%87%E0%A4%AC%E0%A4%B2-%E0%A4%91%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A4%A8%E0%A4%BE%E0%A4%87%E0%A4%9C%E0%A4%BC%E0%A4%B0/dp/B0GJ79LY79/?_encoding=UTF8&pd_rd_w=RdWlM&content-id=amzn1.sym.2badecc8-9018-4568-9eec-d826a12284c1&pf_rd_p=2badecc8-9018-4568-9eec-d826a12284c1&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "AKX 4 लेयर प्लास्टिक स्टोरेज कंटेनर ढक्कन के साथ, मल्टीपर्पस क्लियर स्टैकेबल और कैरी बॉक्स, पोर्टेबल क्राफ्ट ऑर्गनाइज़र..." [ref=e1122]
+            - listitem [ref=e1123]:
+              - link "STELITE घर के लिए प्लास्टिक शू रैक - बेडरूम, एंट्रीवे और कॉर्नर उपयोग के लिए स्टैकेबल और कोलैप्सिबल शू स्टैंड ऑर्गनाइज़र..." [ref=e1125] [cursor=pointer]:
+                - /url: /-/hi/STELITE-%E0%A4%B2%E0%A4%BF%E0%A4%8F-%E0%A4%AA%E0%A5%8D%E0%A4%B2%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A4%BF%E0%A4%95-%E0%A4%B0%E0%A5%88%E0%A4%95-%E0%A4%95%E0%A5%8B%E0%A4%B2%E0%A5%88%E0%A4%AA%E0%A5%8D%E0%A4%B8%E0%A4%BF%E0%A4%AC%E0%A4%B2/dp/B0G4CK7YFW/?_encoding=UTF8&pd_rd_w=RdWlM&content-id=amzn1.sym.2badecc8-9018-4568-9eec-d826a12284c1&pf_rd_p=2badecc8-9018-4568-9eec-d826a12284c1&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "STELITE घर के लिए प्लास्टिक शू रैक - बेडरूम, एंट्रीवे और कॉर्नर उपयोग के लिए स्टैकेबल और कोलैप्सिबल शू स्टैंड ऑर्गनाइज़र..." [ref=e1126]
+            - listitem [ref=e1127]:
+              - link "बाथरूम के लिए प्लास्टिक टूथब्रश होल्डर | वॉल माउंटेड टूथब्रश होल्डर | टूथब्रश के लिए टूथब्रश होल्डर | दीवार के लिए..." [ref=e1129] [cursor=pointer]:
+                - /url: /-/hi/%E0%A4%AC%E0%A4%BE%E0%A4%A5%E0%A4%B0%E0%A5%82%E0%A4%AE-%E0%A4%AA%E0%A5%8D%E0%A4%B2%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A4%BF%E0%A4%95-%E0%A4%9F%E0%A5%82%E0%A4%A5%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%B6-%E0%A4%B9%E0%A5%8B%E0%A4%B2%E0%A5%8D%E0%A4%A1%E0%A4%B0-%E0%A4%AE%E0%A4%BE%E0%A4%89%E0%A4%82%E0%A4%9F%E0%A5%87%E0%A4%A1/dp/B0GDTTHLHK/?_encoding=UTF8&pd_rd_w=RdWlM&content-id=amzn1.sym.2badecc8-9018-4568-9eec-d826a12284c1&pf_rd_p=2badecc8-9018-4568-9eec-d826a12284c1&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "बाथरूम के लिए प्लास्टिक टूथब्रश होल्डर | वॉल माउंटेड टूथब्रश होल्डर | टूथब्रश के लिए टूथब्रश होल्डर | दीवार के लिए..." [ref=e1130]
+            - listitem [ref=e1131]:
+              - link "Taglich लकड़ी का हैंगर - मल्टीपर्पस एडजस्टेबल 8 हुक क्लोसेट लकड़ी का हैंगर अधोवस्त्र, बेल्ट, स्कार्फ, टाई, गारमेंट,..." [ref=e1133] [cursor=pointer]:
+                - /url: /-/hi/Taglich-%E0%A4%B2%E0%A4%95%E0%A4%A1%E0%A4%BC%E0%A5%80-%E0%A4%B9%E0%A5%88%E0%A4%82%E0%A4%97%E0%A4%B0-%E0%A4%AE%E0%A4%B2%E0%A5%8D%E0%A4%9F%E0%A5%80%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%AA%E0%A4%B8-%E0%A4%91%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A4%A8%E0%A4%BE%E0%A4%87%E0%A4%9C%E0%A4%BC%E0%A4%B0/dp/B0F2B48JHP/?_encoding=UTF8&pd_rd_w=RdWlM&content-id=amzn1.sym.2badecc8-9018-4568-9eec-d826a12284c1&pf_rd_p=2badecc8-9018-4568-9eec-d826a12284c1&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "Taglich लकड़ी का हैंगर - मल्टीपर्पस एडजस्टेबल 8 हुक क्लोसेट लकड़ी का हैंगर अधोवस्त्र, बेल्ट, स्कार्फ, टाई, गारमेंट,..." [ref=e1134]
+            - listitem [ref=e1135]:
+              - link "बाथरूम/किचन कॉर्नर स्टोरेज ऑर्गनाइज़र शेल्फ | वॉल माउंटेड शावर कैडी रैक | चिपकने वाला कोई ड्रिलिंग स्टोरेज रैक बाथरूम..." [ref=e1137] [cursor=pointer]:
+                - /url: /-/hi/%E0%A4%91%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A4%A8%E0%A4%BE%E0%A4%87%E0%A4%9C%E0%A4%BC%E0%A4%B0-%E0%A4%A1%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%B2%E0%A4%BF%E0%A4%82%E0%A4%97-%E0%A4%8F%E0%A4%95%E0%A5%8D%E0%A4%B8%E0%A5%87%E0%A4%B8%E0%A4%B0%E0%A5%80%E0%A4%9C-%E0%A4%9F%E0%A5%89%E0%A4%AF%E0%A4%B2%E0%A5%87%E0%A4%9F%E0%A4%B0%E0%A5%80%E0%A4%9C%E0%A4%BC-%E0%A4%8F%E0%A4%B8%E0%A5%87%E0%A4%82%E0%A4%B6%E0%A4%BF%E0%A4%AF%E0%A4%B2/dp/B0FMQ61DRN/?_encoding=UTF8&pd_rd_w=RdWlM&content-id=amzn1.sym.2badecc8-9018-4568-9eec-d826a12284c1&pf_rd_p=2badecc8-9018-4568-9eec-d826a12284c1&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "बाथरूम/किचन कॉर्नर स्टोरेज ऑर्गनाइज़र शेल्फ | वॉल माउंटेड शावर कैडी रैक | चिपकने वाला कोई ड्रिलिंग स्टोरेज रैक बाथरूम..." [ref=e1138]
+            - listitem [ref=e1139]:
+              - link "Zapsol सिलिकॉन टॉयलेट क्लीनिंग ब्रश बाथरूम क्लीनिंग एक्सेसरीज़ टॉयलेट ब्रश होल्डर स्टैंड के साथ कमोड क्लीनिंग ब्रश..." [ref=e1141] [cursor=pointer]:
+                - /url: /-/hi/Zapsol-%E0%A4%B8%E0%A4%BF%E0%A4%B2%E0%A4%BF%E0%A4%95%E0%A5%89%E0%A4%A8-%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A5%80%E0%A4%A8%E0%A4%BF%E0%A4%82%E0%A4%97-%E0%A4%8F%E0%A4%95%E0%A5%8D%E0%A4%B8%E0%A5%87%E0%A4%B8%E0%A4%B0%E0%A5%80%E0%A4%9C%E0%A4%BC-%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A5%8B%E0%A4%B8%E0%A5%87%E0%A4%9F/dp/B0F4P69K4K/?_encoding=UTF8&pd_rd_w=RdWlM&content-id=amzn1.sym.2badecc8-9018-4568-9eec-d826a12284c1&pf_rd_p=2badecc8-9018-4568-9eec-d826a12284c1&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "Zapsol सिलिकॉन टॉयलेट क्लीनिंग ब्रश बाथरूम क्लीनिंग एक्सेसरीज़ टॉयलेट ब्रश होल्डर स्टैंड के साथ कमोड क्लीनिंग ब्रश..." [ref=e1142]
+            - listitem [ref=e1143]:
+              - link "Sh NasimaNon बुना हुआ फ़ोल्ड करने योग्य 70 लीटर लॉन्ड्री बैग/स्टोरेज बास्केट/बिन ढक्कन और हैंडल के साथ कपड़े धोने के..." [ref=e1145] [cursor=pointer]:
+                - /url: /-/hi/NasimaNon-%E0%A4%AB%E0%A4%BC%E0%A5%8B%E0%A4%B2%E0%A5%8D%E0%A4%A1-%E0%A4%B2%E0%A5%89%E0%A4%A8%E0%A5%8D%E0%A4%A1%E0%A5%8D%E0%A4%B0%E0%A5%80-%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%9C-%E0%A4%AC%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%87%E0%A4%9F/dp/B0BVG76ZF2/?_encoding=UTF8&pd_rd_w=RdWlM&content-id=amzn1.sym.2badecc8-9018-4568-9eec-d826a12284c1&pf_rd_p=2badecc8-9018-4568-9eec-d826a12284c1&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "Sh NasimaNon बुना हुआ फ़ोल्ड करने योग्य 70 लीटर लॉन्ड्री बैग/स्टोरेज बास्केट/बिन ढक्कन और हैंडल के साथ कपड़े धोने के..." [ref=e1146]
+            - listitem [ref=e1147]:
+              - link "Puisa हार्ड ब्रिसल क्रेविस क्लीनिंग ब्रश - मल्टीफंक्शनल गैप क्लीनिंग ब्रश, घरेलू उपयोग, घर, रसोई, बाथरूम, खिड़की, वाहन,..." [ref=e1149] [cursor=pointer]:
+                - /url: /-/hi/Puisa-%E0%A4%B9%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A1-%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%B8%E0%A4%B2-%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B5%E0%A4%BF%E0%A4%B8-%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A5%80%E0%A4%A8%E0%A4%BF%E0%A4%82%E0%A4%97/dp/B0CZWYNGXQ/?_encoding=UTF8&pd_rd_w=RdWlM&content-id=amzn1.sym.2badecc8-9018-4568-9eec-d826a12284c1&pf_rd_p=2badecc8-9018-4568-9eec-d826a12284c1&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "Puisa हार्ड ब्रिसल क्रेविस क्लीनिंग ब्रश - मल्टीफंक्शनल गैप क्लीनिंग ब्रश, घरेलू उपयोग, घर, रसोई, बाथरूम, खिड़की, वाहन,..." [ref=e1150]
+            - listitem [ref=e1151]:
+              - link "My Dream Carts Ganesh Om Chakra की होल्डर होम डेकॉर आइटम के लिए | स्टाइलिश की हैंगर वॉल माउंटेड | हैंडीक्राफ्ट की चेन..." [ref=e1153] [cursor=pointer]:
+                - /url: /-/hi/My-Dream-Carts-%E0%A4%B9%E0%A5%88%E0%A4%82%E0%A4%A1%E0%A5%80%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%AB%E0%A5%8D%E0%A4%9F-%E0%A4%91%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A4%A8%E0%A4%BE%E0%A4%87%E0%A4%9C%E0%A4%BC%E0%A4%B0/dp/B0C5XT4N24/?_encoding=UTF8&pd_rd_w=RdWlM&content-id=amzn1.sym.2badecc8-9018-4568-9eec-d826a12284c1&pf_rd_p=2badecc8-9018-4568-9eec-d826a12284c1&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "My Dream Carts Ganesh Om Chakra की होल्डर होम डेकॉर आइटम के लिए | स्टाइलिश की हैंगर वॉल माउंटेड | हैंडीक्राफ्ट की चेन..." [ref=e1154]
+            - listitem [ref=e1155]:
+              - link "SHIBUI जीन्स, स्वेटर और टी-शर्ट के लिए फ़ोल्ड करने योग्य अलमारी कपड़े ऑर्गनाइज़र - 5 ग्रिड क्लोसेट ऑर्गनाइज़र बॉक्स |..." [ref=e1157] [cursor=pointer]:
+                - /url: /-/hi/SHIBUI-%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%9F%E0%A4%B0-%E0%A4%9F%E0%A5%80-%E0%A4%B6%E0%A4%B0%E0%A5%8D%E0%A4%9F-%E0%A4%AB%E0%A4%BC%E0%A5%8B%E0%A4%B2%E0%A5%8D%E0%A4%A1-%E0%A4%91%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A4%A8%E0%A4%BE%E0%A4%87%E0%A4%9C%E0%A4%BC%E0%A4%B0/dp/B0BNQFPWL8/?_encoding=UTF8&pd_rd_w=RdWlM&content-id=amzn1.sym.2badecc8-9018-4568-9eec-d826a12284c1&pf_rd_p=2badecc8-9018-4568-9eec-d826a12284c1&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "SHIBUI जीन्स, स्वेटर और टी-शर्ट के लिए फ़ोल्ड करने योग्य अलमारी कपड़े ऑर्गनाइज़र - 5 ग्रिड क्लोसेट ऑर्गनाइज़र बॉक्स |..." [ref=e1158]
+            - listitem [ref=e1159]:
+              - link "हुक के साथ क्लॉथ ड्राईिंग रोप (क्लिप के साथ 1 पीस रस्सी) इलास्टिक क्लॉथ हैंगिंग रोप 12 क्लिप्स के साथ | यात्रा, घर और..." [ref=e1161] [cursor=pointer]:
+                - /url: /-/hi/%E0%A4%A1%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%88%E0%A4%BF%E0%A4%82%E0%A4%97-%E0%A4%87%E0%A4%B2%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A4%BF%E0%A4%95-%E0%A4%B9%E0%A5%88%E0%A4%82%E0%A4%97%E0%A4%BF%E0%A4%82%E0%A4%97-%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%BF%E0%A4%AA%E0%A5%8D%E0%A4%B8-Sukhane/dp/B0FGJC41Z5/?_encoding=UTF8&pd_rd_w=RdWlM&content-id=amzn1.sym.2badecc8-9018-4568-9eec-d826a12284c1&pf_rd_p=2badecc8-9018-4568-9eec-d826a12284c1&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "हुक के साथ क्लॉथ ड्राईिंग रोप (क्लिप के साथ 1 पीस रस्सी) इलास्टिक क्लॉथ हैंगिंग रोप 12 क्लिप्स के साथ | यात्रा, घर और..." [ref=e1162]
+            - listitem [ref=e1163]:
+              - link "TARGET HYGIENE पॉप अप टेबल टॉप टिशू पेपर होल्डर डिस्पेंसर फ्री 2 टिशू रिफिल 2 प्लाई पॉप अप सॉफ्ट फेशियल टिशू पेपर नैपकिन..." [ref=e1165] [cursor=pointer]:
+                - /url: /-/hi/TARGET-HYGIENE-%E0%A4%B9%E0%A5%8B%E0%A4%B2%E0%A5%8D%E0%A4%A1%E0%A4%B0-%E0%A4%A1%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%AA%E0%A5%87%E0%A4%82%E0%A4%B8%E0%A4%B0-%E0%A4%AB%E0%A5%87%E0%A4%B6%E0%A4%BF%E0%A4%AF%E0%A4%B2/dp/B08J47JDH7/?_encoding=UTF8&pd_rd_w=RdWlM&content-id=amzn1.sym.2badecc8-9018-4568-9eec-d826a12284c1&pf_rd_p=2badecc8-9018-4568-9eec-d826a12284c1&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "TARGET HYGIENE पॉप अप टेबल टॉप टिशू पेपर होल्डर डिस्पेंसर फ्री 2 टिशू रिफिल 2 प्लाई पॉप अप सॉफ्ट फेशियल टिशू पेपर नैपकिन..." [ref=e1166]
+            - listitem [ref=e1167]:
+              - link "Styxon प्लास्टिक डेस्कटॉप स्टोरेज बॉक्स ऑर्गनाइज़र दराज, स्टैकेबल लार्ज कैपेसिटी विविध कंटेनर, ज्वेलरी केस कॉस्मेटिक..." [ref=e1169] [cursor=pointer]:
+                - /url: /-/hi/Styxon-%E0%A4%AA%E0%A5%8D%E0%A4%B2%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A4%BF%E0%A4%95-%E0%A4%91%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A4%A8%E0%A4%BE%E0%A4%87%E0%A4%9C%E0%A4%BC%E0%A4%B0-%E0%A4%95%E0%A5%89%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A5%87%E0%A4%9F%E0%A4%BF%E0%A4%95-%E0%A4%91%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A4%A8%E0%A4%BE%E0%A4%87%E0%A4%9C%E0%A5%87%E0%A4%B6%E0%A4%A8/dp/B0B84BYXPS/?_encoding=UTF8&pd_rd_w=RdWlM&content-id=amzn1.sym.2badecc8-9018-4568-9eec-d826a12284c1&pf_rd_p=2badecc8-9018-4568-9eec-d826a12284c1&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "Styxon प्लास्टिक डेस्कटॉप स्टोरेज बॉक्स ऑर्गनाइज़र दराज, स्टैकेबल लार्ज कैपेसिटी विविध कंटेनर, ज्वेलरी केस कॉस्मेटिक..." [ref=e1170]
+            - listitem [ref=e1171]:
+              - link "FURNEASER Tardis वुडन शू रैक कॉम्बो होम स्टोरेज ऑर्गनाइज़र शू रैक कैबिनेट स्लिपर फुटवियर स्टैंड रैक 12 शेल्फ, 20-24 पेयर..." [ref=e1173] [cursor=pointer]:
+                - /url: /-/hi/FURNEASER-%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%9C-%E0%A4%91%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A4%A8%E0%A4%BE%E0%A4%87%E0%A4%9C%E0%A4%BC%E0%A4%B0-%E0%A4%95%E0%A5%88%E0%A4%AC%E0%A4%BF%E0%A4%A8%E0%A5%87%E0%A4%9F-%E0%A4%8F%E0%A4%95%E0%A5%8D%E0%A4%B8%E0%A5%8B%E0%A4%9F%E0%A4%BF%E0%A4%95/dp/B0FBKF6JDN/?_encoding=UTF8&pd_rd_w=RdWlM&content-id=amzn1.sym.2badecc8-9018-4568-9eec-d826a12284c1&pf_rd_p=2badecc8-9018-4568-9eec-d826a12284c1&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "FURNEASER Tardis वुडन शू रैक कॉम्बो होम स्टोरेज ऑर्गनाइज़र शू रैक कैबिनेट स्लिपर फुटवियर स्टैंड रैक 12 शेल्फ, 20-24 पेयर..." [ref=e1174]
+            - listitem [ref=e1175]:
+              - link "Dreamlover 1 पीस हरा मल्टीपर्पस प्लास्टिक फ़ोल्ड करने योग्य स्टोरेज बास्केट हैंडल के साथ (स्टोगेरे का 10 लीटर)" [ref=e1177] [cursor=pointer]:
+                - /url: /-/hi/Dreamlover-%E0%A4%AE%E0%A4%B2%E0%A5%8D%E0%A4%9F%E0%A5%80%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%AA%E0%A4%B8-%E0%A4%AA%E0%A5%8D%E0%A4%B2%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A4%BF%E0%A4%95-%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%9C-%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8B%E0%A4%97%E0%A5%87%E0%A4%B0%E0%A5%87/dp/B0C4TSZPMW/?_encoding=UTF8&pd_rd_w=RdWlM&content-id=amzn1.sym.2badecc8-9018-4568-9eec-d826a12284c1&pf_rd_p=2badecc8-9018-4568-9eec-d826a12284c1&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "Dreamlover 1 पीस हरा मल्टीपर्पस प्लास्टिक फ़ोल्ड करने योग्य स्टोरेज बास्केट हैंडल के साथ (स्टोगेरे का 10 लीटर)" [ref=e1178]
+        - separator [ref=e1180]
+        - generic [ref=e1182]:
+          - heading "40% तक की छूट | आपके नज़दीकी स्टोर से इलेक्ट्रॉनिक उत्पाद" [level=2] [ref=e1184]:
+            - generic [ref=e1185]:
+              - generic [ref=e1186]: 40% तक की छूट | आपके नज़दीकी स्टोर से इलेक्ट्रॉनिक उत्पाद
+              - generic [ref=e1187]: 40% तक की छूट | आपके नज़दीकी स्टोर से इलेक्ट्रॉन…
+          - generic [ref=e1189]:
+            - link "Ant Esports MK800 प्रो वायर्ड मेचा मेम्ब्रेन बैकलिट गेमिंग कीबोर्ड 87 कीज़ के साथ स्टर्डी और लाइटवेट कॉम्पैक्ट न्यूमेरिक पैड कीबोर्ड होम इंटरनेट कैफे गेम रूम ऑफिस_ ग्रे (धूसर), बेज, ऑरेंज (नारंगी)" [ref=e1191] [cursor=pointer]:
+              - /url: /-/hi/Ant-Esports-MK800-%E0%A4%AE%E0%A5%87%E0%A4%AE%E0%A5%8D%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%A8-%E0%A4%95%E0%A5%89%E0%A4%AE%E0%A5%8D%E0%A4%AA%E0%A5%88%E0%A4%95%E0%A5%8D%E0%A4%9F/dp/B0DFCW6K1S/?_encoding=UTF8&pd_rd_w=LeonX&content-id=amzn1.sym.c8de7c9b-d8f8-461f-9851-e85127e1e71d&pf_rd_p=c8de7c9b-d8f8-461f-9851-e85127e1e71d&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+              - img "Ant Esports MK800 प्रो वायर्ड मेचा मेम्ब्रेन बैकलिट गेमिंग कीबोर्ड 87 कीज़ के साथ स्टर्डी और लाइटवेट कॉम्पैक्ट न्यूमेरिक पैड कीबोर्ड होम इंटरनेट कैफे गेम रूम ऑफिस_ ग्रे (धूसर), बेज, ऑरेंज (नारंगी)" [ref=e1193]
+            - link "SanDisk 4TB एक्सट्रीम प्रो पोर्टेबल SSD 2000MB/s R/ W, IP65 पानी और धूल प्रतिरोध, मेटल एनक्लोजर, PC, मैक और टाइपC स्मार्टफ़ोन के साथ 3 मीटर ड्रॉप प्रोटेक्शन संगत, 5Y वारंटी, बाहरी SSD" [ref=e1195] [cursor=pointer]:
+              - /url: /-/hi/SanDisk-%E0%A4%8F%E0%A4%95%E0%A5%8D%E0%A4%B8%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AE-%E0%A4%AA%E0%A5%8B%E0%A4%B0%E0%A5%8D%E0%A4%9F%E0%A5%87%E0%A4%AC%E0%A4%B2-%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%9F%E0%A4%AB%E0%A4%BC%E0%A5%8B%E0%A4%A8-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%8B%E0%A4%9F%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%B6%E0%A4%A8/dp/B08RX3343D/?_encoding=UTF8&pd_rd_w=LeonX&content-id=amzn1.sym.c8de7c9b-d8f8-461f-9851-e85127e1e71d&pf_rd_p=c8de7c9b-d8f8-461f-9851-e85127e1e71d&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+              - img "SanDisk 4TB एक्सट्रीम प्रो पोर्टेबल SSD 2000MB/s R/ W, IP65 पानी और धूल प्रतिरोध, मेटल एनक्लोजर, PC, मैक और टाइपC स्मार्टफ़ोन के साथ 3 मीटर ड्रॉप प्रोटेक्शन संगत, 5Y वारंटी, बाहरी SSD" [ref=e1197]
+            - link "Lenovo Legion 7 Intel Core i9-12900HX 16\" (40.64cm) QHD IPS 165Hz 500Nits गेमिंग लैपटॉप (32GB/1TB SSD/Win 11/Office 2021/NVIDIA RTX 3080Ti 16GB/Alexa/3 महीना गेम पास/स्टॉर्म ग्रे/2.53kg), 82TD009KIN" [ref=e1199] [cursor=pointer]:
+              - /url: /Lenovo-Legion-i9-12900HX-40-64cm-82TD009KIN/dp/B0BR4BX2F8/?_encoding=UTF8&pd_rd_w=LeonX&content-id=amzn1.sym.c8de7c9b-d8f8-461f-9851-e85127e1e71d&pf_rd_p=c8de7c9b-d8f8-461f-9851-e85127e1e71d&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+              - img "Lenovo Legion 7 Intel Core i9-12900HX 16\" (40.64cm) QHD IPS 165Hz 500Nits गेमिंग लैपटॉप (32GB/1TB SSD/Win 11/Office 2021/NVIDIA RTX 3080Ti 16GB/Alexa/3 महीना गेम पास/स्टॉर्म ग्रे/2.53kg), 82TD009KIN" [ref=e1201]
+            - link "Samsung T7 शील्ड पोर्टेबल SSD 1TB, USB 3.2 Gen2 बाहरी SSD, 1,050MB/s तक, बीहड़, IP65 पानी और धूल प्रतिरोधी, फोटोग्राफर, सामग्री निर्माता और गेमिंग के लिए, मैक संगत, MU-PE1T0S, काला" [ref=e1203] [cursor=pointer]:
+              - /url: /-/hi/Samsung-%E0%A4%AA%E0%A5%8B%E0%A4%B0%E0%A5%8D%E0%A4%9F%E0%A5%87%E0%A4%AC%E0%A4%B2-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B0%E0%A5%8B%E0%A4%A7%E0%A5%80-%E0%A4%AB%E0%A5%8B%E0%A4%9F%E0%A5%8B%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%AB%E0%A4%B0-MU-PE1T0S/dp/B09YHQ3YZ5/?_encoding=UTF8&pd_rd_w=LeonX&content-id=amzn1.sym.c8de7c9b-d8f8-461f-9851-e85127e1e71d&pf_rd_p=c8de7c9b-d8f8-461f-9851-e85127e1e71d&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+              - img "Samsung T7 शील्ड पोर्टेबल SSD 1TB, USB 3.2 Gen2 बाहरी SSD, 1,050MB/s तक, बीहड़, IP65 पानी और धूल प्रतिरोधी, फोटोग्राफर, सामग्री निर्माता और गेमिंग के लिए, मैक संगत, MU-PE1T0S, काला" [ref=e1205]
+        - generic [ref=e1207]:
+          - heading "खेल, फ़िटनेस और आउटडोर में सर्वाधिक बिकने वाले" [level=2] [ref=e1209]:
+            - generic [ref=e1210]:
+              - generic [ref=e1211]: खेल, फ़िटनेस और आउटडोर में सर्वाधिक बिकने वाले
+              - generic [ref=e1212]: खेल, फ़िटनेस और आउटडोर में सर्वाधिक बिकने वाले
+          - generic [ref=e1214]:
+            - link "Lifelong PVC Hex Dumbbells 2 का पैक (5kg* 2) काला रंग होम जिम उपकरण फिटनेस बारबेल के लिए | जिम व्यायाम | होम वर्कआउट, जिम डम्बल | डम्बल वेट पुरुषों और महिलाओं के लिए (6 महीने की वारंटी)" [ref=e1216] [cursor=pointer]:
+              - /url: /-/hi/Lifelong-Dumbbells-%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%BE%E0%A4%AE-%E0%A4%B5%E0%A4%B0%E0%A5%8D%E0%A4%95%E0%A4%86%E0%A4%89%E0%A4%9F-%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%B7%E0%A5%8B%E0%A4%82/dp/B09W5PSTBP/?_encoding=UTF8&pd_rd_w=Z3mmn&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1984443031
+              - img "Lifelong PVC Hex Dumbbells 2 का पैक (5kg* 2) काला रंग होम जिम उपकरण फिटनेस बारबेल के लिए | जिम व्यायाम | होम वर्कआउट, जिम डम्बल | डम्बल वेट पुरुषों और महिलाओं के लिए (6 महीने की वारंटी)" [ref=e1218]
+            - 'link "SLOVIC होम वर्कआउट के लिए डोर पुल अप बार (लोड क्षमता: 100 KG) वॉल माउंटेड पुलअप बार घर पर नॉन स्लिप पुल अप रॉड और चिन अप बार घर के लिए एडजस्टेबल लंबाई 62 से 100cm के साथ" [ref=e1220] [cursor=pointer]':
+              - /url: /-/hi/SLOVIC-%E0%A4%B9%E0%A5%8B%E0%A4%AE-%E0%A4%B5%E0%A4%B0%E0%A5%8D%E0%A4%95%E0%A4%86%E0%A4%89%E0%A4%9F-%E0%A4%B2%E0%A4%BF%E0%A4%8F-%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%AE%E0%A4%A4%E0%A4%BE/dp/B0B6NSDR2H/?_encoding=UTF8&pd_rd_w=Z3mmn&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1984443031
+              - 'img "SLOVIC होम वर्कआउट के लिए डोर पुल अप बार (लोड क्षमता: 100 KG) वॉल माउंटेड पुलअप बार घर पर नॉन स्लिप पुल अप रॉड और चिन अप बार घर के लिए एडजस्टेबल लंबाई 62 से 100cm के साथ" [ref=e1222]'
+            - link "Boldfit पुरुषों और महिलाओं के लिए हैंड ग्रिपर घर और जिम प्रशिक्षण के लिए फोरआर्म, कलाई और फिंगर वर्कआउट फिटनेस उपकरण के लिए हैंड ग्रिप स्ट्रेंथनर" [ref=e1224] [cursor=pointer]:
+              - /url: /-/hi/Boldfit-%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%B7%E0%A5%8B%E0%A4%82-%E0%A4%AE%E0%A4%B9%E0%A4%BF%E0%A4%B2%E0%A4%BE%E0%A4%93%E0%A4%82-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B6%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A3-%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%A5%E0%A4%A8%E0%A4%B0/dp/B0B77X44MX/?_encoding=UTF8&pd_rd_w=Z3mmn&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1984443031
+              - img "Boldfit पुरुषों और महिलाओं के लिए हैंड ग्रिपर घर और जिम प्रशिक्षण के लिए फोरआर्म, कलाई और फिंगर वर्कआउट फिटनेस उपकरण के लिए हैंड ग्रिप स्ट्रेंथनर" [ref=e1226]
+            - link "Boldfit होम वर्कआउट के लिए पुल अप बार - चिन अप बार जिम एक्सेसरीज़ पुरुषों के लिए डोर वे एडजस्टेबल हैंगिंग रॉड बिना स्क्रू के, एंटी-स्किड ग्रिप, स्ट्रेंथ ट्रेनिंग एक्सरसाइज बार" [ref=e1228] [cursor=pointer]:
+              - /url: /-/hi/Boldfit-%E0%A4%B9%E0%A5%8B%E0%A4%AE-%E0%A4%B5%E0%A4%B0%E0%A5%8D%E0%A4%95%E0%A4%86%E0%A4%89%E0%A4%9F-%E0%A4%B2%E0%A4%BF%E0%A4%8F-%E0%A4%AA%E0%A5%81%E0%A4%B2/dp/B0CKBND48X/?_encoding=UTF8&pd_rd_w=Z3mmn&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_1984443031
+              - img "Boldfit होम वर्कआउट के लिए पुल अप बार - चिन अप बार जिम एक्सेसरीज़ पुरुषों के लिए डोर वे एडजस्टेबल हैंगिंग रॉड बिना स्क्रू के, एंटी-स्किड ग्रिप, स्ट्रेंथ ट्रेनिंग एक्सरसाइज बार" [ref=e1230]
+        - generic [ref=e1232]:
+          - heading "ग्रॉसरी और गूरमे फ़ूड में सर्वाधिक बिकने वाले" [level=2] [ref=e1234]:
+            - generic [ref=e1235]:
+              - generic [ref=e1236]: ग्रॉसरी और गूरमे फ़ूड में सर्वाधिक बिकने वाले
+              - generic [ref=e1237]: ग्रॉसरी और गूरमे फ़ूड में सर्वाधिक बिकने वाले
+          - generic [ref=e1238]:
+            - 'link "Tata Sampann मूल्य : ₹157.00, M.R.P.: ₹210.00" [ref=e1241] [cursor=pointer]':
+              - /url: /-/hi/Tata-Sampann-8904043926216-FBA/dp/B074N7VHV4/?_encoding=UTF8&pd_rd_w=YaBYF&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_2454178031
+              - generic [ref=e1245]:
+                - generic [ref=e1246]: Tata Sampann
+                - generic [ref=e1247]: Tata Sampann
+              - 'generic "मूल्य : ₹157.00, M.R.P.: ₹210.00" [ref=e1249]':
+                - generic [ref=e1250]:
+                  - generic [ref=e1251]: ₹157.00
+                  - generic [ref=e1252]:
+                    - text: ₹
+                    - generic [ref=e1253]:
+                      - text: "157"
+                      - generic [ref=e1254]: .
+                    - text: "00"
+                - text: "M.R.P.:"
+                - generic [ref=e1255]:
+                  - generic [ref=e1256]: ₹210.00
+                  - text: ₹210.00
+            - radiogroup [ref=e1258]:
+              - radio "Tata Sampann" [ref=e1259]:
+                - link "Tata Sampann" [ref=e1263] [cursor=pointer]:
+                  - /url: /-/hi/Tata-Sampann-8904043926216-FBA/dp/B074N7VHV4/?_encoding=UTF8&pd_rd_w=YaBYF&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_2454178031
+                  - img "Tata Sampann" [ref=e1265]
+              - radio "Fortune कच्ची घानी प्योर मस्टर्ड ऑयल पाउच, 1L" [ref=e1266]:
+                - link "Fortune कच्ची घानी प्योर मस्टर्ड ऑयल पाउच, 1L" [ref=e1270] [cursor=pointer]:
+                  - /url: /-/hi/Fortune-%E0%A4%95%E0%A4%9A%E0%A5%8D%E0%A4%9A%E0%A5%80-%E0%A4%98%E0%A4%BE%E0%A4%A8%E0%A5%80-%E0%A4%AA%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B0-%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A4%B0%E0%A5%8D%E0%A4%A1/dp/B06XH9QPX2/?_encoding=UTF8&pd_rd_w=YaBYF&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_2454178031
+                  - img "Fortune कच्ची घानी प्योर मस्टर्ड ऑयल पाउच, 1L" [ref=e1272]
+              - radio "Maggi 2-मिनट नूडल्स मसाला, 420g" [ref=e1273]:
+                - link "Maggi 2-मिनट नूडल्स मसाला, 420g" [ref=e1277] [cursor=pointer]:
+                  - /url: /-/hi/Maggi-2-%E0%A4%AE%E0%A4%BF%E0%A4%A8%E0%A4%9F-%E0%A4%A8%E0%A5%82%E0%A4%A1%E0%A4%B2%E0%A5%8D%E0%A4%B8-%E0%A4%AE%E0%A4%B8%E0%A4%BE%E0%A4%B2%E0%A4%BE-420g/dp/B00U7GDO14/?_encoding=UTF8&pd_rd_w=YaBYF&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_2454178031
+                  - img "Maggi 2-मिनट नूडल्स मसाला, 420g" [ref=e1279]
+              - radio "MAGGI 2-मिनट इंस्टेंट नूडल्स, आयरन की अच्छाई के साथ मसाला नूडल्स, सबसे बढ़िया क्वालिटी मसालों से बना, पसंदीदा मसाला..." [ref=e1280]:
+                - link "MAGGI 2-मिनट इंस्टेंट नूडल्स, आयरन की अच्छाई के साथ मसाला नूडल्स, सबसे बढ़िया क्वालिटी मसालों से बना, पसंदीदा मसाला..." [ref=e1284] [cursor=pointer]:
+                  - /url: /-/hi/MAGGI-2-%E0%A4%AE%E0%A4%BF%E0%A4%A8%E0%A4%9F-%E0%A4%87%E0%A4%82%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%87%E0%A4%82%E0%A4%9F-%E0%A4%95%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A4%BF%E0%A4%9F%E0%A5%80-%E0%A4%AA%E0%A4%B8%E0%A4%82%E0%A4%A6%E0%A5%80%E0%A4%A6%E0%A4%BE/dp/B0192UNUGO/?_encoding=UTF8&pd_rd_w=YaBYF&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_crs_zg_bs_2454178031
+                  - img "MAGGI 2-मिनट इंस्टेंट नूडल्स, आयरन की अच्छाई के साथ मसाला नूडल्स, सबसे बढ़िया क्वालिटी मसालों से बना, पसंदीदा मसाला..." [ref=e1286]
+        - generic [ref=e1288]:
+          - heading "Customers’ Most-Loved products" [level=2] [ref=e1290]:
+            - generic [ref=e1291]:
+              - generic [ref=e1292]: Customers’ Most-Loved products
+              - generic [ref=e1293]: Customers’ Most-Loved products
+          - generic [ref=e1295]:
+            - link "Nirmalaya प्रीमियम ऑर्गेनिक गाय गोबर हवन कप | होल्डर के साथ 15 का पैक | 100% प्राकृतिक ऑर्गेनिक कप | गुगल, लोबान और प्राकृतिक जड़ी बूटियों का मिश्रण | पूजा, ध्यान, योग और अरोमाथेरेपी के लिए आदर्श" [ref=e1297] [cursor=pointer]:
+              - /url: /-/hi/Nirmalaya-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AE%E0%A4%BF%E0%A4%AF%E0%A4%AE-%E0%A4%91%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A5%87%E0%A4%A8%E0%A4%BF%E0%A4%95-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%95%E0%A5%83%E0%A4%A4%E0%A4%BF%E0%A4%95-%E0%A4%85%E0%A4%B0%E0%A5%8B%E0%A4%AE%E0%A4%BE%E0%A4%A5%E0%A5%87%E0%A4%B0%E0%A5%87%E0%A4%AA%E0%A5%80/dp/B0BC1KVT3R/?_encoding=UTF8&pd_rd_w=QILVQ&content-id=amzn1.sym.7f09719d-336e-4ab7-8e81-a2df620a37b7&pf_rd_p=7f09719d-336e-4ab7-8e81-a2df620a37b7&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_a2i_ohl_gw_cml
+              - img "Nirmalaya प्रीमियम ऑर्गेनिक गाय गोबर हवन कप | होल्डर के साथ 15 का पैक | 100% प्राकृतिक ऑर्गेनिक कप | गुगल, लोबान और प्राकृतिक जड़ी बूटियों का मिश्रण | पूजा, ध्यान, योग और अरोमाथेरेपी के लिए आदर्श" [ref=e1299]
+            - link "Wall1ders गोल्डन मिरर स्टिकर - ऐक्रेलिक वॉल डेकोर, बड़े साइज़ (45 cm), स्वयं चिपकने वाला" [ref=e1301] [cursor=pointer]:
+              - /url: /-/hi/Wall1ders-%E0%A4%97%E0%A5%8B%E0%A4%B2%E0%A5%8D%E0%A4%A1%E0%A4%A8-%E0%A4%AE%E0%A4%BF%E0%A4%B0%E0%A4%B0-%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A4%BF%E0%A4%95%E0%A4%B0-%E0%A4%90%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B2%E0%A4%BF%E0%A4%95/dp/B071RV9WZ9/?_encoding=UTF8&pd_rd_w=QILVQ&content-id=amzn1.sym.7f09719d-336e-4ab7-8e81-a2df620a37b7&pf_rd_p=7f09719d-336e-4ab7-8e81-a2df620a37b7&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_a2i_ohl_gw_cml
+              - img "Wall1ders गोल्डन मिरर स्टिकर - ऐक्रेलिक वॉल डेकोर, बड़े साइज़ (45 cm), स्वयं चिपकने वाला" [ref=e1303]
+            - link "Kemflo पॉलीप्रोपाइलीन प्यूरीराइट सेडिमेंट वॉटर फ़िल्टर - 4 पीस" [ref=e1305] [cursor=pointer]:
+              - /url: /-/hi/Kemflo-%E0%A4%AA%E0%A5%89%E0%A4%B2%E0%A5%80%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%8B%E0%A4%AA%E0%A4%BE%E0%A4%87%E0%A4%B2%E0%A5%80%E0%A4%A8-%E0%A4%AA%E0%A5%8D%E0%A4%AF%E0%A5%82%E0%A4%B0%E0%A5%80%E0%A4%B0%E0%A4%BE%E0%A4%87%E0%A4%9F-%E0%A4%B8%E0%A5%87%E0%A4%A1%E0%A4%BF%E0%A4%AE%E0%A5%87%E0%A4%82%E0%A4%9F-%E0%A4%AB%E0%A4%BC%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%9F%E0%A4%B0/dp/B01DF7GS1O/?_encoding=UTF8&pd_rd_w=QILVQ&content-id=amzn1.sym.7f09719d-336e-4ab7-8e81-a2df620a37b7&pf_rd_p=7f09719d-336e-4ab7-8e81-a2df620a37b7&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_a2i_ohl_gw_cml
+              - img "Kemflo पॉलीप्रोपाइलीन प्यूरीराइट सेडिमेंट वॉटर फ़िल्टर - 4 पीस" [ref=e1307]
+            - link "Saaikee सेब के आकार का नेट की फलों के लिए टोकरी, किचन के लिए (26.5 cm)" [ref=e1309] [cursor=pointer]:
+              - /url: /-/hi/Saaikee-%E0%A4%86%E0%A4%95%E0%A4%BE%E0%A4%B0-%E0%A4%AB%E0%A4%B2%E0%A5%8B%E0%A4%82-%E0%A4%9F%E0%A5%8B%E0%A4%95%E0%A4%B0%E0%A5%80-%E0%A4%95%E0%A4%BF%E0%A4%9A%E0%A4%A8/dp/B07ZRTPG16/?_encoding=UTF8&pd_rd_w=QILVQ&content-id=amzn1.sym.7f09719d-336e-4ab7-8e81-a2df620a37b7&pf_rd_p=7f09719d-336e-4ab7-8e81-a2df620a37b7&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_a2i_ohl_gw_cml
+              - img "Saaikee सेब के आकार का नेट की फलों के लिए टोकरी, किचन के लिए (26.5 cm)" [ref=e1311]
+          - link "Customers’ Most-Loved products - Explore more" [ref=e1313] [cursor=pointer]:
+            - /url: /-/hi/b/?_encoding=UTF8&node=30631803031&pd_rd_w=QILVQ&content-id=amzn1.sym.7f09719d-336e-4ab7-8e81-a2df620a37b7&pf_rd_p=7f09719d-336e-4ab7-8e81-a2df620a37b7&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_a2i_ohl_gw_cml
+            - generic [ref=e1314]:
+              - generic [ref=e1315]: Explore more
+              - generic [ref=e1316]: Explore more
+        - separator [ref=e1317]
+        - generic [ref=e1320]:
+          - generic [ref=e1321]:
+            - heading "40% तक की छूट | खिलौने और खेल" [level=2] [ref=e1322]
+            - link "See all offers" [ref=e1324] [cursor=pointer]:
+              - /url: /-/hi/b/?_encoding=UTF8&node=28253258031&pd_rd_w=8Hf6j&content-id=amzn1.sym.441539e2-7033-4e13-9d1c-31bbd3e99206&pf_rd_p=441539e2-7033-4e13-9d1c-31bbd3e99206&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+          - list [ref=e1327]:
+            - listitem [ref=e1328]:
+              - link "SVARUP Diecast मेटल एयरोप्लेन स्केल मॉडल डिस्प्ले के लिए केवल साइज़ 16 cm (अमीरात) - मल्टीकलर" [ref=e1330] [cursor=pointer]:
+                - /url: /-/hi/SVARUP-Diecast-%E0%A4%8F%E0%A4%AF%E0%A4%B0%E0%A5%8B%E0%A4%AA%E0%A5%8D%E0%A4%B2%E0%A5%87%E0%A4%A8-%E0%A4%A1%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%AA%E0%A5%8D%E0%A4%B2%E0%A5%87-%E0%A4%85%E0%A4%AE%E0%A5%80%E0%A4%B0%E0%A4%BE%E0%A4%A4/dp/B0FL2FQ54H/?_encoding=UTF8&pd_rd_w=8Hf6j&content-id=amzn1.sym.441539e2-7033-4e13-9d1c-31bbd3e99206&pf_rd_p=441539e2-7033-4e13-9d1c-31bbd3e99206&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "SVARUP Diecast मेटल एयरोप्लेन स्केल मॉडल डिस्प्ले के लिए केवल साइज़ 16 cm (अमीरात) - मल्टीकलर" [ref=e1331]
+            - listitem [ref=e1332]:
+              - link "WeToyToy चौका बारा अष्ता चम्मा खेल | लकड़ी | कट्टा माने, तायम, कांगी चाला, काना दुआ | काउरी के गोले के साथ पारंपरिक..." [ref=e1334] [cursor=pointer]:
+                - /url: /-/hi/WeToyToy-%E0%A4%85%E0%A4%B7%E0%A5%8D%E0%A4%A4%E0%A4%BE-%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A4%82%E0%A4%AA%E0%A4%B0%E0%A4%BF%E0%A4%95-%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A5%80%E0%A4%AF-%E0%A4%AA%E0%A4%B0%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B0/dp/B0CHBHPYLQ/?_encoding=UTF8&pd_rd_w=8Hf6j&content-id=amzn1.sym.441539e2-7033-4e13-9d1c-31bbd3e99206&pf_rd_p=441539e2-7033-4e13-9d1c-31bbd3e99206&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "WeToyToy चौका बारा अष्ता चम्मा खेल | लकड़ी | कट्टा माने, तायम, कांगी चाला, काना दुआ | काउरी के गोले के साथ पारंपरिक..." [ref=e1335]
+            - listitem [ref=e1336]:
+              - link "Alstoy बच्चों के लिए टॉय निंजा बाइक रिचार्जेबल 12v बैटरी से चलने वाली इलेक्ट्रिक राइड-ऑन बाइक | वायरलेस Bluetooth..." [ref=e1338] [cursor=pointer]:
+                - /url: /-/hi/%E0%A4%B0%E0%A4%BF%E0%A4%9A%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%9C%E0%A5%87%E0%A4%AC%E0%A4%B2-%E0%A4%87%E0%A4%B2%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%95-%E0%A4%B0%E0%A4%BE%E0%A4%87%E0%A4%A1-%E0%A4%91%E0%A4%A8-%E0%A4%B5%E0%A4%BE%E0%A4%AF%E0%A4%B0%E0%A4%B2%E0%A5%87%E0%A4%B8-Bluetooth/dp/B0DQPZV1J1/?_encoding=UTF8&pd_rd_w=8Hf6j&content-id=amzn1.sym.441539e2-7033-4e13-9d1c-31bbd3e99206&pf_rd_p=441539e2-7033-4e13-9d1c-31bbd3e99206&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "Alstoy बच्चों के लिए टॉय निंजा बाइक रिचार्जेबल 12v बैटरी से चलने वाली इलेक्ट्रिक राइड-ऑन बाइक | वायरलेस Bluetooth..." [ref=e1339]
+            - listitem [ref=e1340]:
+              - link "Alstoy बच्चों के लिए CBR टॉय बाइक रिचार्जेबल 12v बैटरी से चलने वाली इलेक्ट्रिक राइड-ऑन बाइक | BIS/ISI स्वीकृत | 6 महीने..." [ref=e1342] [cursor=pointer]:
+                - /url: /-/hi/Alstoy-%E0%A4%B0%E0%A4%BF%E0%A4%9A%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%9C%E0%A5%87%E0%A4%AC%E0%A4%B2-%E0%A4%87%E0%A4%B2%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%95-%E0%A4%B0%E0%A4%BE%E0%A4%87%E0%A4%A1-%E0%A4%91%E0%A4%A8-%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A5%80%E0%A4%95%E0%A5%83%E0%A4%A4/dp/B0F3X4QD75/?_encoding=UTF8&pd_rd_w=8Hf6j&content-id=amzn1.sym.441539e2-7033-4e13-9d1c-31bbd3e99206&pf_rd_p=441539e2-7033-4e13-9d1c-31bbd3e99206&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "Alstoy बच्चों के लिए CBR टॉय बाइक रिचार्जेबल 12v बैटरी से चलने वाली इलेक्ट्रिक राइड-ऑन बाइक | BIS/ISI स्वीकृत | 6 महीने..." [ref=e1343]
+            - listitem [ref=e1344]:
+              - link "रेडियो रिमोट कंट्रोल के साथ हेलीकॉप्टर और हैंड सेंसर चार्जिंग हेलीकॉप्टर 2 इन 1 टॉय 3D लाइट टॉय के साथ लड़कों बच्चों के..." [ref=e1346] [cursor=pointer]:
+                - /url: /-/hi/%E0%A4%B0%E0%A5%87%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A5%8B-%E0%A4%95%E0%A4%82%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%8B%E0%A4%B2-%E0%A4%B9%E0%A5%87%E0%A4%B2%E0%A5%80%E0%A4%95%E0%A5%89%E0%A4%AA%E0%A5%8D%E0%A4%9F%E0%A4%B0-%E0%A4%9A%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%9C%E0%A4%BF%E0%A4%82%E0%A4%97-%E0%A4%AE%E0%A4%B2%E0%A5%8D%E0%A4%9F%E0%A5%80%E0%A4%95%E0%A4%B2%E0%A4%B0/dp/B08R8XCRD7/?_encoding=UTF8&pd_rd_w=8Hf6j&content-id=amzn1.sym.441539e2-7033-4e13-9d1c-31bbd3e99206&pf_rd_p=441539e2-7033-4e13-9d1c-31bbd3e99206&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "रेडियो रिमोट कंट्रोल के साथ हेलीकॉप्टर और हैंड सेंसर चार्जिंग हेलीकॉप्टर 2 इन 1 टॉय 3D लाइट टॉय के साथ लड़कों बच्चों के..." [ref=e1347]
+            - listitem [ref=e1348]:
+              - link "Toyovia बड़ा प्यारा पांडा हुडी टेडी बियर प्लश टॉय - 38cm सॉफ्ट स्टफ्ड एनिमल रिमूवेबल हुड और Kawaii डॉल गिफ्ट के साथ..." [ref=e1350] [cursor=pointer]:
+                - /url: /-/hi/Toyovia-%E0%A4%AC%E0%A4%A1%E0%A4%BC%E0%A4%BE-%E0%A4%AA%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B0%E0%A4%BE-%E0%A4%AA%E0%A4%BE%E0%A4%82%E0%A4%A1%E0%A4%BE-%E0%A4%B9%E0%A5%81%E0%A4%A1%E0%A5%80/dp/B0G756JFGW/?_encoding=UTF8&pd_rd_w=8Hf6j&content-id=amzn1.sym.441539e2-7033-4e13-9d1c-31bbd3e99206&pf_rd_p=441539e2-7033-4e13-9d1c-31bbd3e99206&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "Toyovia बड़ा प्यारा पांडा हुडी टेडी बियर प्लश टॉय - 38cm सॉफ्ट स्टफ्ड एनिमल रिमूवेबल हुड और Kawaii डॉल गिफ्ट के साथ..." [ref=e1351]
+            - listitem [ref=e1352]:
+              - link "Kiyasu Red Rockband म्यूजिकल इंस्ट्रूमेंट गिटार टॉय बच्चों के लड़कों के लिए" [ref=e1354] [cursor=pointer]:
+                - /url: /-/hi/Kiyasu-Rockband-%E0%A4%AE%E0%A5%8D%E0%A4%AF%E0%A5%82%E0%A4%9C%E0%A4%BF%E0%A4%95%E0%A4%B2-%E0%A4%87%E0%A4%82%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%82%E0%A4%AE%E0%A5%87%E0%A4%82%E0%A4%9F-%E0%A4%AC%E0%A4%9A%E0%A5%8D%E0%A4%9A%E0%A5%8B%E0%A4%82/dp/B0FHPZ4JKH/?_encoding=UTF8&pd_rd_w=8Hf6j&content-id=amzn1.sym.441539e2-7033-4e13-9d1c-31bbd3e99206&pf_rd_p=441539e2-7033-4e13-9d1c-31bbd3e99206&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "Kiyasu Red Rockband म्यूजिकल इंस्ट्रूमेंट गिटार टॉय बच्चों के लड़कों के लिए" [ref=e1355]
+            - listitem [ref=e1356]:
+              - link "Korzi RC Car 4X4 (1:16), 25 Kmph प्रदर्शन | भारतीय सेवा और समर्थन | ऑल-टेरेन रिचार्जेबल बैटरी संचालित रिमोट कंट्रोल कार..." [ref=e1358] [cursor=pointer]:
+                - /url: /-/hi/Korzi-Car-4X4-%E0%A4%B0%E0%A4%BF%E0%A4%9A%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%9C%E0%A5%87%E0%A4%AC%E0%A4%B2-%E0%A4%89%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0%E0%A4%A6%E0%A4%BE%E0%A4%AF%E0%A5%80/dp/B0GGYJN9Q5/?_encoding=UTF8&pd_rd_w=8Hf6j&content-id=amzn1.sym.441539e2-7033-4e13-9d1c-31bbd3e99206&pf_rd_p=441539e2-7033-4e13-9d1c-31bbd3e99206&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "Korzi RC Car 4X4 (1:16), 25 Kmph प्रदर्शन | भारतीय सेवा और समर्थन | ऑल-टेरेन रिचार्जेबल बैटरी संचालित रिमोट कंट्रोल कार..." [ref=e1359]
+            - listitem [ref=e1360]:
+              - link "Tinytotem धुआं और स्पार्क प्रभाव के साथ एनीमे कटाना स्पार्कब्लेड एलईडी तलवार - 7-रंग आरजीबी लाइट कटाना ब्लेड, ध्वनि..." [ref=e1362] [cursor=pointer]:
+                - /url: /-/hi/Tinytotem-%E0%A4%B8%E0%A5%8D%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%95-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%AD%E0%A4%BE%E0%A4%B5-%E0%A4%8F%E0%A4%A8%E0%A5%80%E0%A4%AE%E0%A5%87-%E0%A4%B8%E0%A5%8D%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%95%E0%A4%AC%E0%A5%8D%E0%A4%B2%E0%A5%87%E0%A4%A1/dp/B0GHY7V6RS/?_encoding=UTF8&pd_rd_w=8Hf6j&content-id=amzn1.sym.441539e2-7033-4e13-9d1c-31bbd3e99206&pf_rd_p=441539e2-7033-4e13-9d1c-31bbd3e99206&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "Tinytotem धुआं और स्पार्क प्रभाव के साथ एनीमे कटाना स्पार्कब्लेड एलईडी तलवार - 7-रंग आरजीबी लाइट कटाना ब्लेड, ध्वनि..." [ref=e1363]
+            - listitem [ref=e1364]:
+              - link "बार्बी कैरियर" [ref=e1366] [cursor=pointer]:
+                - /url: /-/hi/FXN98-%E0%A4%AC%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AC%E0%A5%80-%E0%A4%95%E0%A5%88%E0%A4%B0%E0%A4%BF%E0%A4%AF%E0%A4%B0/dp/B07FDKQRG1/?_encoding=UTF8&pd_rd_w=8Hf6j&content-id=amzn1.sym.441539e2-7033-4e13-9d1c-31bbd3e99206&pf_rd_p=441539e2-7033-4e13-9d1c-31bbd3e99206&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "बार्बी कैरियर" [ref=e1367]
+            - listitem [ref=e1368]:
+              - link "VSVERRUS प्लास्टिक बैटरी से चलने वाली कन्वर्टिंग कार से रोबोट, रोबोट से कार स्वचालित रूप से, रोबोट टॉय, लाइट और साउंड के..." [ref=e1370] [cursor=pointer]:
+                - /url: /-/hi/VSVERRUS-%E0%A4%AA%E0%A5%8D%E0%A4%B2%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A4%BF%E0%A4%95-%E0%A4%95%E0%A4%A8%E0%A5%8D%E0%A4%B5%E0%A4%B0%E0%A5%8D%E0%A4%9F%E0%A4%BF%E0%A4%82%E0%A4%97-%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%9A%E0%A4%BE%E0%A4%B2%E0%A4%BF%E0%A4%A4-%E0%A4%AC%E0%A4%9A%E0%A5%8D%E0%A4%9A%E0%A5%8B%E0%A4%82/dp/B0DB8HS42G/?_encoding=UTF8&pd_rd_w=8Hf6j&content-id=amzn1.sym.441539e2-7033-4e13-9d1c-31bbd3e99206&pf_rd_p=441539e2-7033-4e13-9d1c-31bbd3e99206&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "VSVERRUS प्लास्टिक बैटरी से चलने वाली कन्वर्टिंग कार से रोबोट, रोबोट से कार स्वचालित रूप से, रोबोट टॉय, लाइट और साउंड के..." [ref=e1371]
+            - listitem [ref=e1372]:
+              - link "SKYA STAR Vespa 12v बैटरी से चलने वाली रिचार्जेबल राइड ऑन स्कूटर रिमोट कंट्रोल और फुट एक्सेलेरेटर के साथ बच्चों के लिए,..." [ref=e1374] [cursor=pointer]:
+                - /url: /-/hi/SKYA-STAR-Vespa-%E0%A4%B0%E0%A4%BF%E0%A4%9A%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%9C%E0%A5%87%E0%A4%AC%E0%A4%B2-%E0%A4%8F%E0%A4%95%E0%A5%8D%E0%A4%B8%E0%A5%87%E0%A4%B2%E0%A5%87%E0%A4%B0%E0%A5%87%E0%A4%9F%E0%A4%B0/dp/B0C6H88Z23/?_encoding=UTF8&pd_rd_w=8Hf6j&content-id=amzn1.sym.441539e2-7033-4e13-9d1c-31bbd3e99206&pf_rd_p=441539e2-7033-4e13-9d1c-31bbd3e99206&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "SKYA STAR Vespa 12v बैटरी से चलने वाली रिचार्जेबल राइड ऑन स्कूटर रिमोट कंट्रोल और फुट एक्सेलेरेटर के साथ बच्चों के लिए,..." [ref=e1375]
+            - listitem [ref=e1376]:
+              - link "Toy Imagine बच्चों के लिए चुंबकीय बिल्डिंग ब्लॉक 3D निर्माण और चुंबक निर्माण खिलौने बच्चों के लिए सुरक्षित चुंबकीय ब्लॉक..." [ref=e1378] [cursor=pointer]:
+                - /url: /-/hi/Toy-Imagine-%E0%A4%AC%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%A1%E0%A4%BF%E0%A4%82%E0%A4%97-%E0%A4%B8%E0%A5%81%E0%A4%B0%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%A4-Toddlers/dp/B0GBX7BJFM/?_encoding=UTF8&pd_rd_w=8Hf6j&content-id=amzn1.sym.441539e2-7033-4e13-9d1c-31bbd3e99206&pf_rd_p=441539e2-7033-4e13-9d1c-31bbd3e99206&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "Toy Imagine बच्चों के लिए चुंबकीय बिल्डिंग ब्लॉक 3D निर्माण और चुंबक निर्माण खिलौने बच्चों के लिए सुरक्षित चुंबकीय ब्लॉक..." [ref=e1379]
+            - listitem [ref=e1380]:
+              - link "I Love You टेडी सॉफ्ट टॉय हार्ट बैलून के साथ | प्रेमिका, प्रेमी, पत्नी के लिए प्यारा और रोमांटिक प्लश गिफ्ट | वेलेंटाइन,..." [ref=e1382] [cursor=pointer]:
+                - /url: /-/hi/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%AE%E0%A4%BF%E0%A4%95%E0%A4%BE-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%AE%E0%A5%80-%E0%A4%AA%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B0%E0%A4%BE-%E0%A4%B0%E0%A5%8B%E0%A4%AE%E0%A4%BE%E0%A4%82%E0%A4%9F%E0%A4%BF%E0%A4%95-%E0%A4%B5%E0%A5%87%E0%A4%B2%E0%A5%87%E0%A4%82%E0%A4%9F%E0%A4%BE%E0%A4%87%E0%A4%A8/dp/B0GG8TT5VC/?_encoding=UTF8&pd_rd_w=8Hf6j&content-id=amzn1.sym.441539e2-7033-4e13-9d1c-31bbd3e99206&pf_rd_p=441539e2-7033-4e13-9d1c-31bbd3e99206&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "I Love You टेडी सॉफ्ट टॉय हार्ट बैलून के साथ | प्रेमिका, प्रेमी, पत्नी के लिए प्यारा और रोमांटिक प्लश गिफ्ट | वेलेंटाइन,..." [ref=e1383]
+            - listitem [ref=e1384]:
+              - link "SKYA STAR 3 व्हील हार्ले डिज़ाइन रिचार्जेबल राइड-ऑन इलेक्ट्रिक बाइक बच्चों के लिए (1-4 साल), फुट एक्सेलेरेटर और म्यूजिक..." [ref=e1386] [cursor=pointer]:
+                - /url: /-/hi/SKYA-STAR-%E0%A4%B0%E0%A4%BF%E0%A4%9A%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%9C%E0%A5%87%E0%A4%AC%E0%A4%B2-%E0%A4%87%E0%A4%B2%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%95-%E0%A4%8F%E0%A4%95%E0%A5%8D%E0%A4%B8%E0%A5%87%E0%A4%B2%E0%A5%87%E0%A4%B0%E0%A5%87%E0%A4%9F%E0%A4%B0/dp/B0C72RPZG3/?_encoding=UTF8&pd_rd_w=8Hf6j&content-id=amzn1.sym.441539e2-7033-4e13-9d1c-31bbd3e99206&pf_rd_p=441539e2-7033-4e13-9d1c-31bbd3e99206&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "SKYA STAR 3 व्हील हार्ले डिज़ाइन रिचार्जेबल राइड-ऑन इलेक्ट्रिक बाइक बच्चों के लिए (1-4 साल), फुट एक्सेलेरेटर और म्यूजिक..." [ref=e1387]
+            - listitem [ref=e1388]:
+              - link "Alstoy Ninja राइड-ऑन बाइक बच्चों के लिए | 12V रिचार्जेबल बैटरी इलेक्ट्रिक टॉय बाइक | Bluetooth म्यूजिक | 35kg क्षमता |..." [ref=e1390] [cursor=pointer]:
+                - /url: /-/hi/%E0%A4%B0%E0%A4%BE%E0%A4%87%E0%A4%A1-%E0%A4%91%E0%A4%A8-%E0%A4%B0%E0%A4%BF%E0%A4%9A%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%9C%E0%A5%87%E0%A4%AC%E0%A4%B2-%E0%A4%87%E0%A4%B2%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%95-Bluetooth-%E0%A4%B2%E0%A4%A1%E0%A4%BC%E0%A4%95%E0%A4%BF%E0%A4%AF%E0%A5%8B%E0%A4%82/dp/B0DQPXV66M/?_encoding=UTF8&pd_rd_w=8Hf6j&content-id=amzn1.sym.441539e2-7033-4e13-9d1c-31bbd3e99206&pf_rd_p=441539e2-7033-4e13-9d1c-31bbd3e99206&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "Alstoy Ninja राइड-ऑन बाइक बच्चों के लिए | 12V रिचार्जेबल बैटरी इलेक्ट्रिक टॉय बाइक | Bluetooth म्यूजिक | 35kg क्षमता |..." [ref=e1391]
+            - listitem [ref=e1392]:
+              - link "Alstoy बच्चों के लिए CBR टॉय बाइक रिचार्जेबल 12v बैटरी से चलने वाली इलेक्ट्रिक राइड-ऑन बाइक के साथ | BIS/ISI प्रमाणित |..." [ref=e1394] [cursor=pointer]:
+                - /url: /-/hi/Alstoy-%E0%A4%B0%E0%A4%BF%E0%A4%9A%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%9C%E0%A5%87%E0%A4%AC%E0%A4%B2-%E0%A4%87%E0%A4%B2%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%95-%E0%A4%B0%E0%A4%BE%E0%A4%87%E0%A4%A1-%E0%A4%91%E0%A4%A8-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A4%BE%E0%A4%A3%E0%A4%BF%E0%A4%A4/dp/B0F3X4HNTS/?_encoding=UTF8&pd_rd_w=8Hf6j&content-id=amzn1.sym.441539e2-7033-4e13-9d1c-31bbd3e99206&pf_rd_p=441539e2-7033-4e13-9d1c-31bbd3e99206&pf_rd_r=9B5PEQ3JTYB4HTV23FGQ&pd_rd_wg=4e0ZI&pd_rd_r=56fe8164-e240-41d0-9fc2-c632b20198ac&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "Alstoy बच्चों के लिए CBR टॉय बाइक रिचार्जेबल 12v बैटरी से चलने वाली इलेक्ट्रिक राइड-ऑन बाइक के साथ | BIS/ISI प्रमाणित |..." [ref=e1395]
+  - complementary "आपके द्वारा हाल ही में देखे गए आइटम और चुनिंदा सुझाव"
+  - generic [ref=e1397]:
+    - button "वापस सबसे ऊपर जाएं" [ref=e1398] [cursor=pointer]:
+      - generic [ref=e1399]: वापस सबसे ऊपर जाएं
+    - generic [ref=e1400]:
+      - generic [ref=e1401]:
+        - heading "हमारे बारे में जानें" [level=6] [ref=e1402]
+        - list [ref=e1403]:
+          - listitem [ref=e1404]:
+            - link "हमारे बारे में जानकारी" [ref=e1405] [cursor=pointer]:
+              - /url: https://www.aboutamazon.in/?utm_source=gateway&utm_medium=footer
+          - listitem [ref=e1406]:
+            - link "कैरियर" [ref=e1407] [cursor=pointer]:
+              - /url: https://amazon.jobs
+          - listitem [ref=e1408]:
+            - link "प्रेस विज्ञप्तियां" [ref=e1409] [cursor=pointer]:
+              - /url: https://press.aboutamazon.in/?utm_source=gateway&utm_medium=footer
+          - listitem [ref=e1410]:
+            - link "Amazon Science" [ref=e1411] [cursor=pointer]:
+              - /url: https://www.amazon.science
+      - generic [ref=e1413]:
+        - heading "हमसे जुड़ें" [level=6] [ref=e1414]
+        - list [ref=e1415]:
+          - listitem [ref=e1416]:
+            - link "Facebook" [ref=e1417] [cursor=pointer]:
+              - /url: https://www.facebook.com/AmazonIN
+          - listitem [ref=e1418]:
+            - link "Twitter" [ref=e1419] [cursor=pointer]:
+              - /url: https://x.com/AmazonIN
+          - listitem [ref=e1420]:
+            - link "Instagram" [ref=e1421] [cursor=pointer]:
+              - /url: https://www.instagram.com/amazondotin
+      - generic [ref=e1423]:
+        - heading "हमारे साथ पैसे कमाएं" [level=6] [ref=e1424]
+        - list [ref=e1425]:
+          - listitem [ref=e1426]:
+            - link "Amazon पर बेचें" [ref=e1427] [cursor=pointer]:
+              - /url: /-/hi/b/?node=2838698031&ld=AZINSOANavDesktopFooter_C&ref_=nav_footer_sell_C
+          - listitem [ref=e1428]:
+            - link "'Amazon के लिए बने ब्रांड' के तहत बेचें" [ref=e1429] [cursor=pointer]:
+              - /url: https://accelerator.amazon.in/?ref_=map_1_b2b_GW_FT
+          - listitem [ref=e1430]:
+            - link "अपने ब्रांड को सुरक्षित रखें और बनाएं" [ref=e1431] [cursor=pointer]:
+              - /url: https://brandservices.amazon.in/?ref=AOINABRLGNRFOOT&ld=AOINABRLGNRFOOT
+          - listitem [ref=e1432]:
+            - link "Amazon ग्लोबल सेलिंग" [ref=e1433] [cursor=pointer]:
+              - /url: https://sell.amazon.in/grow-your-business/amazon-global-selling.html?ld=AZIN_Footer_V1&ref=AZIN_Footer_V1
+          - listitem [ref=e1434]:
+            - link "Amazon को सप्लाई" [ref=e1435] [cursor=pointer]:
+              - /url: https://supply.amazon.com/?ref_=footer_sta&lang=en-IN
+          - listitem [ref=e1436]:
+            - link "हमसे जुड़ें" [ref=e1437] [cursor=pointer]:
+              - /url: https://affiliate-program.amazon.in/?utm_campaign=assocshowcase&utm_medium=footer&utm_source=GW&ref_=footer_assoc
+          - listitem [ref=e1438]:
+            - link "Amazon द्वारा फुलफिलमेंट" [ref=e1439] [cursor=pointer]:
+              - /url: https://services.amazon.in/services/fulfilment-by-amazon/benefits.html/ref=az_footer_fba?ld=AWRGINFBAfooter
+          - listitem [ref=e1440]:
+            - link "अपने प्रोडक्ट का विज्ञापन दें" [ref=e1441] [cursor=pointer]:
+              - /url: https://advertising.amazon.in/?ref=Amz.in
+          - listitem [ref=e1442]:
+            - link "Merchants पर Amazon pay" [ref=e1443] [cursor=pointer]:
+              - /url: https://www.amazonpay.in/merchant
+      - generic [ref=e1445]:
+        - heading "हमें आपकी सहायता करने दें" [level=6] [ref=e1446]
+        - list [ref=e1447]:
+          - listitem [ref=e1448]:
+            - link "आपका अकाउंट" [ref=e1449] [cursor=pointer]:
+              - /url: /-/hi/gp/css/homepage.html?ref_=footer_ya
+          - listitem [ref=e1450]:
+            - link "वापसी केंद्र" [ref=e1451] [cursor=pointer]:
+              - /url: /-/hi/gp/css/returns/homepage.html?ref_=footer_hy_f_4
+          - listitem [ref=e1452]:
+            - link "रिकॉल और प्रोडक्ट सुरक्षा अलर्ट" [ref=e1453] [cursor=pointer]:
+              - /url: https://www.amazon.in/-/hi/your-product-safety-alerts?ref_=footer_bsx_ypsa
+          - listitem [ref=e1454]:
+            - link "100% सुरक्षा खरीदारी पर" [ref=e1455] [cursor=pointer]:
+              - /url: /-/hi/gp/help/customer/display.html?nodeId=201083470&ref_=footer_swc
+          - listitem [ref=e1456]:
+            - link "Amazon ऐप डाउनलोड" [ref=e1457] [cursor=pointer]:
+              - /url: /-/hi/gp/browse.html?node=6967393031&ref_=footer_mobapp
+          - listitem [ref=e1458]:
+            - link "सहायता" [ref=e1459] [cursor=pointer]:
+              - /url: /-/hi/gp/help/customer/display.html?nodeId=200507590&ref_=footer_gw_m_b_he
+    - generic [ref=e1461]:
+      - link "Amazon India Home" [ref=e1464] [cursor=pointer]:
+        - /url: /-/hi/ref=footer_logo
+      - generic [ref=e1467]:
+        - generic [ref=e1468]:
+          - link "खरीदारी के लिए भाषा चुनें. मौजूदा चयन हिंदी है." [ref=e1469] [cursor=pointer]:
+            - /url: /-/hi/customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=footer_lang
+            - generic [ref=e1471]: हिंदी
+          - button "भाषा या देश बदलने के लिए बड़ा करें" [ref=e1472] [cursor=pointer]
+        - button "खरीदारी के लिए देश/क्षेत्र चुनें. मौजूदा चयन India है." [ref=e1473] [cursor=pointer]:
+          - generic [ref=e1475]: India
+    - generic "Amazon पर और अधिक" [ref=e1476]:
+      - generic "Amazon पर और अधिक" [ref=e1477]:
+        - list [ref=e1478]:
+          - listitem [ref=e1479]:
+            - link "AbeBooks किताबें, कला और संग्रह लायक चीज़ें" [ref=e1480] [cursor=pointer]:
+              - /url: https://www.abebooks.com/
+              - heading "AbeBooks" [level=5] [ref=e1481]
+              - generic [ref=e1482]:
+                - text: किताबें, कला
+                - text: और संग्रह लायक चीज़ें
+          - listitem [ref=e1483]
+          - listitem [ref=e1484]:
+            - link "Amazon वेब सेवाएं स्केलेबल क्लाउड कंप्यूटिंग सेवाएं" [ref=e1485] [cursor=pointer]:
+              - /url: https://aws.amazon.com/what-is-cloud-computing/?sc_channel=EL&sc_campaign=IN_amazonfooter
+              - heading "Amazon वेब सेवाएं" [level=5] [ref=e1486]
+              - generic [ref=e1487]:
+                - text: स्केलेबल क्लाउड
+                - text: कंप्यूटिंग सेवाएं
+          - listitem [ref=e1488]
+          - listitem [ref=e1489]:
+            - link "Audible ऑडियो बुक डाउनलोड करें" [ref=e1490] [cursor=pointer]:
+              - /url: https://www.audible.in/
+              - heading "Audible" [level=5] [ref=e1491]
+              - generic [ref=e1492]:
+                - text: ऑडियो बुक
+                - text: डाउनलोड करें
+          - listitem [ref=e1493]
+          - listitem [ref=e1494]:
+            - link "IMDb फ़िल्में, टीवी और मशहूर हस्तियां" [ref=e1495] [cursor=pointer]:
+              - /url: https://www.imdb.com/
+              - heading "IMDb" [level=5] [ref=e1496]
+              - generic [ref=e1497]:
+                - text: फ़िल्में, टीवी
+                - text: और मशहूर हस्तियां
+        - list [ref=e1498]:
+          - listitem [ref=e1499]:
+            - link "Shopbop डिज़ाइनर फ़ैशन ब्रांड" [ref=e1500] [cursor=pointer]:
+              - /url: https://www.shopbop.com/
+              - heading "Shopbop" [level=5] [ref=e1501]
+              - generic [ref=e1502]:
+                - text: डिज़ाइनर
+                - text: फ़ैशन ब्रांड
+          - listitem [ref=e1503]
+          - listitem [ref=e1504]:
+            - link "Amazon Business आपके व्यापार के लिए सब कुछ" [ref=e1505] [cursor=pointer]:
+              - /url: /-/hi/business?ref=footer_aingw
+              - heading "Amazon Business" [level=5] [ref=e1506]
+              - generic [ref=e1507]:
+                - text: आपके व्यापार के लिए
+                - text: सब कुछ
+          - listitem [ref=e1508]
+          - listitem [ref=e1509]:
+            - link "Amazon Prime Music सुनिए 10 करोड़ गाने, विज्ञापन मुक्त" [ref=e1510] [cursor=pointer]:
+              - /url: /-/hi/music/prime?ref=footer_apm
+              - heading "Amazon Prime Music" [level=5] [ref=e1511]
+              - generic [ref=e1512]: सुनिए 10 करोड़ गाने, विज्ञापन मुक्त
+          - listitem [ref=e1513]
+          - listitem [ref=e1514]
+    - generic [ref=e1515]:
+      - list [ref=e1516]:
+        - listitem [ref=e1517]:
+          - link "उपयोग और बिक्री की शर्तें" [ref=e1518] [cursor=pointer]:
+            - /url: /-/hi/gp/help/customer/display.html?nodeId=200545940&ref_=footer_cou
+        - listitem [ref=e1519]:
+          - link "गोपनीयता सूचना" [ref=e1520] [cursor=pointer]:
+            - /url: /-/hi/gp/help/customer/display.html?nodeId=200534380&ref_=footer_privacy
+        - listitem [ref=e1521]:
+          - link "रुचि-आधारित विज्ञापन" [ref=e1522] [cursor=pointer]:
+            - /url: /-/hi/gp/help/customer/display.html?nodeId=202075050&ref_=footer_iba
+      - generic [ref=e1523]: © 1996-2026, Amazon.com, Inc. या इसके एफ़िलिएट्स
+  - iframe [ref=e1525]:
+    - iframe [ref=f3e2]:
+      - generic [active]:
+        - img [ref=f4e1]
+        - img [ref=f4e2]
+        - img [ref=f4e3]
+        - img [ref=f4e4]
+        - img [ref=f4e5]
+        - img [ref=f4e6]
+        - img [ref=f4e7]
+        - img [ref=f4e8]
+        - img [ref=f4e9]
+        - img [ref=f4e10]
+        - img [ref=f4e11]
+        - img [ref=f4e12]
+```

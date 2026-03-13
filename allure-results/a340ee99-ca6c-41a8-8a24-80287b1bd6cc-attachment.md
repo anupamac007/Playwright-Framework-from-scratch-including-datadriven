@@ -1,0 +1,1709 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - navigation "Shortcuts menu" [ref=e3]:
+    - heading "Skip to" [level=2] [ref=e4]
+    - list "Skip to" [ref=e5]:
+      - listitem [ref=e6]:
+        - link "main content" [ref=e7] [cursor=pointer]:
+          - /url: "#skippedLink"
+          - text: Main content
+    - separator [ref=e8]
+    - heading "Keyboard shortcuts" [level=2] [ref=e9]
+    - list "Keyboard shortcuts" [ref=e10]:
+      - listitem [ref=e11]:
+        - link "Search, alt, forward slash" [ref=e12] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e13]:
+            - generic [ref=e14]: Search
+            - generic [ref=e15]:
+              - generic [ref=e16]: alt
+              - generic [ref=e17]: +
+              - generic [ref=e18]: /
+      - listitem [ref=e19]:
+        - link "Cart, shift, alt, c" [ref=e20] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e21]:
+            - generic [ref=e22]: Cart
+            - generic [ref=e23]:
+              - generic [ref=e24]: shift
+              - generic [ref=e25]: +
+              - generic [ref=e26]: alt
+              - generic [ref=e27]: +
+              - generic [ref=e28]: C
+      - listitem [ref=e29]:
+        - link "Home, shift, alt, h" [ref=e30] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e31]:
+            - generic [ref=e32]: Home
+            - generic [ref=e33]:
+              - generic [ref=e34]: shift
+              - generic [ref=e35]: +
+              - generic [ref=e36]: alt
+              - generic [ref=e37]: +
+              - generic [ref=e38]: H
+      - listitem [ref=e39]:
+        - link "Your orders, shift, alt, o" [ref=e40] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e41]:
+            - generic [ref=e42]: Orders
+            - generic [ref=e43]:
+              - generic [ref=e44]: shift
+              - generic [ref=e45]: +
+              - generic [ref=e46]: alt
+              - generic [ref=e47]: +
+              - generic [ref=e48]: O
+      - listitem [ref=e49]:
+        - button "Show/hide shortcuts, shift, alt, z" [ref=e50] [cursor=pointer]:
+          - generic [ref=e51]:
+            - generic [ref=e52]: Show/Hide shortcuts
+            - generic [ref=e53]:
+              - generic [ref=e54]: shift
+              - generic [ref=e55]: +
+              - generic [ref=e56]: alt
+              - generic [ref=e57]: +
+              - generic [ref=e58]: Z
+    - generic [ref=e64]: To move between items, use your keyboard's up or down arrows.
+  - banner [ref=e65]:
+    - navigation "Primary" [ref=e66]:
+      - generic [ref=e67]:
+        - generic [ref=e68]:
+          - link "Amazon.in" [ref=e70] [cursor=pointer]:
+            - /url: /ref=nav_logo
+            - generic: .in
+          - button "Delivering to Kochi 682030 Update location" [ref=e73] [cursor=pointer]:
+            - generic [ref=e75]:
+              - generic [ref=e76]: Delivering to Kochi 682030
+              - generic [ref=e77]: Update location
+        - search [ref=e80]:
+          - generic [ref=e83]:
+            - generic [ref=e85]: All
+            - combobox "Select the department you want to search in" [ref=e87] [cursor=pointer]:
+              - option "All Categories" [selected]
+              - option "Alexa Skills"
+              - option "Amazon Devices"
+              - option "Amazon Fashion"
+              - option "Amazon Fresh"
+              - option "Amazon Fresh Meat"
+              - option "Amazon Pharmacy"
+              - option "Appliances"
+              - option "Apps & Games"
+              - option "Audible Audiobooks"
+              - option "Baby"
+              - option "Beauty"
+              - option "Books"
+              - option "Car & Motorbike"
+              - option "Clothing & Accessories"
+              - option "Collectibles"
+              - option "Computers & Accessories"
+              - option "Deals"
+              - option "Electronics"
+              - option "Furniture"
+              - option "Garden & Outdoors"
+              - option "Gift Cards"
+              - option "Grocery & Gourmet Foods"
+              - option "Health & Personal Care"
+              - option "Home & Kitchen"
+              - option "Industrial & Scientific"
+              - option "Jewellery"
+              - option "Kindle Store"
+              - option "Luggage & Bags"
+              - option "Luxury Beauty"
+              - option "Movies & TV Shows"
+              - option "MP3 Music"
+              - option "Music"
+              - option "Musical Instruments"
+              - option "Office Products"
+              - option "Pet Supplies"
+              - option "Prime Video"
+              - option "Shoes & Handbags"
+              - option "Software"
+              - option "Sports, Fitness & Outdoors"
+              - option "Subscribe & Save"
+              - option "Tools & Home Improvement"
+              - option "Toys & Games"
+              - option "Under ₹500"
+              - option "Video Games"
+              - option "Watches"
+          - searchbox "Search Amazon.in" [ref=e90]
+          - generic "Go" [ref=e93] [cursor=pointer]:
+            - button "Go" [ref=e94]
+        - generic [ref=e96]:
+          - generic [ref=e97]:
+            - link "Choose a language for shopping in Amazon India. The current selection is English (EN)." [ref=e98] [cursor=pointer]:
+              - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=topnav_lang
+              - generic [ref=e101]:
+                - img "India" [ref=e102]
+                - generic [ref=e103]: EN
+            - button "Expand to Change Language or Country" [ref=e104] [cursor=pointer]
+          - generic [ref=e105]:
+            - link "Hello, sign in Account & Lists" [ref=e106] [cursor=pointer]:
+              - /url: https://www.amazon.in/ap/signin?openid.pape.max_auth_age=0&openid.return_to=https%3A%2F%2Fwww.amazon.in%2F%3Fref_%3Dnav_ya_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=inflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0
+              - generic [ref=e108]: Hello, sign in
+              - generic [ref=e109]: Account & Lists
+            - button "Expand Account and Lists" [ref=e110] [cursor=pointer]
+          - link "Returns & Orders" [ref=e111] [cursor=pointer]:
+            - /url: /gp/css/order-history?ref_=nav_orders_first
+            - generic [ref=e112]: Returns
+            - generic [ref=e113]: "& Orders"
+          - link "0 items in cart" [ref=e114] [cursor=pointer]:
+            - /url: /gp/cart/view.html?ref_=nav_cart
+            - generic [ref=e116]: "0"
+            - generic [ref=e119]: Cart
+      - generic [ref=e120]:
+        - button "Open All Categories Menu" [ref=e122] [cursor=pointer]:
+          - generic [ref=e124]: All
+        - list [ref=e128]:
+          - listitem [ref=e129]:
+            - generic [ref=e130]:
+              - link "Fresh" [ref=e131] [cursor=pointer]:
+                - /url: /fresh?ref_=nav_cs_grocery
+              - button "Fresh Details" [ref=e132] [cursor=pointer]
+          - listitem [ref=e133]:
+            - link "MX Player" [ref=e135] [cursor=pointer]:
+              - /url: /minitv?ref_=nav_avod_desktop_topnav
+          - listitem [ref=e136]:
+            - link "Sell" [ref=e138] [cursor=pointer]:
+              - /url: /b/32702023031?node=32702023031&ld=AZINSOANavDesktop_T3&ref_=nav_cs_sell_T3
+          - listitem [ref=e139]:
+            - link "Bestsellers" [ref=e141] [cursor=pointer]:
+              - /url: /gp/bestsellers/?ref_=nav_cs_bestsellers
+          - listitem [ref=e142]:
+            - link "Mobiles" [ref=e144] [cursor=pointer]:
+              - /url: /mobile-phones/b/?ie=UTF8&node=1389401031&ref_=nav_cs_mobiles
+          - listitem [ref=e145]:
+            - link "Customer Service" [ref=e147] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=200507590&ref_=nav_cs_help
+          - listitem [ref=e148]:
+            - link "Today's Deals" [ref=e150] [cursor=pointer]:
+              - /url: /deals?ref_=nav_cs_gb
+          - listitem [ref=e151]:
+            - generic [ref=e152]:
+              - link "Prime" [ref=e153] [cursor=pointer]:
+                - /url: /prime?ref_=nav_cs_primelink_nonmember
+              - button "Prime Details" [ref=e154] [cursor=pointer]
+          - listitem [ref=e155]:
+            - link "New Releases" [ref=e157] [cursor=pointer]:
+              - /url: /gp/new-releases/?ref_=nav_cs_newreleases
+          - listitem [ref=e158]:
+            - link "Fashion" [ref=e160] [cursor=pointer]:
+              - /url: /gp/browse.html?node=6648217031&ref_=nav_cs_fashion
+          - listitem [ref=e161]:
+            - link "Amazon Pay" [ref=e163] [cursor=pointer]:
+              - /url: /gp/sva/dashboard?ref_=nav_cs_apay
+          - listitem [ref=e164]:
+            - link "Electronics" [ref=e166] [cursor=pointer]:
+              - /url: /electronics/b/?ie=UTF8&node=976419031&ref_=nav_cs_electronics
+          - listitem [ref=e167]:
+            - link "Home & Kitchen" [ref=e169] [cursor=pointer]:
+              - /url: /Home-Kitchen/b/?ie=UTF8&node=976442031&ref_=nav_cs_home
+          - listitem [ref=e170]:
+            - link "Toys & Games" [ref=e172] [cursor=pointer]:
+              - /url: /Toys-Games/b/?ie=UTF8&node=1350380031&ref_=nav_cs_toys
+          - listitem [ref=e173]:
+            - link "Computers" [ref=e175] [cursor=pointer]:
+              - /url: /computers-and-accessories/b/?ie=UTF8&node=976392031&ref_=nav_cs_pc
+          - listitem [ref=e176]:
+            - link "Books" [ref=e178] [cursor=pointer]:
+              - /url: /Books/b/?ie=UTF8&node=976389031&ref_=nav_cs_books
+          - listitem [ref=e179]:
+            - link "Gift Cards" [ref=e181] [cursor=pointer]:
+              - /url: /gift-card-store/b/?ie=UTF8&node=3704982031&ref_=nav_cs_gc
+          - listitem [ref=e182]:
+            - link "Beauty & Personal Care" [ref=e184] [cursor=pointer]:
+              - /url: /beauty/b/?ie=UTF8&node=1355016031&ref_=nav_cs_beauty
+          - listitem [ref=e185]:
+            - link "Car & Motorbike" [ref=e187] [cursor=pointer]:
+              - /url: /Car-Motorbike-Store/b/?ie=UTF8&node=4772060031&ref_=nav_cs_automotive
+          - listitem [ref=e188]:
+            - link "Home Improvement" [ref=e190] [cursor=pointer]:
+              - /url: /Home-Improvement/b/?ie=UTF8&node=4286640031&ref_=nav_cs_hi
+          - listitem [ref=e191]:
+            - link "Custom Products" [ref=e193] [cursor=pointer]:
+              - /url: /Amazon-Custom/b/?ie=UTF8&node=32615889031&ref_=nav_cs_custom
+          - listitem [ref=e194]:
+            - link "Grocery & Gourmet Foods" [ref=e196] [cursor=pointer]:
+              - /url: /Gourmet-Specialty-Foods/b/?ie=UTF8&node=2454178031&ref_=nav_cs_grocery
+          - listitem [ref=e197]:
+            - link "Sports, Fitness & Outdoors" [ref=e199] [cursor=pointer]:
+              - /url: /Sports/b/?ie=UTF8&node=1984443031&ref_=nav_cs_sports
+          - listitem [ref=e200]:
+            - link "Health, Household & Personal Care" [ref=e202] [cursor=pointer]:
+              - /url: /health-and-personal-care/b/?ie=UTF8&node=1350384031&ref_=nav_cs_hpc
+          - listitem [ref=e203]:
+            - link "Video Games" [ref=e205] [cursor=pointer]:
+              - /url: /video-games/b/?ie=UTF8&node=976460031&ref_=nav_cs_video_games
+          - listitem [ref=e206]:
+            - link "Baby" [ref=e208] [cursor=pointer]:
+              - /url: /Baby/b/?ie=UTF8&node=1571274031&ref_=nav_cs_baby
+          - listitem [ref=e209]:
+            - link "Subscribe & Save" [ref=e211] [cursor=pointer]:
+              - /url: /auto-deliveries/landing?ref_=nav_cs_sns
+          - listitem [ref=e212]:
+            - link "Pet Supplies" [ref=e214] [cursor=pointer]:
+              - /url: /Pet-Supplies/b/?ie=UTF8&node=2454181031&ref_=nav_cs_pets
+          - listitem [ref=e215]:
+            - link "AmazonBasics" [ref=e217] [cursor=pointer]:
+              - /url: /b/?node=6637738031&ref_=nav_cs_amazonbasics
+          - listitem [ref=e218]:
+            - link "Audible" [ref=e220] [cursor=pointer]:
+              - /url: /Audible-Books-and-Originals/b/?ie=UTF8&node=17941593031&ref_=nav_cs_audible
+          - listitem [ref=e221]:
+            - link "Kindle eBooks" [ref=e223] [cursor=pointer]:
+              - /url: /Kindle-eBooks/b/?ie=UTF8&node=1634753031&ref_=nav_cs_kindle_books
+          - listitem [ref=e224]:
+            - link "Flights" [ref=e226] [cursor=pointer]:
+              - /url: /flights?ref_=nav_cs_apay_desktop_topnav_flights
+  - main [ref=e230]:
+    - banner [ref=e232]:
+      - group "Featured content" [ref=e233]:
+        - generic [ref=e235]:
+          - button "Previous slide" [disabled] [ref=e237] [cursor=pointer]:
+            - generic [ref=e239]: Previous slide
+          - group [ref=e241]:
+            - list [ref=e242]:
+              - listitem [ref=e243]:
+                - link "op" [ref=e246] [cursor=pointer]:
+                  - /url: https://www.amazon.in/b/?_encoding=UTF8&node=15124949031&pd_rd_w=bjUeb&content-id=amzn1.sym.94122e59-508e-453e-bfb9-66257be45fb7&pf_rd_p=94122e59-508e-453e-bfb9-66257be45fb7&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=463bn&pd_rd_r=28b05375-f846-4eac-8b24-38d7ff4ccd8f&ref_=pd_hp_d_hero_unk
+                  - img "op" [ref=e247]
+          - button "Next slide" [ref=e249] [cursor=pointer]:
+            - generic [ref=e251]: Next slide
+    - generic [ref=e252]:
+      - generic [ref=e253]:
+        - generic [ref=e255]:
+          - heading "Appliances for your home | Up to 55% off" [level=2] [ref=e257]
+          - generic [ref=e258]:
+            - generic [ref=e259]:
+              - link "ACs" [ref=e261] [cursor=pointer]:
+                - /url: /s/?_encoding=UTF8&bbn=81107432031&rh=n%3A81107432031%2Cp_85%3A10440599031&pd_rd_w=R4vFo&content-id=amzn1.sym.58c90a12-100b-4a2f-8e15-7c06f1abe2be&pf_rd_p=58c90a12-100b-4a2f-8e15-7c06f1abe2be&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=pWFds&pd_rd_r=df1ebe1f-dd19-4d52-9ee3-d7473b3ca45a&ref_=pd_hp_d_atf_unk
+                - img "ACs" [ref=e263]
+                - generic [ref=e265]: Air conditioners
+              - link "Refrigerators" [ref=e267] [cursor=pointer]:
+                - /url: /s/?_encoding=UTF8&bbn=81107433031&rh=n%3A81107433031%2Cp_85%3A10440599031&pd_rd_w=R4vFo&content-id=amzn1.sym.58c90a12-100b-4a2f-8e15-7c06f1abe2be&pf_rd_p=58c90a12-100b-4a2f-8e15-7c06f1abe2be&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=pWFds&pd_rd_r=df1ebe1f-dd19-4d52-9ee3-d7473b3ca45a&ref_=pd_hp_d_atf_unk
+                - img "Refrigerators" [ref=e269]
+                - generic [ref=e271]: Refrigerators
+            - generic [ref=e272]:
+              - link "Microwaves" [ref=e274] [cursor=pointer]:
+                - /url: /s/?_encoding=UTF8&bbn=84514739031&rh=n%3A84514739031%2Cp_85%3A10440599031&pd_rd_w=R4vFo&content-id=amzn1.sym.58c90a12-100b-4a2f-8e15-7c06f1abe2be&pf_rd_p=58c90a12-100b-4a2f-8e15-7c06f1abe2be&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=pWFds&pd_rd_r=df1ebe1f-dd19-4d52-9ee3-d7473b3ca45a&ref_=pd_hp_d_atf_unk
+                - img "Microwaves" [ref=e276]
+                - generic [ref=e278]: Microwaves
+              - link "Washing machines" [ref=e280] [cursor=pointer]:
+                - /url: /s/?_encoding=UTF8&bbn=84514752031&rh=n%3A84514752031%2Cp_85%3A10440599031&pd_rd_w=R4vFo&content-id=amzn1.sym.58c90a12-100b-4a2f-8e15-7c06f1abe2be&pf_rd_p=58c90a12-100b-4a2f-8e15-7c06f1abe2be&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=pWFds&pd_rd_r=df1ebe1f-dd19-4d52-9ee3-d7473b3ca45a&ref_=pd_hp_d_atf_unk
+                - img "Washing machines" [ref=e282]
+                - generic [ref=e284]: Washing machines
+          - link "Appliances for your home | Up to 55% off - See more" [ref=e286] [cursor=pointer]:
+            - /url: /s/?_encoding=UTF8&bbn=84514735031&rh=n%3A84514735031%2Cp_85%3A10440599031&pd_rd_w=R4vFo&content-id=amzn1.sym.58c90a12-100b-4a2f-8e15-7c06f1abe2be&pf_rd_p=58c90a12-100b-4a2f-8e15-7c06f1abe2be&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=pWFds&pd_rd_r=df1ebe1f-dd19-4d52-9ee3-d7473b3ca45a&ref_=pd_hp_d_atf_unk
+            - generic [ref=e287]:
+              - generic [ref=e288]: See more
+              - generic [ref=e289]: See more
+        - generic [ref=e291]:
+          - heading "Bulk order discounts + Up to 18% GST savings" [level=2] [ref=e293]
+          - generic [ref=e294]:
+            - generic [ref=e295]:
+              - link "Up to 45% off | Laptops" [ref=e297] [cursor=pointer]:
+                - /url: /b/ref=vpr_b2c_pqc_reg/?_encoding=UTF8&ie=UTF8&node=80662860031&pd_rd_w=Lomvh&content-id=amzn1.sym.67229eff-0afe-4e0d-95e7-8343f01b182e&pf_rd_p=67229eff-0afe-4e0d-95e7-8343f01b182e&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=pWFds&pd_rd_r=df1ebe1f-dd19-4d52-9ee3-d7473b3ca45a&ref_=pd_hp_d_atf_unk
+                - img "Up to 45% off | Laptops" [ref=e299]
+                - generic [ref=e301]: Up to 45% off | Laptops
+              - link "Up to 60% off | Kitchen appliances" [ref=e303] [cursor=pointer]:
+                - /url: /b/ref=vpr_b2c_pqc_reg/?_encoding=UTF8&ie=UTF8&node=80662860031&pd_rd_w=Lomvh&content-id=amzn1.sym.67229eff-0afe-4e0d-95e7-8343f01b182e&pf_rd_p=67229eff-0afe-4e0d-95e7-8343f01b182e&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=pWFds&pd_rd_r=df1ebe1f-dd19-4d52-9ee3-d7473b3ca45a&ref_=pd_hp_d_atf_unk
+                - img "Up to 60% off | Kitchen appliances" [ref=e305]
+                - generic [ref=e307]: Up to 60% off | Kitchen appliances
+            - generic [ref=e308]:
+              - link "Min. 50% off | Office furniture" [ref=e310] [cursor=pointer]:
+                - /url: /b/ref=vpr_b2c_pqc_reg/?_encoding=UTF8&ie=UTF8&node=80662860031&pd_rd_w=Lomvh&content-id=amzn1.sym.67229eff-0afe-4e0d-95e7-8343f01b182e&pf_rd_p=67229eff-0afe-4e0d-95e7-8343f01b182e&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=pWFds&pd_rd_r=df1ebe1f-dd19-4d52-9ee3-d7473b3ca45a&ref_=pd_hp_d_atf_unk
+                - img "Min. 50% off | Office furniture" [ref=e312]
+                - generic [ref=e314]: Min. 50% off | Office furniture
+              - link "For Business Purchases" [ref=e316] [cursor=pointer]:
+                - /url: /b/ref=vpr_b2c_pqc_reg/?_encoding=UTF8&ie=UTF8&node=80662860031&pd_rd_w=Lomvh&content-id=amzn1.sym.67229eff-0afe-4e0d-95e7-8343f01b182e&pf_rd_p=67229eff-0afe-4e0d-95e7-8343f01b182e&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=pWFds&pd_rd_r=df1ebe1f-dd19-4d52-9ee3-d7473b3ca45a&ref_=pd_hp_d_atf_unk
+                - img "For Business Purchases" [ref=e318]
+                - generic [ref=e320]: Register using GST, Udyam, FSSAI or BPAN
+          - link "Bulk order discounts + Up to 18% GST savings - Create a free account" [ref=e322] [cursor=pointer]:
+            - /url: /b/ref=vpr_b2c_pqc_reg/?_encoding=UTF8&ie=UTF8&node=80662860031&pd_rd_w=Lomvh&content-id=amzn1.sym.67229eff-0afe-4e0d-95e7-8343f01b182e&pf_rd_p=67229eff-0afe-4e0d-95e7-8343f01b182e&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=pWFds&pd_rd_r=df1ebe1f-dd19-4d52-9ee3-d7473b3ca45a&ref_=pd_hp_d_atf_unk
+            - generic [ref=e323]:
+              - generic [ref=e324]: Create a free account
+              - generic [ref=e325]: Create a free account
+        - generic [ref=e327]:
+          - heading "Starting ₹49 | Deals on home essentials" [level=2] [ref=e329]
+          - generic [ref=e330]:
+            - generic [ref=e331]:
+              - link "Cleaning" [ref=e333] [cursor=pointer]:
+                - /url: /s/?_encoding=UTF8&i=home-improvement&bbn=61028133031&rh=n%3A61028133031%2Cp_72%3A1318476031%2Cp_36%3A-19900&_encoding=UTF8&qid=1714749719&rnid=3444809031&ref=sr_nr_p_36_3&pd_rd_w=CkYCN&content-id=amzn1.sym.2eab8373-f2e6-4b01-97aa-c5592db6ec60&pf_rd_p=2eab8373-f2e6-4b01-97aa-c5592db6ec60&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=pWFds&pd_rd_r=df1ebe1f-dd19-4d52-9ee3-d7473b3ca45a&ref_=pd_hp_d_atf_unk
+                - img "Cleaning" [ref=e335]
+                - generic [ref=e337]: Cleaning supplies
+              - link "Bath accessories" [ref=e339] [cursor=pointer]:
+                - /url: /s/?_encoding=UTF8&i=home-improvement&rh=n%3A60834830031%2Cp_36%3A-39900%2Cp_72%3A1318476031&dc=&fs=true&qid=1714744556&rnid=1318475031&ref=sr_nr_p_72_1&ds=v1%3AObcyf9vB3S72PU7NAfGZ%2FbllKjFxF%2BIh8NlJQg5c1A8%22&pd_rd_w=CkYCN&content-id=amzn1.sym.2eab8373-f2e6-4b01-97aa-c5592db6ec60&pf_rd_p=2eab8373-f2e6-4b01-97aa-c5592db6ec60&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=pWFds&pd_rd_r=df1ebe1f-dd19-4d52-9ee3-d7473b3ca45a&ref_=pd_hp_d_atf_unk
+                - img "Bath accessories" [ref=e341]
+                - generic [ref=e343]: Bathroom accessories
+            - generic [ref=e344]:
+              - link "Home tools" [ref=e346] [cursor=pointer]:
+                - /url: /s/?_encoding=UTF8&i=home-improvement&rh=n%3A95174669031%2Cp_36%3A3444810031%2Cp_72%3A1318476031&pd_rd_w=CkYCN&content-id=amzn1.sym.2eab8373-f2e6-4b01-97aa-c5592db6ec60&pf_rd_p=2eab8373-f2e6-4b01-97aa-c5592db6ec60&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=pWFds&pd_rd_r=df1ebe1f-dd19-4d52-9ee3-d7473b3ca45a&ref_=pd_hp_d_atf_unk
+                - img "Home tools" [ref=e348]
+                - generic [ref=e350]: Home tools
+              - link "Wallpapers" [ref=e352] [cursor=pointer]:
+                - /url: /s/?_encoding=UTF8&i=home-improvement&rh=n%3A87322479031%2Cp_36%3A-29900%2Cp_72%3A1318476031&dc=&fs=true&qid=1714750891&rnid=1318475031&ref=sr_nr_p_72_1&ds=v1%3AKT2aFWvve4xsaDjrU17ctKHJFfdbS%2FW1Ex2L5A6belw&pd_rd_w=CkYCN&content-id=amzn1.sym.2eab8373-f2e6-4b01-97aa-c5592db6ec60&pf_rd_p=2eab8373-f2e6-4b01-97aa-c5592db6ec60&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=pWFds&pd_rd_r=df1ebe1f-dd19-4d52-9ee3-d7473b3ca45a&ref_=pd_hp_d_atf_unk
+                - img "Wallpapers" [ref=e354]
+                - generic [ref=e356]: Wallpapers
+          - link "Starting ₹49 | Deals on home essentials - Explore all" [ref=e358] [cursor=pointer]:
+            - /url: /b/?_encoding=UTF8&node=4286640031&pd_rd_w=CkYCN&content-id=amzn1.sym.2eab8373-f2e6-4b01-97aa-c5592db6ec60&pf_rd_p=2eab8373-f2e6-4b01-97aa-c5592db6ec60&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=pWFds&pd_rd_r=df1ebe1f-dd19-4d52-9ee3-d7473b3ca45a&ref_=pd_hp_d_atf_unk
+            - generic [ref=e359]:
+              - generic [ref=e360]: Explore all
+              - generic [ref=e361]: Explore all
+        - generic [ref=e363]:
+          - heading "Revamp your home in style" [level=2] [ref=e365]
+          - generic [ref=e366]:
+            - generic [ref=e367]:
+              - link "Cushion covers, bedsheets & more" [ref=e369] [cursor=pointer]:
+                - /url: /b/?_encoding=UTF8&node=1380442031&pd_rd_w=EBbI2&content-id=amzn1.sym.f8e82c51-0408-4554-a158-9be4d776850d&pf_rd_p=f8e82c51-0408-4554-a158-9be4d776850d&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=pWFds&pd_rd_r=df1ebe1f-dd19-4d52-9ee3-d7473b3ca45a&ref_=pd_hp_d_atf_unk
+                - img "Cushion covers, bedsheets & more" [ref=e371]
+                - generic [ref=e373]: Cushion covers, bedsheets & more
+              - link "Figurines, vases & more" [ref=e375] [cursor=pointer]:
+                - /url: /b/?_encoding=UTF8&node=1380374031&pd_rd_w=EBbI2&content-id=amzn1.sym.f8e82c51-0408-4554-a158-9be4d776850d&pf_rd_p=f8e82c51-0408-4554-a158-9be4d776850d&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=pWFds&pd_rd_r=df1ebe1f-dd19-4d52-9ee3-d7473b3ca45a&ref_=pd_hp_d_atf_unk
+                - img "Figurines, vases & more" [ref=e377]
+                - generic [ref=e379]: Figurines, vases & more
+            - generic [ref=e380]:
+              - link "Home storage" [ref=e382] [cursor=pointer]:
+                - /url: /b/?_encoding=UTF8&node=1380510031&pd_rd_w=EBbI2&content-id=amzn1.sym.f8e82c51-0408-4554-a158-9be4d776850d&pf_rd_p=f8e82c51-0408-4554-a158-9be4d776850d&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=pWFds&pd_rd_r=df1ebe1f-dd19-4d52-9ee3-d7473b3ca45a&ref_=pd_hp_d_atf_unk
+                - img "Home storage" [ref=e384]
+                - generic [ref=e386]: Home storage
+              - link "Lighting solutions" [ref=e388] [cursor=pointer]:
+                - /url: /b/?_encoding=UTF8&node=1380485031&pd_rd_w=EBbI2&content-id=amzn1.sym.f8e82c51-0408-4554-a158-9be4d776850d&pf_rd_p=f8e82c51-0408-4554-a158-9be4d776850d&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=pWFds&pd_rd_r=df1ebe1f-dd19-4d52-9ee3-d7473b3ca45a&ref_=pd_hp_d_atf_unk
+                - img "Lighting solutions" [ref=e390]
+                - generic [ref=e392]: Lighting solutions
+          - link "Revamp your home in style - Explore all" [ref=e394] [cursor=pointer]:
+            - /url: /b/?_encoding=UTF8&node=12414705031&pd_rd_w=EBbI2&content-id=amzn1.sym.f8e82c51-0408-4554-a158-9be4d776850d&pf_rd_p=f8e82c51-0408-4554-a158-9be4d776850d&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=pWFds&pd_rd_r=df1ebe1f-dd19-4d52-9ee3-d7473b3ca45a&ref_=pd_hp_d_atf_unk
+            - generic [ref=e395]:
+              - generic [ref=e396]: Explore all
+              - generic [ref=e397]: Explore all
+      - generic [ref=e399]:
+        - generic [ref=e402]:
+          - generic [ref=e403]:
+            - heading "Up to 40% off | Big savings on electronics & accessories" [level=2] [ref=e404]
+            - link "See all offers" [ref=e406] [cursor=pointer]:
+              - /url: /b/?_encoding=UTF8&node=28253258031&ref=ls_gwc_mb_en8_&pd_rd_w=0hX4a&content-id=amzn1.sym.5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_p=5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+          - generic [ref=e407]:
+            - list [ref=e409]:
+              - listitem [ref=e410]:
+                - link "Redmi Watch 5 Active, 2\" Display, Metal Body, 18 Day Battery, Bluetooth Calling, Advanced AI Noise Cancellation, Alexa,..." [ref=e412] [cursor=pointer]:
+                  - /url: /Redmi-Display-Bluetooth-Advanced-Cancellation/dp/B0DCZWDF1S/?_encoding=UTF8&pd_rd_w=0hX4a&content-id=amzn1.sym.5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_p=5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "Redmi Watch 5 Active, 2\" Display, Metal Body, 18 Day Battery, Bluetooth Calling, Advanced AI Noise Cancellation, Alexa,..." [ref=e413]
+              - listitem [ref=e414]:
+                - link "Zebronics Wireless Keyboard & Mouse Combo, 104 UV-Printed Keys, ₹ Key, 12 Multimedia Keys, Retractable Stand, 4 Button..." [ref=e416] [cursor=pointer]:
+                  - /url: /Zebronics-UV-Printed-Multimedia-Retractable-Precision/dp/B0FN87F535/?_encoding=UTF8&pd_rd_w=0hX4a&content-id=amzn1.sym.5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_p=5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "Zebronics Wireless Keyboard & Mouse Combo, 104 UV-Printed Keys, ₹ Key, 12 Multimedia Keys, Retractable Stand, 4 Button..." [ref=e417]
+              - listitem [ref=e418]:
+                - link "GOBOULT Z60 Made in India Ear Buds Wireless 60H Playtime, 4 ENC Mics Clear Calling, 50ms Low Latency Gaming, 13mm Bass..." [ref=e420] [cursor=pointer]:
+                  - /url: /Boult-Audio-Wireless-Playtime-Bluetooth/dp/B0CBTXJJZH/?_encoding=UTF8&pd_rd_w=0hX4a&content-id=amzn1.sym.5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_p=5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "GOBOULT Z60 Made in India Ear Buds Wireless 60H Playtime, 4 ENC Mics Clear Calling, 50ms Low Latency Gaming, 13mm Bass..." [ref=e421]
+              - listitem [ref=e422]:
+                - link "Sony Digital Camera ZV-1F for Content Creators with Ultra-Wide 20mm Prime Lens | Soft Skin Feature | Bokeh | Creative..." [ref=e424] [cursor=pointer]:
+                  - /url: /Sony-Creators-Vloggers-Ultra-Wide-Stabilisation/dp/B0BZJ9D5W3/?_encoding=UTF8&pd_rd_w=0hX4a&content-id=amzn1.sym.5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_p=5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "Sony Digital Camera ZV-1F for Content Creators with Ultra-Wide 20mm Prime Lens | Soft Skin Feature | Bokeh | Creative..." [ref=e425]
+              - listitem [ref=e426]:
+                - link "Samsung Original 25W USB Type-C Travel Adaptor Without Cable for Google Pixel, Xiaomi, Motorola, iPhone, Samsung Galaxy..." [ref=e428] [cursor=pointer]:
+                  - /url: /Samsung-Original-Type-C-Adaptor-without/dp/B0D2R2MXXJ/?_encoding=UTF8&pd_rd_w=0hX4a&content-id=amzn1.sym.5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_p=5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "Samsung Original 25W USB Type-C Travel Adaptor Without Cable for Google Pixel, Xiaomi, Motorola, iPhone, Samsung Galaxy..." [ref=e429]
+              - listitem [ref=e430]:
+                - link "ZEBRONICS Blanc Slim Wireless Mouse with Rechargeable Battery, BT + 2.4GHz, 4 Buttons, 800/1200/1600 DPI, Silent..." [ref=e432] [cursor=pointer]:
+                  - /url: /ZEBRONICS-Launched-Rechargeable-Operation-Multicolor/dp/B0CQRNWJM2/?_encoding=UTF8&pd_rd_w=0hX4a&content-id=amzn1.sym.5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_p=5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "ZEBRONICS Blanc Slim Wireless Mouse with Rechargeable Battery, BT + 2.4GHz, 4 Buttons, 800/1200/1600 DPI, Silent..." [ref=e433]
+              - listitem [ref=e434]:
+                - link "Boat Rockerz 512 ANC,(~40dB) Hybrid ANC, 80H Battery, 40mm Drivers, 40ms Low Latency, ENx Tech,Stream Ad Free Music via..." [ref=e436] [cursor=pointer]:
+                  - /url: /boAt-Bluetooth-Headphones-Wireless-Headphone/dp/B0FG2QT7H2/?_encoding=UTF8&pd_rd_w=0hX4a&content-id=amzn1.sym.5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_p=5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "Boat Rockerz 512 ANC,(~40dB) Hybrid ANC, 80H Battery, 40mm Drivers, 40ms Low Latency, ENx Tech,Stream Ad Free Music via..." [ref=e437]
+              - listitem [ref=e438]:
+                - link "Tygot 10 Inches Big LED Ring Light for Camera, Phone tiktok YouTube Video Shooting and Makeup, 10\" inch Ring Light with..." [ref=e440] [cursor=pointer]:
+                  - /url: /Tygot-YouTube-Shooting-Foldable-Lightweight/dp/B08MCD9JFY/?_encoding=UTF8&pd_rd_w=0hX4a&content-id=amzn1.sym.5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_p=5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "Tygot 10 Inches Big LED Ring Light for Camera, Phone tiktok YouTube Video Shooting and Makeup, 10\" inch Ring Light with..." [ref=e441]
+              - listitem [ref=e442]:
+                - link "Tygot Lightweight & Portable Portable 7 Feet (84 Inch) Long Tripod Stand with Adjustable Mobile Clip Holder for All..." [ref=e444] [cursor=pointer]:
+                  - /url: /Tygot-Lightweight-Portable-Aluminum-Photography/dp/B08JQ6CVJ3/?_encoding=UTF8&pd_rd_w=0hX4a&content-id=amzn1.sym.5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_p=5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "Tygot Lightweight & Portable Portable 7 Feet (84 Inch) Long Tripod Stand with Adjustable Mobile Clip Holder for All..." [ref=e445]
+              - listitem [ref=e446]:
+                - link "Portronics Glide Stylus Pencil for iPads Only, Angle Tilt Sensitivity, Palm Rejection, Attaches Magnetically, Battery..." [ref=e448] [cursor=pointer]:
+                  - /url: /Portronics-Sensitivity-Rejection-Magnetically-Indicator/dp/B0DF38F64P/?_encoding=UTF8&pd_rd_w=0hX4a&content-id=amzn1.sym.5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_p=5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "Portronics Glide Stylus Pencil for iPads Only, Angle Tilt Sensitivity, Palm Rejection, Attaches Magnetically, Battery..." [ref=e449]
+              - listitem [ref=e450]:
+                - link "HP M180 Gaming Mouse" [ref=e452] [cursor=pointer]:
+                  - /url: /HP-AB3C3AA-M180-Gaming-Mouse/dp/B0F66L8PJM/?_encoding=UTF8&pd_rd_w=0hX4a&content-id=amzn1.sym.5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_p=5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "HP M180 Gaming Mouse" [ref=e453]
+              - listitem [ref=e454]:
+                - link "Goldmedal i-Link 16A Universal Travel Adapter with 3-Pin Plug | Supports 2-Pin & 3-Pin | Multiplug for Home & Office..." [ref=e456] [cursor=pointer]:
+                  - /url: /Goldmedal-i-Link-Universal-Travel-Adaptor/dp/B07VDD9LJ4/?_encoding=UTF8&pd_rd_w=0hX4a&content-id=amzn1.sym.5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_p=5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "Goldmedal i-Link 16A Universal Travel Adapter with 3-Pin Plug | Supports 2-Pin & 3-Pin | Multiplug for Home & Office..." [ref=e457]
+              - listitem [ref=e458]:
+                - link "Apple EarPods (USB-C)" [ref=e460] [cursor=pointer]:
+                  - /url: /Apple-MYQY3ZM-A-EarPods-USB-C/dp/B0DCNWN8NZ/?_encoding=UTF8&pd_rd_w=0hX4a&content-id=amzn1.sym.5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_p=5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "Apple EarPods (USB-C)" [ref=e461]
+              - listitem [ref=e462]:
+                - link "Boat Airdopes Joy, 35Hrs Battery, Fast Charge, IWP Tech, Low Latency, 2Mic ENx, Type-C Port, v5.3 Bluetooth Earbuds, TWS..." [ref=e464] [cursor=pointer]:
+                  - /url: /boAt-Airdopes-Alpha-Wireless-Earbuds/dp/B0C3ZYFZ77/?_encoding=UTF8&pd_rd_w=0hX4a&content-id=amzn1.sym.5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_p=5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "Boat Airdopes Joy, 35Hrs Battery, Fast Charge, IWP Tech, Low Latency, 2Mic ENx, Type-C Port, v5.3 Bluetooth Earbuds, TWS..." [ref=e465]
+              - listitem [ref=e466]:
+                - 'link "ZEBRONICS-Transformer-M with a High-Performance Gold-Plated USB Mouse: 6 Buttons, Multi-Color LED Lights,High-Resolution..." [ref=e468] [cursor=pointer]':
+                  - /url: /Zebronics-Zeb-Transformer-M-Optical-Gaming-Effect/dp/B0819HZPXL/?_encoding=UTF8&pd_rd_w=0hX4a&content-id=amzn1.sym.5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_p=5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - 'img "ZEBRONICS-Transformer-M with a High-Performance Gold-Plated USB Mouse: 6 Buttons, Multi-Color LED Lights,High-Resolution..." [ref=e469]'
+              - listitem [ref=e470]:
+                - link "GM 6AMP 3-Pin Multiplug Travel Adapter with Universal Socket | Supports 2-Pin & 3-Pin Plugs | Multiple Charging Ports |..." [ref=e472] [cursor=pointer]:
+                  - /url: /GM-3017-Plastic-Travel-Adaptors/dp/B07KZ5B3SB/?_encoding=UTF8&pd_rd_w=0hX4a&content-id=amzn1.sym.5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_p=5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "GM 6AMP 3-Pin Multiplug Travel Adapter with Universal Socket | Supports 2-Pin & 3-Pin Plugs | Multiple Charging Ports |..." [ref=e473]
+              - listitem [ref=e474]:
+                - link "TP-Link Archer AC1200 Archer C6 Wi-Fi Speed Up to 867 Mbps/5 GHz + 400Mbps/2.4 GHz, 5 Gigabit Ports, 4 External..." [ref=e476] [cursor=pointer]:
+                  - /url: /TP-Link-Archer-C6-Wireless-MU-MIMO/dp/B07GVR9TG7/?_encoding=UTF8&pd_rd_w=0hX4a&content-id=amzn1.sym.5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_p=5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "TP-Link Archer AC1200 Archer C6 Wi-Fi Speed Up to 867 Mbps/5 GHz + 400Mbps/2.4 GHz, 5 Gigabit Ports, 4 External..." [ref=e477]
+              - listitem [ref=e478]:
+                - link "DIGITEK® (DTR 550 LW) 67 Inch Foldable Tripod Stand with Phone Holder & 360° Ball Head, 5kg Load Capacity, Aluminum..." [ref=e480] [cursor=pointer]:
+                  - /url: /Digitek-DTR-550-LW-Tripod/dp/B074CWD7MS/?_encoding=UTF8&pd_rd_w=0hX4a&content-id=amzn1.sym.5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_p=5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "DIGITEK® (DTR 550 LW) 67 Inch Foldable Tripod Stand with Phone Holder & 360° Ball Head, 5kg Load Capacity, Aluminum..." [ref=e481]
+              - listitem [ref=e482]:
+                - link "Digitek Lite DCL-150WBC Combo 150W Bi Color Continuous LED Light with 18CM Reflector & Infrared Remote, AC Power -..." [ref=e484] [cursor=pointer]:
+                  - /url: /Digitek-DCL-150WBC-Combo-Photography-Environment/dp/B0C4FJQCKR/?_encoding=UTF8&pd_rd_w=0hX4a&content-id=amzn1.sym.5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_p=5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "Digitek Lite DCL-150WBC Combo 150W Bi Color Continuous LED Light with 18CM Reflector & Infrared Remote, AC Power -..." [ref=e485]
+              - listitem [ref=e486]:
+                - link "Noise Pulse 2 Max 1.85\" Display, Bluetooth Calling Smart Watch, 10 Days Battery, 550 NITS Brightness, Smart DND, 100..." [ref=e488] [cursor=pointer]:
+                  - /url: /Noise-Advanced-Bluetooth-Brightness-Smartwatch/dp/B0B6BLTGTT/?_encoding=UTF8&pd_rd_w=0hX4a&content-id=amzn1.sym.5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_p=5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "Noise Pulse 2 Max 1.85\" Display, Bluetooth Calling Smart Watch, 10 Days Battery, 550 NITS Brightness, Smart DND, 100..." [ref=e489]
+              - listitem [ref=e490]:
+                - link "Portronics Beem 440 Smart LED Projector with 720p HD Resolution, Rotatable Design, Built-in Streaming Apps (Netflix,..." [ref=e492] [cursor=pointer]:
+                  - /url: /Portronics-Projector-Resolution-Rotatable-Streaming/dp/B0CQG7XMXC/?_encoding=UTF8&pd_rd_w=0hX4a&content-id=amzn1.sym.5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_p=5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "Portronics Beem 440 Smart LED Projector with 720p HD Resolution, Rotatable Design, Built-in Streaming Apps (Netflix,..." [ref=e493]
+              - listitem [ref=e494]:
+                - link "OnePlus Nord Buds 3r TWS Earbuds up to 54 Hours Playback, 2-mic Clear Calls, 3D Spatial Audio, AI Translation, 12.4mm..." [ref=e496] [cursor=pointer]:
+                  - /url: /OnePlus-Playback-Translation-Dual-Device-Connectivity/dp/B0FMDLD86P/?_encoding=UTF8&pd_rd_w=0hX4a&content-id=amzn1.sym.5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_p=5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "OnePlus Nord Buds 3r TWS Earbuds up to 54 Hours Playback, 2-mic Clear Calls, 3D Spatial Audio, AI Translation, 12.4mm..." [ref=e497]
+              - listitem [ref=e498]:
+                - link "Boat 2025 Launch Rockerz 113, 40H Battery, Dual Pair, Fast Charge, ENx Tech, Stream Ad Free Music via App Support,..." [ref=e500] [cursor=pointer]:
+                  - /url: /boAt-Rockerz-Magnetic-Bluetooth-Earphones/dp/B0F7Y54PJX/?_encoding=UTF8&pd_rd_w=0hX4a&content-id=amzn1.sym.5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_p=5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "Boat 2025 Launch Rockerz 113, 40H Battery, Dual Pair, Fast Charge, ENx Tech, Stream Ad Free Music via App Support,..." [ref=e501]
+              - listitem [ref=e502]:
+                - link "Dell MS116 Wired Mouse, 1000 DPI, Scrolling Wheel, 2 Buttons, 1 x USB, Optical LED Tracking, Plug and Play, Scrolling..." [ref=e504] [cursor=pointer]:
+                  - /url: /Dell-MS116-1000DPI-Wired-Optical/dp/B01HJI0FS2/?_encoding=UTF8&pd_rd_w=0hX4a&content-id=amzn1.sym.5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_p=5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "Dell MS116 Wired Mouse, 1000 DPI, Scrolling Wheel, 2 Buttons, 1 x USB, Optical LED Tracking, Plug and Play, Scrolling..." [ref=e505]
+              - listitem [ref=e506]:
+                - link "Sturlite Konvert Multiplug| 6-16 Amp| 2-Pin & 3-Pin Socket| Universal AC Travel Adapter| Premium Polycarbonate Body..." [ref=e508] [cursor=pointer]:
+                  - /url: /Sturlite-Konvert-Multiplug-Conversion-Universal/dp/B0D2DQ7NPF/?_encoding=UTF8&pd_rd_w=0hX4a&content-id=amzn1.sym.5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_p=5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "Sturlite Konvert Multiplug| 6-16 Amp| 2-Pin & 3-Pin Socket| Universal AC Travel Adapter| Premium Polycarbonate Body..." [ref=e509]
+              - listitem [ref=e510]:
+                - link "boAt Rockerz 480, RGB LEDs,6 Light Modes, 40mm Drivers,Beast Mode, 60H Battery, ENx Tech, Stream Ad Free Music via App..." [ref=e512] [cursor=pointer]:
+                  - /url: /boAt-Rockerz-480-Bluetooth-Headphones/dp/B0DGTSRX3R/?_encoding=UTF8&pd_rd_w=0hX4a&content-id=amzn1.sym.5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_p=5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "boAt Rockerz 480, RGB LEDs,6 Light Modes, 40mm Drivers,Beast Mode, 60H Battery, ENx Tech, Stream Ad Free Music via App..." [ref=e513]
+              - listitem [ref=e514]:
+                - link "DIGIROOT iPad Pencil No.1 Sales in US&EU, 13 Mins Fast Charge Stylus Pen with Palm Rejection for 2018-2025 iPad Air..." [ref=e516] [cursor=pointer]:
+                  - /url: /DIGIROOT-Pencil%E3%80%90NO-1-Charge-Rejection-2018-2024/dp/B0CP914DZD/?_encoding=UTF8&pd_rd_w=0hX4a&content-id=amzn1.sym.5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_p=5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "DIGIROOT iPad Pencil No.1 Sales in US&EU, 13 Mins Fast Charge Stylus Pen with Palm Rejection for 2018-2025 iPad Air..." [ref=e517]
+              - listitem [ref=e518]:
+                - link "Noise Twist Round dial Smart Watch with Bluetooth Calling, 1.38\" TFT Display, up-to 7 Days Battery, 100+ Watch Faces,..." [ref=e520] [cursor=pointer]:
+                  - /url: /Noise-Launched-Bluetooth-Calling-Tracking/dp/B0BJ72WZQ7/?_encoding=UTF8&pd_rd_w=0hX4a&content-id=amzn1.sym.5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_p=5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "Noise Twist Round dial Smart Watch with Bluetooth Calling, 1.38\" TFT Display, up-to 7 Days Battery, 100+ Watch Faces,..." [ref=e521]
+              - listitem [ref=e522]:
+                - link "Trueview 2MP Smart CCTV Wi-fi Home Security Camera with Pan Tilt 360� View, 2 Way Talk, Cloud Monitor, Motion Detect,..." [ref=e524] [cursor=pointer]:
+                  - /url: /Trueview-Security-Camera-Monitor-Supports/dp/B0FCFG2TJM/?_encoding=UTF8&pd_rd_w=0hX4a&content-id=amzn1.sym.5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_p=5f06effd-8e8f-4686-b8d9-883495d3c609&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "Trueview 2MP Smart CCTV Wi-fi Home Security Camera with Pan Tilt 360� View, 2 Way Talk, Cloud Monitor, Motion Detect,..." [ref=e525]
+            - link [ref=e526] [cursor=pointer]:
+              - /url: "#"
+            - link [ref=e528] [cursor=pointer]:
+              - /url: "#"
+        - separator [ref=e532]
+        - generic [ref=e535]:
+          - generic [ref=e536]:
+            - heading "Min. 50% off | Unique home finds | Amazon Brands & more" [level=2] [ref=e537]
+            - link "See all" [ref=e539] [cursor=pointer]:
+              - /url: /s/?_encoding=UTF8&bbn=5925789031&rh=n%3A5925789031%2Cp_n_format_browse-bin%3A19560801031&pd_rd_w=p73yM&content-id=amzn1.sym.5c71aec9-f305-470c-a5ee-954c638d1aa3&pf_rd_p=5c71aec9-f305-470c-a5ee-954c638d1aa3&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_PB
+          - list [ref=e542]:
+            - listitem [ref=e543]:
+              - link "One94Store 3D Engraved Deer Crystal Globe Lamp | USB LED Night Light with Wooden Base | Creative 6 cm Crystal Ball Table..." [ref=e545] [cursor=pointer]:
+                - /url: /One94Store-Creative-Engraved-Decoration-Birthday/dp/B0D9XP8FDD/?_encoding=UTF8&pd_rd_w=p73yM&content-id=amzn1.sym.5c71aec9-f305-470c-a5ee-954c638d1aa3&pf_rd_p=5c71aec9-f305-470c-a5ee-954c638d1aa3&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_PB
+                - img "One94Store 3D Engraved Deer Crystal Globe Lamp | USB LED Night Light with Wooden Base | Creative 6 cm Crystal Ball Table..." [ref=e546]
+            - listitem [ref=e547]:
+              - link "One94Store 3D Crystal Moon Lamp | Engraved Crystal Ball LED Night Light with Wooden Base, USB Powered | Romantic Home..." [ref=e549] [cursor=pointer]:
+                - /url: /One94Store-3D-Crystal-Moon-Lamp/dp/B0DN1R1XK3/?_encoding=UTF8&pd_rd_w=p73yM&content-id=amzn1.sym.5c71aec9-f305-470c-a5ee-954c638d1aa3&pf_rd_p=5c71aec9-f305-470c-a5ee-954c638d1aa3&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_PB
+                - img "One94Store 3D Crystal Moon Lamp | Engraved Crystal Ball LED Night Light with Wooden Base, USB Powered | Romantic Home..." [ref=e550]
+            - listitem [ref=e551]:
+              - link "One94Store Plastic Mini Clip Reading LED Study Lamp with Special Folding Feature for Students, Clip-On Reading Light,..." [ref=e553] [cursor=pointer]:
+                - /url: /One94Store-Reading-Students-Rechargeable-Eye-Caring/dp/B0DPKNT3KP/?_encoding=UTF8&pd_rd_w=p73yM&content-id=amzn1.sym.5c71aec9-f305-470c-a5ee-954c638d1aa3&pf_rd_p=5c71aec9-f305-470c-a5ee-954c638d1aa3&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_PB
+                - img "One94Store Plastic Mini Clip Reading LED Study Lamp with Special Folding Feature for Students, Clip-On Reading Light,..." [ref=e554]
+            - listitem [ref=e555]:
+              - link "One94Store Smart Motion Sensor LED Light Bulb with Automatic On/Off and Dimmable Warm White Glow, Energy Efficient 7W..." [ref=e557] [cursor=pointer]:
+                - /url: /One94Store-Bulb-Automatic-Energy-Efficient-Bathroom/dp/B0D324VJ6G/?_encoding=UTF8&pd_rd_w=p73yM&content-id=amzn1.sym.5c71aec9-f305-470c-a5ee-954c638d1aa3&pf_rd_p=5c71aec9-f305-470c-a5ee-954c638d1aa3&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_PB
+                - img "One94Store Smart Motion Sensor LED Light Bulb with Automatic On/Off and Dimmable Warm White Glow, Energy Efficient 7W..." [ref=e558]
+            - listitem [ref=e559]:
+              - link "One94Store Smart Night Sensor Light Bulb Comes with Automatic ON/Off Dim LED | Energy Efficient Night Sensor Light Bulb..." [ref=e561] [cursor=pointer]:
+                - /url: /One94Store-Bulb-Automatic-Energy-Efficient-Walldrobe/dp/B0D326MFH4/?_encoding=UTF8&pd_rd_w=p73yM&content-id=amzn1.sym.5c71aec9-f305-470c-a5ee-954c638d1aa3&pf_rd_p=5c71aec9-f305-470c-a5ee-954c638d1aa3&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_PB
+                - img "One94Store Smart Night Sensor Light Bulb Comes with Automatic ON/Off Dim LED | Energy Efficient Night Sensor Light Bulb..." [ref=e562]
+            - listitem [ref=e563]:
+              - link "One94Store Smart Motion Sensor LED Light Bulb with Automatic On/Off and Dimmable White Glow, Energy Efficient 7W LED..." [ref=e565] [cursor=pointer]:
+                - /url: /One94Store-Automatic-Energy-Saving-Hallway-Bathroom/dp/B0CVXS6WGM/?_encoding=UTF8&pd_rd_w=p73yM&content-id=amzn1.sym.5c71aec9-f305-470c-a5ee-954c638d1aa3&pf_rd_p=5c71aec9-f305-470c-a5ee-954c638d1aa3&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_PB
+                - img "One94Store Smart Motion Sensor LED Light Bulb with Automatic On/Off and Dimmable White Glow, Energy Efficient 7W LED..." [ref=e566]
+            - listitem [ref=e567]:
+              - link "One94Store Motion Sensor Light with USB Charging, Wireless, Rechargeable, Adhesive LED Nightlight for Home (Pack of 2,..." [ref=e569] [cursor=pointer]:
+                - /url: /Motion-Sensor-Rechargeable-Warm-White/dp/B0B8ZRNNYM/?_encoding=UTF8&pd_rd_w=p73yM&content-id=amzn1.sym.5c71aec9-f305-470c-a5ee-954c638d1aa3&pf_rd_p=5c71aec9-f305-470c-a5ee-954c638d1aa3&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_PB
+                - img "One94Store Motion Sensor Light with USB Charging, Wireless, Rechargeable, Adhesive LED Nightlight for Home (Pack of 2,..." [ref=e570]
+            - listitem [ref=e571]:
+              - link "One94Store Motion Sensor Light for Home with USB Charging Self Adhesive Led Nightlight Rechargeable Body Sensor Wall..." [ref=e573] [cursor=pointer]:
+                - /url: /One94store-Motion-Sensor-Rechargeable-White/dp/B09ZTVHLDB/?_encoding=UTF8&pd_rd_w=p73yM&content-id=amzn1.sym.5c71aec9-f305-470c-a5ee-954c638d1aa3&pf_rd_p=5c71aec9-f305-470c-a5ee-954c638d1aa3&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_PB
+                - img "One94Store Motion Sensor Light for Home with USB Charging Self Adhesive Led Nightlight Rechargeable Body Sensor Wall..." [ref=e574]
+            - listitem [ref=e575]:
+              - link "One94Store Crystal Lamp, 16 Color Changing Rose Diamond Table Lamp, USB Rechargeable Touch Night Lamp with Remote..." [ref=e577] [cursor=pointer]:
+                - /url: /One94Store-Diamond-Lamp-Touch-Rechargable/dp/B0BBH3KKJY/?_encoding=UTF8&pd_rd_w=p73yM&content-id=amzn1.sym.5c71aec9-f305-470c-a5ee-954c638d1aa3&pf_rd_p=5c71aec9-f305-470c-a5ee-954c638d1aa3&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_PB
+                - img "One94Store Crystal Lamp, 16 Color Changing Rose Diamond Table Lamp, USB Rechargeable Touch Night Lamp with Remote..." [ref=e578]
+            - listitem [ref=e579]:
+              - link "One94Store Rose Flower LED String Fairy Light – 14 LED 3-Meter Night Light for Home Decor, Bedroom & Indoor/Outdoor Use,..." [ref=e581] [cursor=pointer]:
+                - /url: /One94Store-Flower-String-Fairy-Lights/dp/B0CFYQKHJN/?_encoding=UTF8&pd_rd_w=p73yM&content-id=amzn1.sym.5c71aec9-f305-470c-a5ee-954c638d1aa3&pf_rd_p=5c71aec9-f305-470c-a5ee-954c638d1aa3&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_PB
+                - img "One94Store Rose Flower LED String Fairy Light – 14 LED 3-Meter Night Light for Home Decor, Bedroom & Indoor/Outdoor Use,..." [ref=e582]
+            - listitem [ref=e583]:
+              - link "One94Store Artificial Leaf Curtain Lights – 200 LED Warm White Fairy String Lights, 3x1m, Remote Control with 8 Lighting..." [ref=e585] [cursor=pointer]:
+                - /url: /One94Store-Artificial-Curtain-Adjustable-Brightness/dp/B0CVGY985K/?_encoding=UTF8&pd_rd_w=p73yM&content-id=amzn1.sym.5c71aec9-f305-470c-a5ee-954c638d1aa3&pf_rd_p=5c71aec9-f305-470c-a5ee-954c638d1aa3&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_PB
+                - img "One94Store Artificial Leaf Curtain Lights – 200 LED Warm White Fairy String Lights, 3x1m, Remote Control with 8 Lighting..." [ref=e586]
+            - listitem [ref=e587]:
+              - link "One94Store Plastic Fairy Curtain String Lights for Wall Decoration, Warm White USB Powered 300 LED's, 8 Flashing Modes,..." [ref=e589] [cursor=pointer]:
+                - /url: /One94Store-Fairy-300-Adjustable-Brightness/dp/B0B97N5V97/?_encoding=UTF8&pd_rd_w=p73yM&content-id=amzn1.sym.5c71aec9-f305-470c-a5ee-954c638d1aa3&pf_rd_p=5c71aec9-f305-470c-a5ee-954c638d1aa3&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_PB
+                - img "One94Store Plastic Fairy Curtain String Lights for Wall Decoration, Warm White USB Powered 300 LED's, 8 Flashing Modes,..." [ref=e590]
+            - listitem [ref=e591]:
+              - link "One94Store 3D Saturn Crystal Globe Lamp | Engraved Crystal Ball Night Light with Wooden Base | USB LED Table Lamp for..." [ref=e593] [cursor=pointer]:
+                - /url: /One94Store-Crystal-Ball-Night-Lamp/dp/B0CYTDX7GQ/?_encoding=UTF8&pd_rd_w=p73yM&content-id=amzn1.sym.5c71aec9-f305-470c-a5ee-954c638d1aa3&pf_rd_p=5c71aec9-f305-470c-a5ee-954c638d1aa3&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_PB
+                - img "One94Store 3D Saturn Crystal Globe Lamp | Engraved Crystal Ball Night Light with Wooden Base | USB LED Table Lamp for..." [ref=e594]
+            - listitem [ref=e595]:
+              - link "One94Store Cotton Ball LED String Light 10 LED 3 Meter Warm White Fairy String Light for Indoor Outdoor Diwali..." [ref=e597] [cursor=pointer]:
+                - /url: /One94Store-Cotton-Ball-Outdoor-Decoration/dp/B0BFLD6QZ1/?_encoding=UTF8&pd_rd_w=p73yM&content-id=amzn1.sym.5c71aec9-f305-470c-a5ee-954c638d1aa3&pf_rd_p=5c71aec9-f305-470c-a5ee-954c638d1aa3&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_PB
+                - img "One94Store Cotton Ball LED String Light 10 LED 3 Meter Warm White Fairy String Light for Indoor Outdoor Diwali..." [ref=e598]
+            - listitem [ref=e599]:
+              - link "One94Store 5 Meter 50 LED USB Powered Fairy Light, Waterproof Copper String Light for Indoor & Outdoor Home Decoration,..." [ref=e601] [cursor=pointer]:
+                - /url: /One94Store-Powered-Waterproof-Decoration-Christmas/dp/B0D5M85C3X/?_encoding=UTF8&pd_rd_w=p73yM&content-id=amzn1.sym.5c71aec9-f305-470c-a5ee-954c638d1aa3&pf_rd_p=5c71aec9-f305-470c-a5ee-954c638d1aa3&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_PB
+                - img "One94Store 5 Meter 50 LED USB Powered Fairy Light, Waterproof Copper String Light for Indoor & Outdoor Home Decoration,..." [ref=e602]
+            - listitem [ref=e603]:
+              - link "One94Store 5 Meter 50 LED USB Powered Fairy Light, Waterproof Copper String Light for Indoor & Outdoor Home Decoration,..." [ref=e605] [cursor=pointer]:
+                - /url: /One94Store-Powered-Waterproof-Decoration-Christmas/dp/B0D5M6RM2Z/?_encoding=UTF8&pd_rd_w=p73yM&content-id=amzn1.sym.5c71aec9-f305-470c-a5ee-954c638d1aa3&pf_rd_p=5c71aec9-f305-470c-a5ee-954c638d1aa3&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_PB
+                - img "One94Store 5 Meter 50 LED USB Powered Fairy Light, Waterproof Copper String Light for Indoor & Outdoor Home Decoration,..." [ref=e606]
+            - listitem [ref=e607]:
+              - link "One94Store 14 LED Metal Diya String Lights – 3 Meter Warm White Plug-in Fairy Lights for Diwali, Mandir, Pooja Room,..." [ref=e609] [cursor=pointer]:
+                - /url: /One94store-Lantern-String-Lights-Decoration/dp/B09JHJL4K9/?_encoding=UTF8&pd_rd_w=p73yM&content-id=amzn1.sym.5c71aec9-f305-470c-a5ee-954c638d1aa3&pf_rd_p=5c71aec9-f305-470c-a5ee-954c638d1aa3&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_PB
+                - img "One94Store 14 LED Metal Diya String Lights – 3 Meter Warm White Plug-in Fairy Lights for Diwali, Mandir, Pooja Room,..." [ref=e610]
+        - separator [ref=e612]
+        - generic [ref=e614]:
+          - heading "Customers’ Most-Loved Fashion for you" [level=2] [ref=e616]:
+            - generic [ref=e617]:
+              - generic [ref=e618]: Customers’ Most-Loved Fashion for you
+              - generic [ref=e619]: Customers’ Most-Loved Fashion for you
+          - generic [ref=e621]:
+            - link "XYXX Men 100% Cotton Polo Tshirt, Regular Fit, Solid, Pack of 1, XYPTSRT12XL, Indian Blue, XL" [ref=e623] [cursor=pointer]:
+              - /url: /XYXX-Solid-Regular-XY_CR14_Polo-Tshirt_1_Blue/dp/B0CBBB5843/?_encoding=UTF8&pd_rd_w=d1Rew&content-id=amzn1.sym.de84ee3f-a07f-47cd-ac44-50f5d6cbb587&pf_rd_p=de84ee3f-a07f-47cd-ac44-50f5d6cbb587&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_a2i_gw_cml
+              - img "XYXX Men 100% Cotton Polo Tshirt, Regular Fit, Solid, Pack of 1, XYPTSRT12XL, Indian Blue, XL" [ref=e625]
+            - link "Skechers Womens Summits - 896220id Navy/Multi Casual Shoe - 3 UK (6 US) (896220ID-NVMT)" [ref=e627] [cursor=pointer]:
+              - /url: /Skechers-Summits-Womens-Casual-Shoes-896220ID-NVMT-6-Navy-Multi/dp/B0CBVN2SCS/?_encoding=UTF8&pd_rd_w=d1Rew&content-id=amzn1.sym.de84ee3f-a07f-47cd-ac44-50f5d6cbb587&pf_rd_p=de84ee3f-a07f-47cd-ac44-50f5d6cbb587&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_a2i_gw_cml
+              - img "Skechers Womens Summits - 896220id Navy/Multi Casual Shoe - 3 UK (6 US) (896220ID-NVMT)" [ref=e629]
+            - link "Jockey Cotton Blend Crew Neck T-Shirt For Women AW88_White_XL, Relaxed Fit" [ref=e631] [cursor=pointer]:
+              - /url: /Jockey-Crew-T-Shirt-Women-AW88_White_XL/dp/B09MFMVVK5/?_encoding=UTF8&pd_rd_w=d1Rew&content-id=amzn1.sym.de84ee3f-a07f-47cd-ac44-50f5d6cbb587&pf_rd_p=de84ee3f-a07f-47cd-ac44-50f5d6cbb587&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_a2i_gw_cml
+              - img "Jockey Cotton Blend Crew Neck T-Shirt For Women AW88_White_XL, Relaxed Fit" [ref=e633]
+            - link "Skechers Mens Summits - Brisbane Black Sneaker - 11 UK (12 US) (232057ID-BBK)" [ref=e635] [cursor=pointer]:
+              - /url: /Skechers-Black-Mens-Casual-Shoes-232057ID-BBK-SUMMITS-Brisbane-UK11/dp/B09XXPS6MB/?_encoding=UTF8&pd_rd_w=d1Rew&content-id=amzn1.sym.de84ee3f-a07f-47cd-ac44-50f5d6cbb587&pf_rd_p=de84ee3f-a07f-47cd-ac44-50f5d6cbb587&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_a2i_gw_cml
+              - img "Skechers Mens Summits - Brisbane Black Sneaker - 11 UK (12 US) (232057ID-BBK)" [ref=e637]
+          - link "Customers’ Most-Loved Fashion for you - Explore more" [ref=e639] [cursor=pointer]:
+            - /url: /s/?_encoding=UTF8&node=50916365031&pd_rd_w=d1Rew&content-id=amzn1.sym.de84ee3f-a07f-47cd-ac44-50f5d6cbb587&pf_rd_p=de84ee3f-a07f-47cd-ac44-50f5d6cbb587&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_a2i_gw_cml
+            - generic [ref=e640]:
+              - generic [ref=e641]: Explore more
+              - generic [ref=e642]: Explore more
+        - generic [ref=e644]:
+          - heading "Up to 50% off | International brands" [level=2] [ref=e646]
+          - link "Up to 50% off | International brands See all offers" [ref=e647] [cursor=pointer]:
+            - /url: /b/?_encoding=UTF8&node=21469514031&pd_rd_w=RKurY&content-id=amzn1.sym.f46e23e0-a4bf-4e2f-bd62-7b4d685c512f&pf_rd_p=f46e23e0-a4bf-4e2f-bd62-7b4d685c512f&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_unk
+            - img "Up to 50% off | International brands" [ref=e650]
+            - generic [ref=e652]:
+              - generic [ref=e653]: See all offers
+              - generic [ref=e654]: See all offers
+        - generic [ref=e656]:
+          - heading "Best Sellers in Computers & Accessories" [level=2] [ref=e658]:
+            - generic [ref=e659]:
+              - generic [ref=e660]: Best Sellers in Computers & Accessories
+              - generic [ref=e661]: Best Sellers in Computers & Accesso…
+          - generic [ref=e663]:
+            - link "Ambrane Unbreakable 3A Fast Charging 1.5m Braided Type C Cable for Smartphones, Tablets & other Type C devices, 480Mbps Data Sync, Quick Charge 3.0 (RCT15A, Black)" [ref=e665] [cursor=pointer]:
+              - /url: /Ambrane-Unbreakable-Charging-Braided-Cable/dp/B098NS6PVG/?_encoding=UTF8&pd_rd_w=kSUIw&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_crs_zg_bs_976392031
+              - img "Ambrane Unbreakable 3A Fast Charging 1.5m Braided Type C Cable for Smartphones, Tablets & other Type C devices, 480Mbps Data Sync, Quick Charge 3.0 (RCT15A, Black)" [ref=e667]
+            - link "Safari Omega spacious/large laptop backpack with Raincover, college bag, travel bag for men and women, Black, 30 Litre" [ref=e669] [cursor=pointer]:
+              - /url: /Safari-Laptop-Backpack-Raincover-college/dp/B097JJ2CK6/?_encoding=UTF8&pd_rd_w=kSUIw&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_crs_zg_bs_976392031
+              - img "Safari Omega spacious/large laptop backpack with Raincover, college bag, travel bag for men and women, Black, 30 Litre" [ref=e671]
+            - link "Dyazo 6 Angles Adjustable Aluminum Ergonomic Foldable Portable Tabletop Laptop/Desktop Riser Stand Holder Compatible for MacBook, HP, Dell, Lenovo & All Other Notebook (Silver)" [ref=e673] [cursor=pointer]:
+              - /url: /Dyazo-Computer-Adjustable-Ergonomic-Compatible/dp/B08LHTJTBB/?_encoding=UTF8&pd_rd_w=kSUIw&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_crs_zg_bs_976392031
+              - img "Dyazo 6 Angles Adjustable Aluminum Ergonomic Foldable Portable Tabletop Laptop/Desktop Riser Stand Holder Compatible for MacBook, HP, Dell, Lenovo & All Other Notebook (Silver)" [ref=e675]
+            - link "Dell MS116 Wired Mouse, 1000 DPI, Scrolling Wheel, 2 Buttons, 1 x USB, Optical LED Tracking, Plug and Play, Scrolling Wheel, Black" [ref=e677] [cursor=pointer]:
+              - /url: /Dell-MS116-1000DPI-Wired-Optical/dp/B01HJI0FS2/?_encoding=UTF8&pd_rd_w=kSUIw&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_crs_zg_bs_976392031
+              - img "Dell MS116 Wired Mouse, 1000 DPI, Scrolling Wheel, 2 Buttons, 1 x USB, Optical LED Tracking, Plug and Play, Scrolling Wheel, Black" [ref=e679]
+        - generic [ref=e681]:
+          - heading "Best Sellers in Beauty" [level=2] [ref=e683]:
+            - generic [ref=e684]:
+              - generic [ref=e685]: Best Sellers in Beauty
+              - generic [ref=e686]: Best Sellers in Beauty
+          - generic [ref=e688]:
+            - link "The Derma Co 1% Hyaluronic Sunscreen Aqua Gel SPF 50 PA++++ | Hydrating, Lightweight & Non-Greasy | No White Cast | Broad Spectrum & Blue Light Protection | Clinically Tested - (In-Vivo) | 50 g" [ref=e690] [cursor=pointer]:
+              - /url: /Derma-Co-Hyaluronic-Sunscreen-Protection/dp/B095CRM8NF/?_encoding=UTF8&pd_rd_w=XSNWe&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_crs_zg_bs_1355016031
+              - img "The Derma Co 1% Hyaluronic Sunscreen Aqua Gel SPF 50 PA++++ | Hydrating, Lightweight & Non-Greasy | No White Cast | Broad Spectrum & Blue Light Protection | Clinically Tested - (In-Vivo) | 50 g" [ref=e692]
+            - link "Cetaphil Gentle Skin Hydrating Face Wash 118ml, Paraben Free, Sulphate-Free Gentle Skin Hydrating Cleanser with Niacinamide, Vitamin B5 for Dry to Normal, Sensitive Skin" [ref=e694] [cursor=pointer]:
+              - /url: /Cetaphil-Hydrating-Sulphate-Free-Niacinamide-Sensitive/dp/B01CCGW4OE/?_encoding=UTF8&pd_rd_w=XSNWe&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_crs_zg_bs_1355016031
+              - img "Cetaphil Gentle Skin Hydrating Face Wash 118ml, Paraben Free, Sulphate-Free Gentle Skin Hydrating Cleanser with Niacinamide, Vitamin B5 for Dry to Normal, Sensitive Skin" [ref=e696]
+            - link "Deconstruct Gel Sunscreen for Oily skin SPF 50 PA++++ |100% Photostable Sunscreen |4 New Gen UV Filters |In-Vivo |Lightweight, Airy, Non-greasy |For oily, combination, normal skin |For Men & Women - 50gm" [ref=e698] [cursor=pointer]:
+              - /url: /Deconstruct-Photostable-Lightweight-Non-greasy-combination/dp/B0B45RB1RV/?_encoding=UTF8&pd_rd_w=XSNWe&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_crs_zg_bs_1355016031
+              - img "Deconstruct Gel Sunscreen for Oily skin SPF 50 PA++++ |100% Photostable Sunscreen |4 New Gen UV Filters |In-Vivo |Lightweight, Airy, Non-greasy |For oily, combination, normal skin |For Men & Women - 50gm" [ref=e700]
+            - link "Simple Kind To Skin Refreshing Facial Wash 150 ml | 100% Soap-Free Facewash that doesn't dry out your skin| For All Skin Types" [ref=e702] [cursor=pointer]:
+              - /url: /Simple-Kind-Refreshing-Facial-Globalbeauty/dp/B000LQUA6M/?_encoding=UTF8&pd_rd_w=XSNWe&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_crs_zg_bs_1355016031
+              - img "Simple Kind To Skin Refreshing Facial Wash 150 ml | 100% Soap-Free Facewash that doesn't dry out your skin| For All Skin Types" [ref=e704]
+        - separator [ref=e705]
+        - generic [ref=e708]:
+          - heading "Best Sellers in Clothing & Accessories" [level=2] [ref=e710]
+          - list [ref=e713]:
+            - listitem [ref=e714]:
+              - link "KLOSIA Women's Rayon Printed Anarkali Kurta and Pant with Dupatta Set" [ref=e716] [cursor=pointer]:
+                - /url: /KLOSIA-Women-Printed-Anarkali-Dupatta/dp/B0FDW55HNT/?_encoding=UTF8&pd_rd_w=TYgiQ&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_crs_zg_bs_1571271031
+                - img "KLOSIA Women's Rayon Printed Anarkali Kurta and Pant with Dupatta Set" [ref=e717]
+            - listitem [ref=e718]:
+              - link "SWAGR 12 Pairs Sports Cotton Ankle Length Socks for Men, Pack of 12., Assorted" [ref=e720] [cursor=pointer]:
+                - /url: /SWAGR-Sports-Cotton-Length-Assorted/dp/B0DGX12XXV/?_encoding=UTF8&pd_rd_w=TYgiQ&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_crs_zg_bs_1571271031
+                - img "SWAGR 12 Pairs Sports Cotton Ankle Length Socks for Men, Pack of 12., Assorted" [ref=e721]
+            - listitem [ref=e722]:
+              - link "Amazon Brand - Symbol Men's Cotton Rich Solid Polo Tshirt | Collar Tshirts | Half Sleeves | Plain-Regular Fit (Available..." [ref=e724] [cursor=pointer]:
+                - /url: /Amazon-Brand-Symbol-Polo_SS19PLS2_Fog-Teal_X-Large/dp/B07MZM26XG/?_encoding=UTF8&pd_rd_w=TYgiQ&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_crs_zg_bs_1571271031
+                - img "Amazon Brand - Symbol Men's Cotton Rich Solid Polo Tshirt | Collar Tshirts | Half Sleeves | Plain-Regular Fit (Available..." [ref=e725]
+            - listitem [ref=e726]:
+              - link "Allen Solly Men’s Polo T Shirt | Comfortable Rich Cotton Blend, Band Collar, Regular Fit | Stylish & Premium All Day Wear" [ref=e728] [cursor=pointer]:
+                - /url: /Allen-Solly-Regular-AMKP317G04249_Jet-Black_Large/dp/B06Y2FG6R7/?_encoding=UTF8&pd_rd_w=TYgiQ&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_crs_zg_bs_1571271031
+                - img "Allen Solly Men’s Polo T Shirt | Comfortable Rich Cotton Blend, Band Collar, Regular Fit | Stylish & Premium All Day Wear" [ref=e729]
+            - listitem [ref=e730]:
+              - link "Van Heusen Men's Cotton Solid Regular Fit Collar Polo T-Shirt" [ref=e732] [cursor=pointer]:
+                - /url: /Van-Heusen-Solid-Regular-VSKP517S011419_Nautical_X-Large/dp/B076CNJ1YN/?_encoding=UTF8&pd_rd_w=TYgiQ&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_crs_zg_bs_1571271031
+                - img "Van Heusen Men's Cotton Solid Regular Fit Collar Polo T-Shirt" [ref=e733]
+            - listitem [ref=e734]:
+              - link "Boldfit Arm Sleeves for Men & Women UV Protection Hand Sleeve with Thumb for Boys & Girls Sun Protection Cover for..." [ref=e736] [cursor=pointer]:
+                - /url: /Boldfit-Sleeves-Protection-Running-Riding/dp/B0CNKNMSBL/?_encoding=UTF8&pd_rd_w=TYgiQ&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_crs_zg_bs_1571271031
+                - img "Boldfit Arm Sleeves for Men & Women UV Protection Hand Sleeve with Thumb for Boys & Girls Sun Protection Cover for..." [ref=e737]
+            - listitem [ref=e738]:
+              - link "ANNI Designer Pure Cotton Embroidered Kurta Set for Women | Rust Orange Kurta with Pants & Dupatta | Floral Neck & Hem..." [ref=e740] [cursor=pointer]:
+                - /url: /ANNI-DESIGNER-Embroidery-FULKUMARI-RUST_XL_RUST_X-Large/dp/B0FTX3WDH8/?_encoding=UTF8&pd_rd_w=TYgiQ&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_crs_zg_bs_1571271031
+                - img "ANNI Designer Pure Cotton Embroidered Kurta Set for Women | Rust Orange Kurta with Pants & Dupatta | Floral Neck & Hem..." [ref=e741]
+            - listitem [ref=e742]:
+              - link "Jockey 8820 Men's Super Combed Cotton Round Neck Sleeveless Vest with Extended Length for Easy Tuck (Pack of 3)" [ref=e744] [cursor=pointer]:
+                - /url: /Jockey-Combed-Sleeveless-Extended-_White_L/dp/B00W04OTYM/?_encoding=UTF8&pd_rd_w=TYgiQ&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_crs_zg_bs_1571271031
+                - img "Jockey 8820 Men's Super Combed Cotton Round Neck Sleeveless Vest with Extended Length for Easy Tuck (Pack of 3)" [ref=e745]
+            - listitem [ref=e746]:
+              - link "KLOSIA Women Embroidery Solid Anarkali Kurta and Pant Set with Dupatta" [ref=e748] [cursor=pointer]:
+                - /url: /KLOSIA-Women-Embroidery-Anarkali-Dupatta/dp/B0FMYKFFQ4/?_encoding=UTF8&pd_rd_w=TYgiQ&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_crs_zg_bs_1571271031
+                - img "KLOSIA Women Embroidery Solid Anarkali Kurta and Pant Set with Dupatta" [ref=e749]
+            - listitem [ref=e750]:
+              - link "PARTHVI Women's Pure Cotton Printed Straight Kurta Set with Palazzo Pants & Dupatta- Ethnic Wear, Green" [ref=e752] [cursor=pointer]:
+                - /url: /PARTHVI-Printed-Straight-Palazzo-Dupatta/dp/B0FVSFPD6N/?_encoding=UTF8&pd_rd_w=TYgiQ&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_crs_zg_bs_1571271031
+                - img "PARTHVI Women's Pure Cotton Printed Straight Kurta Set with Palazzo Pants & Dupatta- Ethnic Wear, Green" [ref=e753]
+            - listitem [ref=e754]:
+              - link "ANNI Designer Women’s Rayon Viscose Straight Printed Embroidered Kurta with Pant & Dupatta | Ethnic Kurta Set for Women..." [ref=e756] [cursor=pointer]:
+                - /url: /ANNI-Designer-Viscose-Straight-RED_XL_Red_X-Large/dp/B0G524ZZ58/?_encoding=UTF8&pd_rd_w=TYgiQ&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_crs_zg_bs_1571271031
+                - img "ANNI Designer Women’s Rayon Viscose Straight Printed Embroidered Kurta with Pant & Dupatta | Ethnic Kurta Set for Women..." [ref=e757]
+            - listitem [ref=e758]:
+              - link "Lux Cozi Men's White Round Neck Sleeveless Cotton Regular Fit Vest (Pack of 3)" [ref=e760] [cursor=pointer]:
+                - /url: /Lux-Cozi-Mens-Cotton-8904209871077_COZI_WH_RN_90_White/dp/B071KKRY5N/?_encoding=UTF8&pd_rd_w=TYgiQ&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_crs_zg_bs_1571271031
+                - img "Lux Cozi Men's White Round Neck Sleeveless Cotton Regular Fit Vest (Pack of 3)" [ref=e761]
+            - listitem [ref=e762]:
+              - link "GoSriKi Women’s Rayon Viscose Printed Straight Kurta with Pant & Dupatta | 3 Piece Ethnic Kurta Set for Women | Regular..." [ref=e764] [cursor=pointer]:
+                - /url: /GoSriKi-Viscose-Straight-SDF-Green-VKS01-GS_L_Green_Large/dp/B0F8ZWPQPT/?_encoding=UTF8&pd_rd_w=TYgiQ&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_crs_zg_bs_1571271031
+                - img "GoSriKi Women’s Rayon Viscose Printed Straight Kurta with Pant & Dupatta | 3 Piece Ethnic Kurta Set for Women | Regular..." [ref=e765]
+            - listitem [ref=e766]:
+              - link "KOTTY Mens Regular Fit|Classic Design with Stylish Look |Day Comfort|Mide Rise Strachable Jeans" [ref=e768] [cursor=pointer]:
+                - /url: /KOTTY-Regular-Distressed-Fashionable-Trendy/dp/B0DWK2B887/?_encoding=UTF8&pd_rd_w=TYgiQ&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_crs_zg_bs_1571271031
+                - img "KOTTY Mens Regular Fit|Classic Design with Stylish Look |Day Comfort|Mide Rise Strachable Jeans" [ref=e769]
+            - listitem [ref=e770]:
+              - link "Toonyport Boys Summer 3 Packs Of T-shirts and Shorts Combo Set (Multicolors)" [ref=e772] [cursor=pointer]:
+                - /url: /Toonyport-Summer-T-shirts-Shorts-Multicolor/dp/B0D8TMC378/?_encoding=UTF8&pd_rd_w=TYgiQ&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_crs_zg_bs_1571271031
+                - img "Toonyport Boys Summer 3 Packs Of T-shirts and Shorts Combo Set (Multicolors)" [ref=e773]
+            - listitem [ref=e774]:
+              - link "GoSriKi Women's Rayon Viscose Anarkali Printed Kurta with Palazzo & Dupatta" [ref=e776] [cursor=pointer]:
+                - /url: /GoSriKi-Anarkali-Printed-Dupatta-Yellow-GS_XXL_Yellow_XX-Large/dp/B0DD79575R/?_encoding=UTF8&pd_rd_w=TYgiQ&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_crs_zg_bs_1571271031
+                - img "GoSriKi Women's Rayon Viscose Anarkali Printed Kurta with Palazzo & Dupatta" [ref=e777]
+            - listitem [ref=e778]:
+              - link "Louis Luxe Womens Korean Night Dress || Full Pyjama Set ||Korean Nightsuit || Women Nightwear ||Round Neck Full Sleeve..." [ref=e780] [cursor=pointer]:
+                - /url: /Nightsuit-Nightwear-Loungewear-Nightdress-ND-10-CREAM-M/dp/B0FNWR7KX3/?_encoding=UTF8&pd_rd_w=TYgiQ&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_crs_zg_bs_1571271031
+                - img "Louis Luxe Womens Korean Night Dress || Full Pyjama Set ||Korean Nightsuit || Women Nightwear ||Round Neck Full Sleeve..." [ref=e781]
+            - listitem [ref=e782]:
+              - link "Anni Designer Pure Cotton Maroon Kurta Pant Set with Dupatta for Women | 3 Piece Gold Hand Block Printed Suit Set |..." [ref=e784] [cursor=pointer]:
+                - /url: /ANNI-DESIGNER-Straight-CHAKORI-MAROON-VKS05_S_Maroon_Small/dp/B0F8ZR5LLB/?_encoding=UTF8&pd_rd_w=TYgiQ&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_crs_zg_bs_1571271031
+                - img "Anni Designer Pure Cotton Maroon Kurta Pant Set with Dupatta for Women | 3 Piece Gold Hand Block Printed Suit Set |..." [ref=e785]
+            - listitem [ref=e786]:
+              - link "SWAGR 12 Pairs Solid Cotton Ankle Length Socks for Men Women, Pack of 12., Assorted" [ref=e788] [cursor=pointer]:
+                - /url: /SWAGR-Pairs-Solid-Cotton-Ankle/dp/B0DC14CYKR/?_encoding=UTF8&pd_rd_w=TYgiQ&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_crs_zg_bs_1571271031
+                - img "SWAGR 12 Pairs Solid Cotton Ankle Length Socks for Men Women, Pack of 12., Assorted" [ref=e789]
+            - listitem [ref=e790]:
+              - link "HELLCAT Boys Round Neck Printed Blended Cotton Tshirt -Combo Pack of 2 - Orange/Blue" [ref=e792] [cursor=pointer]:
+                - /url: /HELLCAT-Trendy-Typographic-Printed-T-Shirt/dp/B0BXQ37P33/?_encoding=UTF8&pd_rd_w=TYgiQ&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_crs_zg_bs_1571271031
+                - img "HELLCAT Boys Round Neck Printed Blended Cotton Tshirt -Combo Pack of 2 - Orange/Blue" [ref=e793]
+        - separator [ref=e795]
+        - generic [ref=e798]:
+          - generic [ref=e799]:
+            - heading "Up to 60% off | Cookware, kitchen tool & more | Amazon Launchpad" [level=2] [ref=e800]
+            - link "See all" [ref=e802] [cursor=pointer]:
+              - /url: /l/10894223031/?_encoding=UTF8&pd_rd_w=RiF6y&content-id=amzn1.sym.105c01b2-ed5b-4ed1-8e9a-201bdd7dd684&pf_rd_p=105c01b2-ed5b-4ed1-8e9a-201bdd7dd684&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_LPDEALS
+          - list [ref=e805]:
+            - listitem [ref=e806]:
+              - link "VAYA HauteChef Cast Iron Kadai, 24 cm, Pre-Seasoned & Naturally Non-Stick, 100% Pure & Toxin-Free, Deep Design for..." [ref=e808] [cursor=pointer]:
+                - /url: /VAYA-Hautechef-Pre-Seasoned-Cast-Kadhai/dp/B0F44BLP6X/?_encoding=UTF8&pd_rd_w=RiF6y&content-id=amzn1.sym.105c01b2-ed5b-4ed1-8e9a-201bdd7dd684&pf_rd_p=105c01b2-ed5b-4ed1-8e9a-201bdd7dd684&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_LPDEALS
+                - img "VAYA HauteChef Cast Iron Kadai, 24 cm, Pre-Seasoned & Naturally Non-Stick, 100% Pure & Toxin-Free, Deep Design for..." [ref=e809]
+            - listitem [ref=e810]:
+              - link "Machado Hybrid Hand-Sharpened Mongolian Viking Knife with Leather Sheath - Forged Boning Multipurpose Meat Cleaver..." [ref=e812] [cursor=pointer]:
+                - /url: /Machado-Hybrid-Hand-Sharpened-Mongolian-Leather/dp/B0D2S2DR36/?_encoding=UTF8&pd_rd_w=RiF6y&content-id=amzn1.sym.105c01b2-ed5b-4ed1-8e9a-201bdd7dd684&pf_rd_p=105c01b2-ed5b-4ed1-8e9a-201bdd7dd684&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_LPDEALS
+                - img "Machado Hybrid Hand-Sharpened Mongolian Viking Knife with Leather Sheath - Forged Boning Multipurpose Meat Cleaver..." [ref=e813]
+            - listitem [ref=e814]:
+              - link "Spooky Creative Starry Sky Ceramic Mug – Cute 3D Cat Design with Lid & Spoon, Perfect for Office, Breakfast, & Gifts –..." [ref=e816] [cursor=pointer]:
+                - /url: /Spooky-Creative-Starry-Sky-Ceramic/dp/B0FBG8MPNY/?_encoding=UTF8&pd_rd_w=RiF6y&content-id=amzn1.sym.105c01b2-ed5b-4ed1-8e9a-201bdd7dd684&pf_rd_p=105c01b2-ed5b-4ed1-8e9a-201bdd7dd684&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_LPDEALS
+                - img "Spooky Creative Starry Sky Ceramic Mug – Cute 3D Cat Design with Lid & Spoon, Perfect for Office, Breakfast, & Gifts –..." [ref=e817]
+            - listitem [ref=e818]:
+              - link "YELONA Insulated Lunch Box | 3-Tier Stainless Steel Food Jar with Built-in Cutlery | 900ml Leakproof Lunch Pot,..." [ref=e820] [cursor=pointer]:
+                - /url: /YELONA-Insulated-Stainless-Leakproof-Dishwasher/dp/B0FMS3YN5Y/?_encoding=UTF8&pd_rd_w=RiF6y&content-id=amzn1.sym.105c01b2-ed5b-4ed1-8e9a-201bdd7dd684&pf_rd_p=105c01b2-ed5b-4ed1-8e9a-201bdd7dd684&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_LPDEALS
+                - img "YELONA Insulated Lunch Box | 3-Tier Stainless Steel Food Jar with Built-in Cutlery | 900ml Leakproof Lunch Pot,..." [ref=e821]
+            - listitem [ref=e822]:
+              - link "HENIJ 1 Pcs Extra Dense Furniture Table Wall Edge Protectors Foam Baby Safety Bumper Guard Protector, Table Protection..." [ref=e824] [cursor=pointer]:
+                - /url: /HENIJ-Furniture-Protectors-Protector-Protection/dp/B09N7C3PQ3/?_encoding=UTF8&pd_rd_w=RiF6y&content-id=amzn1.sym.105c01b2-ed5b-4ed1-8e9a-201bdd7dd684&pf_rd_p=105c01b2-ed5b-4ed1-8e9a-201bdd7dd684&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_LPDEALS
+                - img "HENIJ 1 Pcs Extra Dense Furniture Table Wall Edge Protectors Foam Baby Safety Bumper Guard Protector, Table Protection..." [ref=e825]
+            - listitem [ref=e826]:
+              - link "KitchEase 730ml Stainless Steel Lunch Pot – Leakproof Meal Jar with Foldable Spoon, Ideal Tiffin Box for Meals, Lunch,..." [ref=e828] [cursor=pointer]:
+                - /url: /KitchEase-730ml-Stainless-Steel-Lunch/dp/B0DGHKMM6L/?_encoding=UTF8&pd_rd_w=RiF6y&content-id=amzn1.sym.105c01b2-ed5b-4ed1-8e9a-201bdd7dd684&pf_rd_p=105c01b2-ed5b-4ed1-8e9a-201bdd7dd684&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_LPDEALS
+                - img "KitchEase 730ml Stainless Steel Lunch Pot – Leakproof Meal Jar with Foldable Spoon, Ideal Tiffin Box for Meals, Lunch,..." [ref=e829]
+            - listitem [ref=e830]:
+              - link "Machado Japanese Style Mini Pocket Katana Kitchen Knife with Sheath - Ebony Handle - Perfect for Fruit, Vegetable..." [ref=e832] [cursor=pointer]:
+                - /url: /Machado-Japanese-Pocket-Katana-Kitchen/dp/B0D45K4D4R/?_encoding=UTF8&pd_rd_w=RiF6y&content-id=amzn1.sym.105c01b2-ed5b-4ed1-8e9a-201bdd7dd684&pf_rd_p=105c01b2-ed5b-4ed1-8e9a-201bdd7dd684&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_LPDEALS
+                - img "Machado Japanese Style Mini Pocket Katana Kitchen Knife with Sheath - Ebony Handle - Perfect for Fruit, Vegetable..." [ref=e833]
+            - listitem [ref=e834]:
+              - link "daiDokoro Plastic 4 Insulated Container Lunch Box Set With Thermal Bag & Cutlery For Students/Office/College/Picnic -..." [ref=e836] [cursor=pointer]:
+                - /url: /daiDokoro-Insulated-Container-Thermal-Students/dp/B0CXY9W4KT/?_encoding=UTF8&pd_rd_w=RiF6y&content-id=amzn1.sym.105c01b2-ed5b-4ed1-8e9a-201bdd7dd684&pf_rd_p=105c01b2-ed5b-4ed1-8e9a-201bdd7dd684&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_LPDEALS
+                - img "daiDokoro Plastic 4 Insulated Container Lunch Box Set With Thermal Bag & Cutlery For Students/Office/College/Picnic -..." [ref=e837]
+            - listitem [ref=e838]:
+              - link "Aquaminder Smart Water Bottle | RGB LED Glow & Timer Hydration Reminder with BT Mobile Phone Connection, Thames with App..." [ref=e840] [cursor=pointer]:
+                - /url: /Aquaminder-Customised-Hydration-Reminder-Connection/dp/B0F8NPRS2T/?_encoding=UTF8&pd_rd_w=RiF6y&content-id=amzn1.sym.105c01b2-ed5b-4ed1-8e9a-201bdd7dd684&pf_rd_p=105c01b2-ed5b-4ed1-8e9a-201bdd7dd684&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_LPDEALS
+                - img "Aquaminder Smart Water Bottle | RGB LED Glow & Timer Hydration Reminder with BT Mobile Phone Connection, Thames with App..." [ref=e841]
+            - listitem [ref=e842]:
+              - link "Machado Serbian Chef Knife - High Carbon Clad Steel Unagisaki Butcher Cleaver, Full Tang Kitchen Chef Knives - Ideal..." [ref=e844] [cursor=pointer]:
+                - /url: /Machado-Serbian-Chef-Knife-Unagisaki/dp/B0D6KNMPCG/?_encoding=UTF8&pd_rd_w=RiF6y&content-id=amzn1.sym.105c01b2-ed5b-4ed1-8e9a-201bdd7dd684&pf_rd_p=105c01b2-ed5b-4ed1-8e9a-201bdd7dd684&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_LPDEALS
+                - img "Machado Serbian Chef Knife - High Carbon Clad Steel Unagisaki Butcher Cleaver, Full Tang Kitchen Chef Knives - Ideal..." [ref=e845]
+            - listitem [ref=e846]:
+              - link "daiDokoro Plastic 4 Insulated Container Lunch Box Set With Thermal Bag & Cutlery For Students/Office/College/Picnic -..." [ref=e848] [cursor=pointer]:
+                - /url: /daiDokoro-Insulated-Container-Thermal-Students/dp/B0CXY9PZP1/?_encoding=UTF8&pd_rd_w=RiF6y&content-id=amzn1.sym.105c01b2-ed5b-4ed1-8e9a-201bdd7dd684&pf_rd_p=105c01b2-ed5b-4ed1-8e9a-201bdd7dd684&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_LPDEALS
+                - img "daiDokoro Plastic 4 Insulated Container Lunch Box Set With Thermal Bag & Cutlery For Students/Office/College/Picnic -..." [ref=e849]
+            - listitem [ref=e850]:
+              - link "VAYA Tydbyt Stainless Steel Lunch Box for Boys, 650 ml, 3 Containers, Bento Box for Adults, Slim Compact & Travel..." [ref=e852] [cursor=pointer]:
+                - /url: /VAYA-Stainless-Containers-Friendly-Materials/dp/B0G253LCGV/?_encoding=UTF8&pd_rd_w=RiF6y&content-id=amzn1.sym.105c01b2-ed5b-4ed1-8e9a-201bdd7dd684&pf_rd_p=105c01b2-ed5b-4ed1-8e9a-201bdd7dd684&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_LPDEALS
+                - img "VAYA Tydbyt Stainless Steel Lunch Box for Boys, 650 ml, 3 Containers, Bento Box for Adults, Slim Compact & Travel..." [ref=e853]
+            - listitem [ref=e854]:
+              - link "MOSO NATURAL Fridge Deodorizer, Keeps Your Refrigerator and Freezer; Fresh, Dry and Odor Free For Up To Two Years. 75gm,..." [ref=e856] [cursor=pointer]:
+                - /url: /Natural-Purifying-Refrigerator-Freezer-Cooler/dp/B00EPNDYRE/?_encoding=UTF8&pd_rd_w=RiF6y&content-id=amzn1.sym.105c01b2-ed5b-4ed1-8e9a-201bdd7dd684&pf_rd_p=105c01b2-ed5b-4ed1-8e9a-201bdd7dd684&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_LPDEALS
+                - img "MOSO NATURAL Fridge Deodorizer, Keeps Your Refrigerator and Freezer; Fresh, Dry and Odor Free For Up To Two Years. 75gm,..." [ref=e857]
+            - listitem [ref=e858]:
+              - link "YELONA Stainless Steel Lunch Pot for Meals, Lunch, Tiffin Box for Men, Women, Kids Leakproof Meal Jar with Foldable..." [ref=e860] [cursor=pointer]:
+                - /url: /YELONA-Stainless-Leakproof-Fern-Green/dp/B0CJ53HRS4/?_encoding=UTF8&pd_rd_w=RiF6y&content-id=amzn1.sym.105c01b2-ed5b-4ed1-8e9a-201bdd7dd684&pf_rd_p=105c01b2-ed5b-4ed1-8e9a-201bdd7dd684&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_LPDEALS
+                - img "YELONA Stainless Steel Lunch Pot for Meals, Lunch, Tiffin Box for Men, Women, Kids Leakproof Meal Jar with Foldable..." [ref=e861]
+            - listitem [ref=e862]:
+              - link "KitchEase 730ml Stainless Steel Lunch Pot – Leakproof Meal Jar with Foldable Spoon, Ideal Tiffin Box for Meals, Lunch,..." [ref=e864] [cursor=pointer]:
+                - /url: /KitchEase-730ml-Stainless-Steel-Lunch/dp/B0DGHMVNQN/?_encoding=UTF8&pd_rd_w=RiF6y&content-id=amzn1.sym.105c01b2-ed5b-4ed1-8e9a-201bdd7dd684&pf_rd_p=105c01b2-ed5b-4ed1-8e9a-201bdd7dd684&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_LPDEALS
+                - img "KitchEase 730ml Stainless Steel Lunch Pot – Leakproof Meal Jar with Foldable Spoon, Ideal Tiffin Box for Meals, Lunch,..." [ref=e865]
+            - listitem [ref=e866]:
+              - link "YELONA Insulated Lunch Box | 3-Tier Stainless Steel Food Jar with Built-in Cutlery | 900ml Leakproof Lunch Pot,..." [ref=e868] [cursor=pointer]:
+                - /url: /YELONA-Insulated-Stainless-Leakproof-Dishwasher/dp/B0FMS6L4GY/?_encoding=UTF8&pd_rd_w=RiF6y&content-id=amzn1.sym.105c01b2-ed5b-4ed1-8e9a-201bdd7dd684&pf_rd_p=105c01b2-ed5b-4ed1-8e9a-201bdd7dd684&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_LPDEALS
+                - img "YELONA Insulated Lunch Box | 3-Tier Stainless Steel Food Jar with Built-in Cutlery | 900ml Leakproof Lunch Pot,..." [ref=e869]
+            - listitem [ref=e870]:
+              - link "VAYA HauteChef Pre-Seasoned Cast Iron Skillet/Omelette Pan, 15 cm, Naturally Non-Stick, 100% Pure, Premium & Toxin-Free,..." [ref=e872] [cursor=pointer]:
+                - /url: /VAYA-Hautechef-Pre-Seasoned-Skillet-Toxin-Free/dp/B0F48RT3ZH/?_encoding=UTF8&pd_rd_w=RiF6y&content-id=amzn1.sym.105c01b2-ed5b-4ed1-8e9a-201bdd7dd684&pf_rd_p=105c01b2-ed5b-4ed1-8e9a-201bdd7dd684&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_LPDEALS
+                - img "VAYA HauteChef Pre-Seasoned Cast Iron Skillet/Omelette Pan, 15 cm, Naturally Non-Stick, 100% Pure, Premium & Toxin-Free,..." [ref=e873]
+        - separator [ref=e875]
+        - generic [ref=e877]:
+          - heading "Up to 80% off | Latest collections from Indian artisans" [level=2] [ref=e879]:
+            - generic [ref=e880]:
+              - generic [ref=e881]: Up to 80% off | Latest collections from Indian artisans
+              - generic [ref=e882]: Up to 80% off | Latest collections from Indian…
+          - generic [ref=e883]:
+            - 'link "ireka HOMES Blue Nebula Acacia Wood Coaster Set (Set of 4) – Premium Handcrafted Wooden Drink Coasters with Stunning... Price: ₹944.00, M.R.P.: ₹1,015.00" [ref=e886] [cursor=pointer]':
+              - /url: /Ireka-Homes-Nebula-Acacia-Coaster/dp/B0DYK79L9X/?_encoding=UTF8&pd_rd_w=WibhW&content-id=amzn1.sym.0d602c47-b30c-45bf-a73e-688a1b4a36f7&pf_rd_p=0d602c47-b30c-45bf-a73e-688a1b4a36f7&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_kar_gw_pc_en_
+              - generic [ref=e890]:
+                - generic [ref=e891]: ireka HOMES Blue Nebula Acacia Wood Coaster Set (Set of 4) – Premium Handcrafted Wooden Drink Coasters with Stunning...
+                - generic [ref=e892]: ireka HOMES Blue Nebula Acacia Wood Coaster Set (Set of 4) – Premium Handcr…
+              - 'generic "Price: ₹944.00, M.R.P.: ₹1,015.00" [ref=e894]':
+                - generic [ref=e895]:
+                  - generic [ref=e896]: ₹944.00
+                  - generic [ref=e897]:
+                    - text: ₹
+                    - generic [ref=e898]:
+                      - text: "944"
+                      - generic [ref=e899]: .
+                    - text: "00"
+                - text: "M.R.P:"
+                - generic [ref=e900]:
+                  - generic [ref=e901]: ₹1,015.00
+                  - text: ₹1,015.00
+            - radiogroup [ref=e903]:
+              - radio "ireka HOMES Blue Nebula Acacia Wood Coaster Set (Set of 4) – Premium Handcrafted Wooden Drink Coasters with Stunning..." [ref=e904]:
+                - link "ireka HOMES Blue Nebula Acacia Wood Coaster Set (Set of 4) – Premium Handcrafted Wooden Drink Coasters with Stunning..." [ref=e908] [cursor=pointer]:
+                  - /url: /Ireka-Homes-Nebula-Acacia-Coaster/dp/B0DYK79L9X/?_encoding=UTF8&pd_rd_w=WibhW&content-id=amzn1.sym.0d602c47-b30c-45bf-a73e-688a1b4a36f7&pf_rd_p=0d602c47-b30c-45bf-a73e-688a1b4a36f7&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_kar_gw_pc_en_
+                  - img "ireka HOMES Blue Nebula Acacia Wood Coaster Set (Set of 4) – Premium Handcrafted Wooden Drink Coasters with Stunning..." [ref=e910]
+              - radio "TreeEdge Arts Wooden Serving Trays, 7 Piece Set, Rustic Nesting Food Trays with Handles, Decorative Rectangular Platter..." [ref=e911]:
+                - link "TreeEdge Arts Wooden Serving Trays, 7 Piece Set, Rustic Nesting Food Trays with Handles, Decorative Rectangular Platter..." [ref=e915] [cursor=pointer]:
+                  - /url: /TreeEdge-Arts-Serving-Rectangular-Centerpiece/dp/B0F1N4VHVN/?_encoding=UTF8&pd_rd_w=WibhW&content-id=amzn1.sym.0d602c47-b30c-45bf-a73e-688a1b4a36f7&pf_rd_p=0d602c47-b30c-45bf-a73e-688a1b4a36f7&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_kar_gw_pc_en_
+                  - img "TreeEdge Arts Wooden Serving Trays, 7 Piece Set, Rustic Nesting Food Trays with Handles, Decorative Rectangular Platter..." [ref=e917]
+              - radio "ireka HOMES Harvest Glow Metal Fruit Basket with Acacia Wood – Elegant Countertop Storage for Fresh Fruits & Vegetables" [ref=e918]:
+                - link "ireka HOMES Harvest Glow Metal Fruit Basket with Acacia Wood – Elegant Countertop Storage for Fresh Fruits & Vegetables" [ref=e922] [cursor=pointer]:
+                  - /url: /ireka-HOMES-Harvest-Basket-Acacia/dp/B0DYK7LT8H/?_encoding=UTF8&pd_rd_w=WibhW&content-id=amzn1.sym.0d602c47-b30c-45bf-a73e-688a1b4a36f7&pf_rd_p=0d602c47-b30c-45bf-a73e-688a1b4a36f7&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_kar_gw_pc_en_
+                  - img "ireka HOMES Harvest Glow Metal Fruit Basket with Acacia Wood – Elegant Countertop Storage for Fresh Fruits & Vegetables" [ref=e924]
+              - radio "TreeEdge Arts Round Wooden Decorative Tray, 2 Pcs for Coffee Table, Bathroom Vanity Kitchen Counter Tray, Rustic Wood..." [ref=e925]:
+                - link "TreeEdge Arts Round Wooden Decorative Tray, 2 Pcs for Coffee Table, Bathroom Vanity Kitchen Counter Tray, Rustic Wood..." [ref=e929] [cursor=pointer]:
+                  - /url: /TreeEdge-Arts-Decorative-Bathroom-Kitchen/dp/B0DXVQ8PYX/?_encoding=UTF8&pd_rd_w=WibhW&content-id=amzn1.sym.0d602c47-b30c-45bf-a73e-688a1b4a36f7&pf_rd_p=0d602c47-b30c-45bf-a73e-688a1b4a36f7&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_kar_gw_pc_en_
+                  - img "TreeEdge Arts Round Wooden Decorative Tray, 2 Pcs for Coffee Table, Bathroom Vanity Kitchen Counter Tray, Rustic Wood..." [ref=e931]
+        - generic [ref=e933]:
+          - heading "Starting ₹199 | Top picks from stores nearby" [level=2] [ref=e935]:
+            - generic [ref=e936]:
+              - generic [ref=e937]: Starting ₹199 | Top picks from stores nearby
+              - generic [ref=e938]: Starting ₹199 | Top picks from stores nearby
+          - generic [ref=e939]:
+            - 'link "SILAII 1008 Shiva Lingam with Naga Sculpture – 6-Inch Siva Lingam Idol for Pooja | Handcrafted Hindu God Statue in... Deal Price: ₹2,849.00, M.R.P.: ₹4,299.00" [ref=e942] [cursor=pointer]':
+              - /url: /SILAII-1008-Shiva-Lingam-Sculpture/dp/B0F7FRFJV6/?_encoding=UTF8&pd_rd_w=KOcXA&content-id=amzn1.sym.92b911fa-8638-4bc0-8ca1-90caa5184005&pf_rd_p=92b911fa-8638-4bc0-8ca1-90caa5184005&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+              - generic [ref=e946]:
+                - generic [ref=e947]: SILAII 1008 Shiva Lingam with Naga Sculpture – 6-Inch Siva Lingam Idol for Pooja | Handcrafted Hindu God Statue in...
+                - generic [ref=e948]: SILAII 1008 Shiva Lingam with Naga Sculpture – 6-Inch Siva Lingam Idol for P…
+              - 'generic "Deal Price: ₹2,849.00, M.R.P.: ₹4,299.00" [ref=e950]':
+                - generic [ref=e951]:
+                  - generic [ref=e952]: ₹2,849.00
+                  - generic [ref=e953]:
+                    - text: ₹
+                    - generic [ref=e954]:
+                      - text: 2,849
+                      - generic [ref=e955]: .
+                    - text: "00"
+                - text: "M.R.P:"
+                - generic [ref=e956]:
+                  - generic [ref=e957]: ₹4,299.00
+                  - text: ₹4,299.00
+            - radiogroup [ref=e959]:
+              - radio "SILAII 1008 Shiva Lingam with Naga Sculpture – 6-Inch Siva Lingam Idol for Pooja | Handcrafted Hindu God Statue in..." [ref=e960]:
+                - link "SILAII 1008 Shiva Lingam with Naga Sculpture – 6-Inch Siva Lingam Idol for Pooja | Handcrafted Hindu God Statue in..." [ref=e964] [cursor=pointer]:
+                  - /url: /SILAII-1008-Shiva-Lingam-Sculpture/dp/B0F7FRFJV6/?_encoding=UTF8&pd_rd_w=KOcXA&content-id=amzn1.sym.92b911fa-8638-4bc0-8ca1-90caa5184005&pf_rd_p=92b911fa-8638-4bc0-8ca1-90caa5184005&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "SILAII 1008 Shiva Lingam with Naga Sculpture – 6-Inch Siva Lingam Idol for Pooja | Handcrafted Hindu God Statue in..." [ref=e966]
+              - radio "PICKARTME Rabbit Miniature Figurines Set, Resin Showpiece for Home Decor, 4 Pieces, Small Size 3x2.5x5 cm, Table..." [ref=e967]:
+                - link "PICKARTME Rabbit Miniature Figurines Set, Resin Showpiece for Home Decor, 4 Pieces, Small Size 3x2.5x5 cm, Table..." [ref=e971] [cursor=pointer]:
+                  - /url: /PICKARTME-Miniature-Figurines-Showpiece-Decoration/dp/B0FY68MF4W/?_encoding=UTF8&pd_rd_w=KOcXA&content-id=amzn1.sym.92b911fa-8638-4bc0-8ca1-90caa5184005&pf_rd_p=92b911fa-8638-4bc0-8ca1-90caa5184005&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "PICKARTME Rabbit Miniature Figurines Set, Resin Showpiece for Home Decor, 4 Pieces, Small Size 3x2.5x5 cm, Table..." [ref=e973]
+              - radio "PICKARTME Astronaut Spaceman Miniature Figurine, Desktop Decor Set of 3, 5 cm Height, Golden" [ref=e974]:
+                - link "PICKARTME Astronaut Spaceman Miniature Figurine, Desktop Decor Set of 3, 5 cm Height, Golden" [ref=e978] [cursor=pointer]:
+                  - /url: /PICKARTME-Astronaut-Spaceman-Miniature-Figurine/dp/B0F87FDL1C/?_encoding=UTF8&pd_rd_w=KOcXA&content-id=amzn1.sym.92b911fa-8638-4bc0-8ca1-90caa5184005&pf_rd_p=92b911fa-8638-4bc0-8ca1-90caa5184005&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "PICKARTME Astronaut Spaceman Miniature Figurine, Desktop Decor Set of 3, 5 cm Height, Golden" [ref=e980]
+              - radio "Pure Source India Ceramic Aroma Oil Diffuser Hanging Burner for Home Fragrance Decoration and Gifting, 4 x 8 Inch..." [ref=e981]:
+                - link "Pure Source India Ceramic Aroma Oil Diffuser Hanging Burner for Home Fragrance Decoration and Gifting, 4 x 8 Inch..." [ref=e985] [cursor=pointer]:
+                  - /url: /Pure-Source-India-Hanging-Decoration/dp/B0BYJYZGM8/?_encoding=UTF8&pd_rd_w=KOcXA&content-id=amzn1.sym.92b911fa-8638-4bc0-8ca1-90caa5184005&pf_rd_p=92b911fa-8638-4bc0-8ca1-90caa5184005&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "Pure Source India Ceramic Aroma Oil Diffuser Hanging Burner for Home Fragrance Decoration and Gifting, 4 x 8 Inch..." [ref=e987]
+        - generic [ref=e989]:
+          - heading "Min. 45% off | Deals on home essentials from Amazon Launchpad" [level=2] [ref=e991]:
+            - generic [ref=e992]:
+              - generic [ref=e993]: Min. 45% off | Deals on home essentials from Amazon Launchpad
+              - generic [ref=e994]: Min. 45% off | Deals on home essentials from…
+          - generic [ref=e995]:
+            - 'link "Flowers and Fillers || Ivory Dream Bunch | Natural Dried Flower | Eco-Friendly Flowers for Home, Office, Bedroom, Table... Price: ₹999.00" [ref=e998] [cursor=pointer]':
+              - /url: /Flowers-Fillers-Natural-Eco-Friendly-Decoration/dp/B0D8TDYLZ6/?_encoding=UTF8&pd_rd_w=L23gn&content-id=amzn1.sym.790274f6-0c15-422a-afc4-849e69d9b880&pf_rd_p=790274f6-0c15-422a-afc4-849e69d9b880&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_LPDEALS
+              - generic [ref=e1002]:
+                - generic [ref=e1003]: Flowers and Fillers || Ivory Dream Bunch | Natural Dried Flower | Eco-Friendly Flowers for Home, Office, Bedroom, Table...
+                - generic [ref=e1004]: Flowers and Fillers || Ivory Dream Bunch | Natural Dried Flower | Eco-Friendly Flow…
+              - 'generic "Price: ₹999.00" [ref=e1006]':
+                - generic [ref=e1007]:
+                  - generic [ref=e1008]: ₹999.00
+                  - generic [ref=e1009]:
+                    - text: ₹
+                    - generic [ref=e1010]:
+                      - text: "999"
+                      - generic [ref=e1011]: .
+                    - text: "00"
+            - radiogroup [ref=e1013]:
+              - radio "Flowers and Fillers || Ivory Dream Bunch | Natural Dried Flower | Eco-Friendly Flowers for Home, Office, Bedroom, Table..." [ref=e1014]:
+                - link "Flowers and Fillers || Ivory Dream Bunch | Natural Dried Flower | Eco-Friendly Flowers for Home, Office, Bedroom, Table..." [ref=e1018] [cursor=pointer]:
+                  - /url: /Flowers-Fillers-Natural-Eco-Friendly-Decoration/dp/B0D8TDYLZ6/?_encoding=UTF8&pd_rd_w=L23gn&content-id=amzn1.sym.790274f6-0c15-422a-afc4-849e69d9b880&pf_rd_p=790274f6-0c15-422a-afc4-849e69d9b880&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_LPDEALS
+                  - img "Flowers and Fillers || Ivory Dream Bunch | Natural Dried Flower | Eco-Friendly Flowers for Home, Office, Bedroom, Table..." [ref=e1020]
+              - radio "Phool - Mosquito Repellent dhoop| Pack of 2 (80 Organic Dhoop Cones | 2 Fragrances- Citronella & Eucalyptus)+1 Free..." [ref=e1021]:
+                - link "Phool - Mosquito Repellent dhoop| Pack of 2 (80 Organic Dhoop Cones | 2 Fragrances- Citronella & Eucalyptus)+1 Free..." [ref=e1025] [cursor=pointer]:
+                  - /url: /Phool-Mosquito-Repellent-Incense-Fragrances/dp/B08CMWTNFL/?_encoding=UTF8&pd_rd_w=L23gn&content-id=amzn1.sym.790274f6-0c15-422a-afc4-849e69d9b880&pf_rd_p=790274f6-0c15-422a-afc4-849e69d9b880&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_LPDEALS
+                  - img "Phool - Mosquito Repellent dhoop| Pack of 2 (80 Organic Dhoop Cones | 2 Fragrances- Citronella & Eucalyptus)+1 Free..." [ref=e1027]
+              - radio "Dreamy Walls 11'' Mini White Marble Vanity Tray for Cosmetics, Bathroom, Dressing, Kitchen | Easy Clean, Non-Slip Tray..." [ref=e1028]:
+                - link "Dreamy Walls 11'' Mini White Marble Vanity Tray for Cosmetics, Bathroom, Dressing, Kitchen | Easy Clean, Non-Slip Tray..." [ref=e1032] [cursor=pointer]:
+                  - /url: /Cosmetics-Bathroom-Dressing-Non-Slip-Rectangle/dp/B0CJC4KY9J/?_encoding=UTF8&pd_rd_w=L23gn&content-id=amzn1.sym.790274f6-0c15-422a-afc4-849e69d9b880&pf_rd_p=790274f6-0c15-422a-afc4-849e69d9b880&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_LPDEALS
+                  - img "Dreamy Walls 11'' Mini White Marble Vanity Tray for Cosmetics, Bathroom, Dressing, Kitchen | Easy Clean, Non-Slip Tray..." [ref=e1034]
+              - radio "Flowers and Fillers || Blush Breeze Bunch | Natural Dried Flower | Eco-Friendly Flowers for Home, Office, Bedroom, Table..." [ref=e1035]:
+                - link "Flowers and Fillers || Blush Breeze Bunch | Natural Dried Flower | Eco-Friendly Flowers for Home, Office, Bedroom, Table..." [ref=e1039] [cursor=pointer]:
+                  - /url: /Flowers-Fillers-Natural-Eco-Friendly-Decoration/dp/B0D1CH6C6Q/?_encoding=UTF8&pd_rd_w=L23gn&content-id=amzn1.sym.790274f6-0c15-422a-afc4-849e69d9b880&pf_rd_p=790274f6-0c15-422a-afc4-849e69d9b880&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_LPDEALS
+                  - img "Flowers and Fillers || Blush Breeze Bunch | Natural Dried Flower | Eco-Friendly Flowers for Home, Office, Bedroom, Table..." [ref=e1041]
+        - generic [ref=e1043]:
+          - heading "Best Sellers in Home & Kitchen" [level=2] [ref=e1045]:
+            - generic [ref=e1046]:
+              - generic [ref=e1047]: Best Sellers in Home & Kitchen
+              - generic [ref=e1048]: Best Sellers in Home & Kitchen
+          - generic [ref=e1050]:
+            - link "Pigeon by Stovekraft Cruise 1800 watt Induction Cooktop With Crystal Glass,7 Segments LED Display, Auto Switch Off - Black" [ref=e1052] [cursor=pointer]:
+              - /url: /Pigeon-Stovekraft-Cruise-1800-Watt-Induction/dp/B01GFTEV5Y/?_encoding=UTF8&pd_rd_w=lQllY&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_crs_zg_bs_976442031
+              - img "Pigeon by Stovekraft Cruise 1800 watt Induction Cooktop With Crystal Glass,7 Segments LED Display, Auto Switch Off - Black" [ref=e1054]
+            - link "Amazon Brand - Presto! Garbage Bags | Medium | 180 Count | 30 Bags X 6 Rolls | 19 X 21 Inches | For Dry & Wet Waste | Black" [ref=e1056] [cursor=pointer]:
+              - /url: /Amazon-Brand-Presto-Oxo-Biodegradable-Garbage/dp/B0821PN8L4/?_encoding=UTF8&pd_rd_w=lQllY&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_crs_zg_bs_976442031
+              - img "Amazon Brand - Presto! Garbage Bags | Medium | 180 Count | 30 Bags X 6 Rolls | 19 X 21 Inches | For Dry & Wet Waste | Black" [ref=e1058]
+            - link "ATOM ALISTON K1 Series Digital Kitchen Weighing Scale 10 kg, Electronic Weight Machine with LCD Display for Baking, Cooking, Food & Diet, SF-400/A121. 6Months Warranty (Colour May Vary)" [ref=e1060] [cursor=pointer]:
+              - /url: /Kitchen-Manufacturer-Warranty-capacity-SF400/dp/B083C6XMKQ/?_encoding=UTF8&pd_rd_w=lQllY&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_crs_zg_bs_976442031
+              - img "ATOM ALISTON K1 Series Digital Kitchen Weighing Scale 10 kg, Electronic Weight Machine with LCD Display for Baking, Cooking, Food & Diet, SF-400/A121. 6Months Warranty (Colour May Vary)" [ref=e1062]
+            - link "Storite 2 Pack Moisture Proof Nylon Large Size Underbed Storage Bag For Clothes (54 x 46 x 28 cm) - Black, Rectangular" [ref=e1064] [cursor=pointer]:
+              - /url: /Storite-Pack-Big-Underbed-Moisture/dp/B07B8K3RQK/?_encoding=UTF8&pd_rd_w=lQllY&content-id=amzn1.sym.211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_p=211684f4-ebe1-443f-8a4a-0773471e979f&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_crs_zg_bs_976442031
+              - img "Storite 2 Pack Moisture Proof Nylon Large Size Underbed Storage Bag For Clothes (54 x 46 x 28 cm) - Black, Rectangular" [ref=e1066]
+        - separator [ref=e1067]
+        - generic [ref=e1070]:
+          - generic [ref=e1071]:
+            - heading "Up to 60% Off | Smart furniture for every room" [level=2] [ref=e1072]
+            - link "See all offers" [ref=e1074] [cursor=pointer]:
+              - /url: /b/?_encoding=UTF8&node=28253258031&pd_rd_w=509pf&content-id=amzn1.sym.e9f883f7-059d-4186-8ab2-e0494594a1e9&pf_rd_p=e9f883f7-059d-4186-8ab2-e0494594a1e9&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+          - list [ref=e1077]:
+            - listitem [ref=e1078]:
+              - link "SOCOZI Anton 3 Seater Modular L Shape Sofa Set with Ottoman | Soft Velvet Suede Fabric | Modern Design | Plush Comfort..." [ref=e1080] [cursor=pointer]:
+                - /url: /SOCOZI-Modular-Ottoman-Cushions-Greenish/dp/B0G4B5KTLY/?_encoding=UTF8&pd_rd_w=509pf&content-id=amzn1.sym.e9f883f7-059d-4186-8ab2-e0494594a1e9&pf_rd_p=e9f883f7-059d-4186-8ab2-e0494594a1e9&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "SOCOZI Anton 3 Seater Modular L Shape Sofa Set with Ottoman | Soft Velvet Suede Fabric | Modern Design | Plush Comfort..." [ref=e1081]
+            - listitem [ref=e1082]:
+              - link "FRIENDS LIFE Sofa Bed 5X6 Feets Comfort for All for 3 Person 3 Seater Double Fold Out Sofa Cum Bed with 3 Pillow" [ref=e1084] [cursor=pointer]:
+                - /url: /FRIENDS-LIFE-Comfort-Person-Seater/dp/B0CTG65M5S/?_encoding=UTF8&pd_rd_w=509pf&content-id=amzn1.sym.e9f883f7-059d-4186-8ab2-e0494594a1e9&pf_rd_p=e9f883f7-059d-4186-8ab2-e0494594a1e9&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "FRIENDS LIFE Sofa Bed 5X6 Feets Comfort for All for 3 Person 3 Seater Double Fold Out Sofa Cum Bed with 3 Pillow" [ref=e1085]
+            - listitem [ref=e1086]:
+              - link "Homeaccex Bean Bag Filler 2 Kg Bean Bag Beans Refill Thermocol Balls Virgin EPS Beans, 2 KG Beans" [ref=e1088] [cursor=pointer]:
+                - /url: /Homeaccex-Filler-Refill-Thermocol-Virgin/dp/B0F7Z33WYB/?_encoding=UTF8&pd_rd_w=509pf&content-id=amzn1.sym.e9f883f7-059d-4186-8ab2-e0494594a1e9&pf_rd_p=e9f883f7-059d-4186-8ab2-e0494594a1e9&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "Homeaccex Bean Bag Filler 2 Kg Bean Bag Beans Refill Thermocol Balls Virgin EPS Beans, 2 KG Beans" [ref=e1089]
+            - listitem [ref=e1090]:
+              - link "Torque Moscow 2 Seater Fabric Sofa (Dark Grey) 2 Person Sofa, Wooden Sofa Set, Couch for Living Room | 1 Years Warranty" [ref=e1092] [cursor=pointer]:
+                - /url: /Torque-Moscow-Seater-Fabric-Living/dp/B0B568HD2X/?_encoding=UTF8&pd_rd_w=509pf&content-id=amzn1.sym.e9f883f7-059d-4186-8ab2-e0494594a1e9&pf_rd_p=e9f883f7-059d-4186-8ab2-e0494594a1e9&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "Torque Moscow 2 Seater Fabric Sofa (Dark Grey) 2 Person Sofa, Wooden Sofa Set, Couch for Living Room | 1 Years Warranty" [ref=e1093]
+            - listitem [ref=e1094]:
+              - link "VDIX Handmade Wooden Outdoor Adirondack Natural Brown Foldable Coffee Table, Patio End Table for Poolside Garden, Living..." [ref=e1096] [cursor=pointer]:
+                - /url: /VDIX-Handmade-Adirondack-Coffee-Table/dp/B0CHK5BKV6/?_encoding=UTF8&pd_rd_w=509pf&content-id=amzn1.sym.e9f883f7-059d-4186-8ab2-e0494594a1e9&pf_rd_p=e9f883f7-059d-4186-8ab2-e0494594a1e9&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "VDIX Handmade Wooden Outdoor Adirondack Natural Brown Foldable Coffee Table, Patio End Table for Poolside Garden, Living..." [ref=e1097]
+            - listitem [ref=e1098]:
+              - link "Biggie Bean Bag Chair 4XL with Beans Filled-Duo Pop Sofa-Two Tone One Vibe-Crafted for Comfort-Styled for Elegance with..." [ref=e1100] [cursor=pointer]:
+                - /url: /Biggie-Bean-Bag-Pop-Comfort-Styled/dp/B0FF36YVLK/?_encoding=UTF8&pd_rd_w=509pf&content-id=amzn1.sym.e9f883f7-059d-4186-8ab2-e0494594a1e9&pf_rd_p=e9f883f7-059d-4186-8ab2-e0494594a1e9&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "Biggie Bean Bag Chair 4XL with Beans Filled-Duo Pop Sofa-Two Tone One Vibe-Crafted for Comfort-Styled for Elegance with..." [ref=e1101]
+            - listitem [ref=e1102]:
+              - link "Sweetcrispy Coffee Table Brown, Lift Top Coffee Tables for Living Room, Small Rising Wooden Dining Center Tables with..." [ref=e1104] [cursor=pointer]:
+                - /url: /Sweetcrispy-Coffee-Tabletop-Storage-Compartment/dp/B0C5X64YMX/?_encoding=UTF8&pd_rd_w=509pf&content-id=amzn1.sym.e9f883f7-059d-4186-8ab2-e0494594a1e9&pf_rd_p=e9f883f7-059d-4186-8ab2-e0494594a1e9&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "Sweetcrispy Coffee Table Brown, Lift Top Coffee Tables for Living Room, Small Rising Wooden Dining Center Tables with..." [ref=e1105]
+            - listitem [ref=e1106]:
+              - link "CHAIR KING Velvet Chair with Floral Pillow for Home | Modern Accent Armchair in Soft Velvet Fabric with Golden Legs |..." [ref=e1108] [cursor=pointer]:
+                - /url: /Velvet-Armchair-Premium-Bedroom-Restaurent/dp/B0DV6T6K62/?_encoding=UTF8&pd_rd_w=509pf&content-id=amzn1.sym.e9f883f7-059d-4186-8ab2-e0494594a1e9&pf_rd_p=e9f883f7-059d-4186-8ab2-e0494594a1e9&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "CHAIR KING Velvet Chair with Floral Pillow for Home | Modern Accent Armchair in Soft Velvet Fabric with Golden Legs |..." [ref=e1109]
+            - listitem [ref=e1110]:
+              - link "CraftsX2Z Wooden Folding Adjustable Brown End Table/Coffee Table/Lamp Stand/Plant Table (Round, 12 INCH)" [ref=e1112] [cursor=pointer]:
+                - /url: /CraftsX2Z-Wooden-Folding-Adjustable-Coffee/dp/B0BM6L79W5/?_encoding=UTF8&pd_rd_w=509pf&content-id=amzn1.sym.e9f883f7-059d-4186-8ab2-e0494594a1e9&pf_rd_p=e9f883f7-059d-4186-8ab2-e0494594a1e9&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "CraftsX2Z Wooden Folding Adjustable Brown End Table/Coffee Table/Lamp Stand/Plant Table (Round, 12 INCH)" [ref=e1113]
+            - listitem [ref=e1114]:
+              - link "uberlyfe 3 Seater Sofa Cum Bed | 1 Year Warranty | Queen Mattress, Foldable Sofacum Bed | 15\" Sofa Height | 2 Cushions..." [ref=e1116] [cursor=pointer]:
+                - /url: /uberlyfe-Washable-Cushions-Jharokha-Pattern/dp/B0C2YR3BWC/?_encoding=UTF8&pd_rd_w=509pf&content-id=amzn1.sym.e9f883f7-059d-4186-8ab2-e0494594a1e9&pf_rd_p=e9f883f7-059d-4186-8ab2-e0494594a1e9&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "uberlyfe 3 Seater Sofa Cum Bed | 1 Year Warranty | Queen Mattress, Foldable Sofacum Bed | 15\" Sofa Height | 2 Cushions..." [ref=e1117]
+            - listitem [ref=e1118]:
+              - link "Studio Kook Casa Coffee Table with Storage Drawer, Contemporary Centre Table, Matte Finish (Junglewood)" [ref=e1120] [cursor=pointer]:
+                - /url: /Studio-Kook-Casa-Contemporary-Junglewood/dp/B0FMFG9ZGB/?_encoding=UTF8&pd_rd_w=509pf&content-id=amzn1.sym.e9f883f7-059d-4186-8ab2-e0494594a1e9&pf_rd_p=e9f883f7-059d-4186-8ab2-e0494594a1e9&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "Studio Kook Casa Coffee Table with Storage Drawer, Contemporary Centre Table, Matte Finish (Junglewood)" [ref=e1121]
+            - listitem [ref=e1122]:
+              - link "uberlyfe 3 Seater Sofa Cum Bed | Jute Fabric Washable Cover | 2 Cushions Fall Leaves Pattern | Dark Grey | 6' X 6' Feet" [ref=e1124] [cursor=pointer]:
+                - /url: /uberlyfe-Sofa-Cum-Bed-Cushions/dp/B0B53KC1FR/?_encoding=UTF8&pd_rd_w=509pf&content-id=amzn1.sym.e9f883f7-059d-4186-8ab2-e0494594a1e9&pf_rd_p=e9f883f7-059d-4186-8ab2-e0494594a1e9&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "uberlyfe 3 Seater Sofa Cum Bed | Jute Fabric Washable Cover | 2 Cushions Fall Leaves Pattern | Dark Grey | 6' X 6' Feet" [ref=e1125]
+            - listitem [ref=e1126]:
+              - link "CASARIO Stova Luxe Velvet-Suede Fabric 8 Seater LHS L Shape Sofa Set | with 2 Ottoman & Centre Table| Comfortable &..." [ref=e1128] [cursor=pointer]:
+                - /url: /CASARIO-Velvet-Suede-Ottoman-Comfortable-Spacious/dp/B0GLQQS9VP/?_encoding=UTF8&pd_rd_w=509pf&content-id=amzn1.sym.e9f883f7-059d-4186-8ab2-e0494594a1e9&pf_rd_p=e9f883f7-059d-4186-8ab2-e0494594a1e9&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "CASARIO Stova Luxe Velvet-Suede Fabric 8 Seater LHS L Shape Sofa Set | with 2 Ottoman & Centre Table| Comfortable &..." [ref=e1129]
+            - listitem [ref=e1130]:
+              - link "FURNEASER Jiva Engineered Wood JivaTv Unit, Wall Mounted & Hanging TV Cabinet with Door, Set Top Box Stand Rack Shelf,..." [ref=e1132] [cursor=pointer]:
+                - /url: /FURNEASER-Wall-Mounted-Floating-Entertainment-Minimalist/dp/B0F9TM5T6Q/?_encoding=UTF8&pd_rd_w=509pf&content-id=amzn1.sym.e9f883f7-059d-4186-8ab2-e0494594a1e9&pf_rd_p=e9f883f7-059d-4186-8ab2-e0494594a1e9&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "FURNEASER Jiva Engineered Wood JivaTv Unit, Wall Mounted & Hanging TV Cabinet with Door, Set Top Box Stand Rack Shelf,..." [ref=e1133]
+            - listitem [ref=e1134]:
+              - 'link "Biggie Bean Bag Chair with Beans Filled 4XL Bean Bag Sofa with Free Cushion and Footrest - Official : Puffluxe Combo..." [ref=e1136] [cursor=pointer]':
+                - /url: /Biggie-Bean-Bag-Leather-Footrest/dp/B0CR487W6J/?_encoding=UTF8&pd_rd_w=509pf&content-id=amzn1.sym.e9f883f7-059d-4186-8ab2-e0494594a1e9&pf_rd_p=e9f883f7-059d-4186-8ab2-e0494594a1e9&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - 'img "Biggie Bean Bag Chair with Beans Filled 4XL Bean Bag Sofa with Free Cushion and Footrest - Official : Puffluxe Combo..." [ref=e1137]'
+            - listitem [ref=e1138]:
+              - link "Ikea Stylish and Metal Foldable,Easy Carrying Chair(Black)" [ref=e1140] [cursor=pointer]:
+                - /url: /Ikea-Stylish-Metal-Foldable-Carrying/dp/B0BBMVG41B/?_encoding=UTF8&pd_rd_w=509pf&content-id=amzn1.sym.e9f883f7-059d-4186-8ab2-e0494594a1e9&pf_rd_p=e9f883f7-059d-4186-8ab2-e0494594a1e9&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "Ikea Stylish and Metal Foldable,Easy Carrying Chair(Black)" [ref=e1141]
+            - listitem [ref=e1142]:
+              - link "FURNEASER Medina Bookshelf for Books, Multipurpose Bookcase, Wooden Modern Book Display Rack, File Storage Cabinet for..." [ref=e1144] [cursor=pointer]:
+                - /url: /FURNEASER-Bookshelf-Multipurpose-Bookcase-Display/dp/B0F6NS3DQ3/?_encoding=UTF8&pd_rd_w=509pf&content-id=amzn1.sym.e9f883f7-059d-4186-8ab2-e0494594a1e9&pf_rd_p=e9f883f7-059d-4186-8ab2-e0494594a1e9&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "FURNEASER Medina Bookshelf for Books, Multipurpose Bookcase, Wooden Modern Book Display Rack, File Storage Cabinet for..." [ref=e1145]
+            - listitem [ref=e1146]:
+              - link "uberlyfe 3 Seater Sofa Cum Bed | 1 Year Warranty | Foldable Sofacum Bed | 15\" Sofa Height |2 Cushions Semicircle Pattern..." [ref=e1148] [cursor=pointer]:
+                - /url: /uberlyfe-Chenille-Washable-Cushions-Semicircle/dp/B07YNQZ3M8/?_encoding=UTF8&pd_rd_w=509pf&content-id=amzn1.sym.e9f883f7-059d-4186-8ab2-e0494594a1e9&pf_rd_p=e9f883f7-059d-4186-8ab2-e0494594a1e9&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "uberlyfe 3 Seater Sofa Cum Bed | 1 Year Warranty | Foldable Sofacum Bed | 15\" Sofa Height |2 Cushions Semicircle Pattern..." [ref=e1149]
+            - listitem [ref=e1150]:
+              - 'link "Ikea Adde Chair Pack of (2, Black)(Leg frame/ Cross rail: Steel, Epoxy/polyester powder coating Seat/ Backrest:..." [ref=e1152] [cursor=pointer]':
+                - /url: /Ikea-Adde-Chair-Pack-Black/dp/B0943967P8/?_encoding=UTF8&pd_rd_w=509pf&content-id=amzn1.sym.e9f883f7-059d-4186-8ab2-e0494594a1e9&pf_rd_p=e9f883f7-059d-4186-8ab2-e0494594a1e9&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - 'img "Ikea Adde Chair Pack of (2, Black)(Leg frame/ Cross rail: Steel, Epoxy/polyester powder coating Seat/ Backrest:..." [ref=e1153]'
+            - listitem [ref=e1154]:
+              - link "Adorn India Premium Luster 3 Seater | Velvet Suede Fabric | 3-Year Warranty | Color Grey with Golden Legs & Striped..." [ref=e1156] [cursor=pointer]:
+                - /url: /Adorn-India-Premium-Warranty-Striped/dp/B0DZHJKFVQ/?_encoding=UTF8&pd_rd_w=509pf&content-id=amzn1.sym.e9f883f7-059d-4186-8ab2-e0494594a1e9&pf_rd_p=e9f883f7-059d-4186-8ab2-e0494594a1e9&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "Adorn India Premium Luster 3 Seater | Velvet Suede Fabric | 3-Year Warranty | Color Grey with Golden Legs & Striped..." [ref=e1157]
+            - listitem [ref=e1158]:
+              - link "BURLINGTONHANDIGIFT Wooden Folding Room Divider | Premium Stylish Partition Screen for Living Room, Home Office & Puja..." [ref=e1160] [cursor=pointer]:
+                - /url: /BURLINGTONHANDIGIFT-Folding-Divider-Premium-Partition/dp/B0GF89XV5H/?_encoding=UTF8&pd_rd_w=509pf&content-id=amzn1.sym.e9f883f7-059d-4186-8ab2-e0494594a1e9&pf_rd_p=e9f883f7-059d-4186-8ab2-e0494594a1e9&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                - img "BURLINGTONHANDIGIFT Wooden Folding Room Divider | Premium Stylish Partition Screen for Living Room, Home Office & Puja..." [ref=e1161]
+        - separator [ref=e1163]
+        - generic [ref=e1165]:
+          - generic [ref=e1167]:
+            - heading "Amazon LIVE - Watch, Chat & Shop LIVE" [level=2] [ref=e1168]
+            - link "See more from Amazon Live" [ref=e1169] [cursor=pointer]:
+              - /url: /live/ref=gw_l_live
+          - generic [ref=e1170]:
+            - generic [ref=e1171]:
+              - generic [ref=e1172]:
+                - region "Live video “Galaxy S26 Ultra Pre order now” from Sponsored Live" [ref=e1173]:     ●     
+                - generic "Overlay" [ref=e1177]:
+                  - generic [ref=e1178]:
+                    - generic [ref=e1180]: LIVE
+                    - generic [ref=e1181]:
+                      - img "Live viewers eye icon" [ref=e1182]
+                      - generic [ref=e1189]: 56.8K
+                  - generic:
+                    - generic: Galaxy S26 Ultra | Pre order now.
+                  - button "Watch now" [ref=e1190] [cursor=pointer]
+                  - button "Tap Watch now to see broadcast in immersive view" [ref=e1191] [cursor=pointer]:
+                    - generic [ref=e1193]: Watch now
+                  - generic [ref=e1194]:
+                    - button "Unmute" [ref=e1195] [cursor=pointer]
+                    - button "Play" [ref=e1196] [cursor=pointer]
+                  - status [ref=e1197]
+              - generic [ref=e1198]:
+                - generic [ref=e1199]: Sponsored Live
+                - button "Earns commissions" [ref=e1201] [cursor=pointer]
+            - generic [ref=e1203]:
+              - list [ref=e1204]:
+                - listitem [ref=e1205]:
+                  - generic "Entering Carousel Tile" [ref=e1206] [cursor=pointer]:
+                    - link "Samsung Galaxy S26 Ultra 5G (Sky Blue, 12GB RAM, 256GB Storage) with Built-in Privacy Display, AI Phone, Photo Assist, Creative Studio, 200MP Camera, 5000mAh Battery and Snapdragon 8 Elite Gen 5" [ref=e1208]
+                    - generic [ref=e1211]:
+                      - button "Samsung Galaxy S26 Ultra 5G (Sky Blue, 12GB RAM, 256GB Storage) with Built-in Privacy Display, AI Phone, Photo Assist, Creative Studio, 200MP Camera, 5000mAh Battery and Snapdragon 8 Elite Gen 5" [ref=e1212]
+                      - generic [ref=e1214]:
+                        - generic [ref=e1215]: Deal price is ₹1,39,999.00
+                        - text: ₹
+                        - generic [ref=e1216]: 1,39,999 00
+                - listitem [ref=e1217]:
+                  - generic "Entering Carousel Tile" [ref=e1218] [cursor=pointer]:
+                    - link "Samsung Galaxy S26 Ultra 5G (Sky Blue, 12GB RAM, 512GB Storage) with Built-in Privacy Display, AI Phone, Photo Assist, Creative Studio, 200MP Camera, 5000mAh Battery and Snapdragon 8 Elite Gen 5" [ref=e1220]
+                    - button "Samsung Galaxy S26 Ultra 5G (Sky Blue, 12GB RAM, 512GB Storage) with Built-in Privacy Display, AI Phone, Photo Assist, Creative Studio, 200MP Camera, 5000mAh Battery and Snapdragon 8 Elite Gen 5" [ref=e1224]
+                - listitem [ref=e1225]:
+                  - generic "Entering Carousel Tile" [ref=e1226] [cursor=pointer]:
+                    - link "Samsung Galaxy S26 Ultra 5G (Black, 12GB RAM, 256GB Storage) with Built-in Privacy Display, AI Phone, Photo Assist, Creative Studio, 200MP Camera, 5000mAh Battery and Snapdragon 8 Elite Gen 5" [ref=e1228]
+                    - generic [ref=e1231]:
+                      - button "Samsung Galaxy S26 Ultra 5G (Black, 12GB RAM, 256GB Storage) with Built-in Privacy Display, AI Phone, Photo Assist, Creative Studio, 200MP Camera, 5000mAh Battery and Snapdragon 8 Elite Gen 5" [ref=e1232]
+                      - generic [ref=e1234]:
+                        - generic [ref=e1235]: Deal price is ₹1,39,999.00
+                        - text: ₹
+                        - generic [ref=e1236]: 1,39,999 00
+                - listitem [ref=e1237]:
+                  - generic "Entering Carousel Tile" [ref=e1238] [cursor=pointer]:
+                    - link "Samsung Galaxy S26 Ultra 5G (Black, 12GB RAM, 512GB Storage) with Built-in Privacy Display, AI Phone, Photo Assist, Creative Studio, 200MP Camera, 5000mAh Battery and Snapdragon 8 Elite Gen 5" [ref=e1240]
+                    - button "Samsung Galaxy S26 Ultra 5G (Black, 12GB RAM, 512GB Storage) with Built-in Privacy Display, AI Phone, Photo Assist, Creative Studio, 200MP Camera, 5000mAh Battery and Snapdragon 8 Elite Gen 5" [ref=e1244]
+                - listitem [ref=e1245]:
+                  - generic "Entering Carousel Tile" [ref=e1246] [cursor=pointer]:
+                    - link "Samsung Galaxy S26 Ultra 5G (Cobalt Violet, 12GB RAM, 256GB Storage) with Built-in Privacy Display, AI Phone, Photo Assist, Creative Studio, 200MP Camera, 5000mAh Battery and Snapdragon 8 Elite Gen 5" [ref=e1248]
+                    - generic [ref=e1251]:
+                      - button "Samsung Galaxy S26 Ultra 5G (Cobalt Violet, 12GB RAM, 256GB Storage) with Built-in Privacy Display, AI Phone, Photo Assist, Creative Studio, 200MP Camera, 5000mAh Battery and Snapdragon 8 Elite Gen 5" [ref=e1252]
+                      - generic [ref=e1254]:
+                        - generic [ref=e1255]: Deal price is ₹1,39,999.00
+                        - text: ₹
+                        - generic [ref=e1256]: 1,39,999 00
+                - listitem [ref=e1257]:
+                  - generic "Entering Carousel Tile Featured Now" [ref=e1258] [cursor=pointer]:
+                    - link "Samsung Galaxy S26 Ultra 5G (Cobalt Violet, 12GB RAM, 512GB Storage) with Built-in Privacy Display, AI Phone, Photo Assist, Creative Studio, 200MP Camera, 5000mAh Battery and Snapdragon 8 Elite Gen 5" [ref=e1260]
+                    - generic [ref=e1263]:
+                      - heading "The product Samsung Galaxy S26 Ultra 5G (Cobalt Violet, 12GB RAM, 512GB Storage) with Built-in Privacy Display, AI Phone, Photo Assist, Creative Studio, 200MP Camera, 5000mAh Battery and Snapdragon 8 Elite Gen 5 is currently highlighted" [ref=e1264]:
+                        - generic [ref=e1265]: Featured now
+                      - button "Samsung Galaxy S26 Ultra 5G (Cobalt Violet, 12GB RAM, 512GB Storage) with Built-in Privacy Display, AI Phone, Photo Assist, Creative Studio, 200MP Camera, 5000mAh Battery and Snapdragon 8 Elite Gen 5" [ref=e1266]
+                      - generic [ref=e1267]:
+                        - generic [ref=e1268]:
+                          - generic [ref=e1269]: Deal price is ₹1,39,999.00
+                          - text: ₹
+                          - generic [ref=e1270]: 1,39,999 00
+                        - generic [ref=e1271]:
+                          - generic [ref=e1272]: List price is
+                          - text: ₹1,59,999.00
+                - listitem [ref=e1273]:
+                  - generic "Entering Carousel Tile" [ref=e1274] [cursor=pointer]:
+                    - link "Samsung Galaxy S26 Ultra 5G (Cobalt Violet, 16GB RAM, 1TB Storage) with Built-in Privacy Display, AI Phone, Photo Assist, Creative Studio, 200MP Camera, 5000mAh Battery and Snapdragon 8 Elite Gen 5" [ref=e1276]
+                    - generic [ref=e1279]:
+                      - button "Samsung Galaxy S26 Ultra 5G (Cobalt Violet, 16GB RAM, 1TB Storage) with Built-in Privacy Display, AI Phone, Photo Assist, Creative Studio, 200MP Camera, 5000mAh Battery and Snapdragon 8 Elite Gen 5" [ref=e1280]
+                      - generic [ref=e1282]:
+                        - generic [ref=e1283]: Deal price is ₹1,89,999.00
+                        - text: ₹
+                        - generic [ref=e1284]: 1,89,999 00
+                - listitem [ref=e1285]:
+                  - generic "Entering Carousel Tile" [ref=e1286] [cursor=pointer]:
+                    - link "Samsung Galaxy S26 Ultra 5G (White, 12GB RAM, 256GB Storage) with Built-in Privacy Display, AI Phone, Photo Assist, Creative Studio, 200MP Camera, 5000mAh Battery and Snapdragon 8 Elite Gen 5" [ref=e1288]
+                    - generic [ref=e1291]:
+                      - button "Samsung Galaxy S26 Ultra 5G (White, 12GB RAM, 256GB Storage) with Built-in Privacy Display, AI Phone, Photo Assist, Creative Studio, 200MP Camera, 5000mAh Battery and Snapdragon 8 Elite Gen 5" [ref=e1292]
+                      - generic [ref=e1294]:
+                        - generic [ref=e1295]: Deal price is ₹1,39,999.00
+                        - text: ₹
+                        - generic [ref=e1296]: 1,39,999 00
+                - listitem [ref=e1297]:
+                  - generic "Entering Carousel Tile" [ref=e1298] [cursor=pointer]:
+                    - link "Samsung Galaxy S26 Ultra 5G (White, 12GB RAM, 512GB Storage) with Built-in Privacy Display, AI Phone, Photo Assist, Creative Studio, 200MP Camera, 5000mAh Battery and Snapdragon 8 Elite Gen 5" [ref=e1300]
+                    - generic [ref=e1303]:
+                      - button "Samsung Galaxy S26 Ultra 5G (White, 12GB RAM, 512GB Storage) with Built-in Privacy Display, AI Phone, Photo Assist, Creative Studio, 200MP Camera, 5000mAh Battery and Snapdragon 8 Elite Gen 5" [ref=e1304]
+                      - generic [ref=e1305]:
+                        - generic [ref=e1306]:
+                          - generic [ref=e1307]: Deal price is ₹1,39,999.00
+                          - text: ₹
+                          - generic [ref=e1308]: 1,39,999 00
+                        - generic [ref=e1309]:
+                          - generic [ref=e1310]: List price is
+                          - text: ₹1,59,999.00
+                - listitem [ref=e1311]:
+                  - generic "Entering Carousel Tile" [ref=e1312] [cursor=pointer]:
+                    - link "Samsung Galaxy S26 5G (Sky Blue, 12GB RAM, 256GB Storage), AI Phone, Photo Assist, Creative Studio, 50MP Camera, and 4300mAh Battery" [ref=e1314]
+                    - generic [ref=e1317]:
+                      - button "Samsung Galaxy S26 5G (Sky Blue, 12GB RAM, 256GB Storage), AI Phone, Photo Assist, Creative Studio, 50MP Camera, and 4300mAh Battery" [ref=e1318]
+                      - generic [ref=e1320]:
+                        - generic [ref=e1321]: Deal price is ₹87,999.00
+                        - text: ₹
+                        - generic [ref=e1322]: 87,999 00
+                - listitem [ref=e1323]:
+                  - generic "Entering Carousel Tile" [ref=e1324] [cursor=pointer]:
+                    - link "Samsung Galaxy S26 5G (Sky Blue, 12GB RAM, 512GB Storage), AI Phone, Photo Assist, Creative Studio, 50MP Camera, and 4300mAh Battery" [ref=e1326]
+                    - generic [ref=e1329]:
+                      - button "Samsung Galaxy S26 5G (Sky Blue, 12GB RAM, 512GB Storage), AI Phone, Photo Assist, Creative Studio, 50MP Camera, and 4300mAh Battery" [ref=e1330]
+                      - generic [ref=e1331]:
+                        - generic [ref=e1332]:
+                          - generic [ref=e1333]: Deal price is ₹87,999.00
+                          - text: ₹
+                          - generic [ref=e1334]: 87,999 00
+                        - generic [ref=e1335]:
+                          - generic [ref=e1336]: List price is
+                          - text: ₹1,07,999.00
+                - listitem [ref=e1337]:
+                  - generic "Entering Carousel Tile" [ref=e1338] [cursor=pointer]:
+                    - link "Samsung Galaxy S26 5G (Black, 12GB RAM, 256GB Storage), AI Phone, Photo Assist, Creative Studio, 50MP Camera, and 4300mAh Battery" [ref=e1340]
+                    - generic [ref=e1343]:
+                      - button "Samsung Galaxy S26 5G (Black, 12GB RAM, 256GB Storage), AI Phone, Photo Assist, Creative Studio, 50MP Camera, and 4300mAh Battery" [ref=e1344]
+                      - generic [ref=e1346]:
+                        - generic [ref=e1347]: Deal price is ₹87,999.00
+                        - text: ₹
+                        - generic [ref=e1348]: 87,999 00
+                - listitem [ref=e1349]:
+                  - generic "Entering Carousel Tile" [ref=e1350] [cursor=pointer]:
+                    - link "Samsung Galaxy S26 5G (Black, 12GB RAM, 512GB Storage), AI Phone, Photo Assist, Creative Studio, 50MP Camera, and 4300mAh Battery" [ref=e1352]
+                    - button "Samsung Galaxy S26 5G (Black, 12GB RAM, 512GB Storage), AI Phone, Photo Assist, Creative Studio, 50MP Camera, and 4300mAh Battery" [ref=e1356]
+                - listitem [ref=e1357]:
+                  - generic "Entering Carousel Tile" [ref=e1358] [cursor=pointer]:
+                    - link "Samsung Galaxy S26 5G (Cobalt Violet, 12GB RAM, 256GB Storage), AI Phone, Photo Assist, Creative Studio, 50MP Camera, and 4300mAh Battery" [ref=e1360]
+                    - generic [ref=e1363]:
+                      - button "Samsung Galaxy S26 5G (Cobalt Violet, 12GB RAM, 256GB Storage), AI Phone, Photo Assist, Creative Studio, 50MP Camera, and 4300mAh Battery" [ref=e1364]
+                      - generic [ref=e1366]:
+                        - generic [ref=e1367]: Deal price is ₹87,999.00
+                        - text: ₹
+                        - generic [ref=e1368]: 87,999 00
+                - listitem [ref=e1369]:
+                  - generic "Entering Carousel Tile" [ref=e1370] [cursor=pointer]:
+                    - link "Samsung Galaxy S26 5G (Cobalt Violet, 12GB RAM, 512GB Storage), AI Phone, Photo Assist, Creative Studio, 50MP Camera, and 4300mAh Battery" [ref=e1372]
+                    - generic [ref=e1375]:
+                      - button "Samsung Galaxy S26 5G (Cobalt Violet, 12GB RAM, 512GB Storage), AI Phone, Photo Assist, Creative Studio, 50MP Camera, and 4300mAh Battery" [ref=e1376]
+                      - generic [ref=e1377]:
+                        - generic [ref=e1378]:
+                          - generic [ref=e1379]: Deal price is ₹87,999.00
+                          - text: ₹
+                          - generic [ref=e1380]: 87,999 00
+                        - generic [ref=e1381]:
+                          - generic [ref=e1382]: List price is
+                          - text: ₹1,07,999.00
+                - listitem [ref=e1383]:
+                  - generic "Entering Carousel Tile" [ref=e1384] [cursor=pointer]:
+                    - link "Samsung Galaxy S26 5G (White, 12GB RAM, 256GB Storage), AI Phone, Photo Assist, Creative Studio, 50MP Camera, and 4300mAh Battery" [ref=e1386]
+                    - generic [ref=e1389]:
+                      - button "Samsung Galaxy S26 5G (White, 12GB RAM, 256GB Storage), AI Phone, Photo Assist, Creative Studio, 50MP Camera, and 4300mAh Battery" [ref=e1390]
+                      - generic [ref=e1392]:
+                        - generic [ref=e1393]: Deal price is ₹87,999.00
+                        - text: ₹
+                        - generic [ref=e1394]: 87,999 00
+                - listitem [ref=e1395]:
+                  - generic "Entering Carousel Tile" [ref=e1396] [cursor=pointer]:
+                    - link "Samsung Galaxy S26 5G (White, 12GB RAM, 512GB Storage), AI Phone, Photo Assist, Creative Studio, 50MP Camera, and 4300mAh Battery" [ref=e1398]
+                    - generic [ref=e1401]:
+                      - button "Samsung Galaxy S26 5G (White, 12GB RAM, 512GB Storage), AI Phone, Photo Assist, Creative Studio, 50MP Camera, and 4300mAh Battery" [ref=e1402]
+                      - generic [ref=e1403]:
+                        - generic [ref=e1404]:
+                          - generic [ref=e1405]: Deal price is ₹87,999.00
+                          - text: ₹
+                          - generic [ref=e1406]: 87,999 00
+                        - generic [ref=e1407]:
+                          - generic [ref=e1408]: List price is
+                          - text: ₹1,07,999.00
+                - listitem [ref=e1409]:
+                  - generic "Entering Carousel Tile" [ref=e1410] [cursor=pointer]:
+                    - link "Samsung Galaxy S26 Plus 5G (Black, 12GB RAM, 256GB Storage), AI Phone, Photo Assist, Creative Studio, 50MP Camera, 4900mAh Battery and Super Fast Wireless Charging" [ref=e1412]
+                    - generic [ref=e1415]:
+                      - button "Samsung Galaxy S26 Plus 5G (Black, 12GB RAM, 256GB Storage), AI Phone, Photo Assist, Creative Studio, 50MP Camera, 4900mAh Battery and Super Fast Wireless Charging" [ref=e1416]
+                      - generic [ref=e1418]:
+                        - generic [ref=e1419]: Deal price is ₹1,19,999.00
+                        - text: ₹
+                        - generic [ref=e1420]: 1,19,999 00
+                - listitem [ref=e1421]:
+                  - generic "Entering Carousel Tile" [ref=e1422] [cursor=pointer]:
+                    - link "Samsung Galaxy S26 Plus 5G (Black, 12GB RAM, 512GB Storage), AI Phone, Photo Assist, Creative Studio, 50MP Camera, 4900mAh Battery and Super Fast Wireless Charging" [ref=e1424]
+                    - generic [ref=e1427]:
+                      - button "Samsung Galaxy S26 Plus 5G (Black, 12GB RAM, 512GB Storage), AI Phone, Photo Assist, Creative Studio, 50MP Camera, 4900mAh Battery and Super Fast Wireless Charging" [ref=e1428]
+                      - generic [ref=e1429]:
+                        - generic [ref=e1430]:
+                          - generic [ref=e1431]: Deal price is ₹1,19,999.00
+                          - text: ₹
+                          - generic [ref=e1432]: 1,19,999 00
+                        - generic [ref=e1433]:
+                          - generic [ref=e1434]: List price is
+                          - text: ₹1,39,999.00
+                - listitem [ref=e1435]:
+                  - generic "Entering Carousel Tile" [ref=e1436] [cursor=pointer]:
+                    - link "Samsung Galaxy S26 Plus 5G (Cobalt Violet, 12GB RAM, 256GB Storage), AI Phone, Photo Assist, Creative Studio, 50MP Camera, 4900mAh Battery and Super Fast Wireless Charging" [ref=e1438]
+                    - generic [ref=e1441]:
+                      - button "Samsung Galaxy S26 Plus 5G (Cobalt Violet, 12GB RAM, 256GB Storage), AI Phone, Photo Assist, Creative Studio, 50MP Camera, 4900mAh Battery and Super Fast Wireless Charging" [ref=e1442]
+                      - generic [ref=e1444]:
+                        - generic [ref=e1445]: Deal price is ₹1,19,999.00
+                        - text: ₹
+                        - generic [ref=e1446]: 1,19,999 00
+                - listitem [ref=e1447]:
+                  - generic "Entering Carousel Tile" [ref=e1448] [cursor=pointer]:
+                    - link "Samsung Galaxy S26 Plus 5G (Cobalt Violet, 12GB RAM, 512GB Storage), AI Phone, Photo Assist, Creative Studio, 50MP Camera, 4900mAh Battery and Super Fast Wireless Charging" [ref=e1450]
+                    - generic [ref=e1453]:
+                      - button "Samsung Galaxy S26 Plus 5G (Cobalt Violet, 12GB RAM, 512GB Storage), AI Phone, Photo Assist, Creative Studio, 50MP Camera, 4900mAh Battery and Super Fast Wireless Charging" [ref=e1454]
+                      - generic [ref=e1455]:
+                        - generic [ref=e1456]:
+                          - generic [ref=e1457]: Deal price is ₹1,19,999.00
+                          - text: ₹
+                          - generic [ref=e1458]: 1,19,999 00
+                        - generic [ref=e1459]:
+                          - generic [ref=e1460]: List price is
+                          - text: ₹1,39,999.00
+                - listitem [ref=e1461]:
+                  - generic "Entering Carousel Tile" [ref=e1462] [cursor=pointer]:
+                    - button "Title:Watch more livestreams LinkText:See more" [ref=e1464]
+                    - generic [ref=e1467]:
+                      - button "Watch more livestreams" [ref=e1468]
+                      - link "Watch more livestreams" [ref=e1469]: See more
+              - generic [ref=e1470]: ∟
+              - generic [ref=e1471]: ∟
+        - separator [ref=e1472]
+        - generic [ref=e1474]:
+          - heading "Starting ₹199 | Organize your home smartly" [level=2] [ref=e1476]:
+            - generic [ref=e1477]:
+              - generic [ref=e1478]: Starting ₹199 | Organize your home smartly
+              - generic [ref=e1479]: Starting ₹199 | Organize your home smartly
+          - generic [ref=e1480]:
+            - 'link "Maison & Cuisine® 12 Shelves Fancy Layer Collapsible Brown Wardrobe Portable Almirah Foldable Racks for Clothes Cupboard... Deal Price: ₹939.00, M.R.P.: ₹2,999.00" [ref=e1483] [cursor=pointer]':
+              - /url: /Maison-Cuisine%C2%AE-Collapsible-Organizer-88370/dp/B0FZV2CRK3/?_encoding=UTF8&pd_rd_w=ZTC06&content-id=amzn1.sym.a20e8afd-20a3-4963-b727-5f728cc33db9&pf_rd_p=a20e8afd-20a3-4963-b727-5f728cc33db9&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+              - generic [ref=e1487]:
+                - generic [ref=e1488]: Maison & Cuisine® 12 Shelves Fancy Layer Collapsible Brown Wardrobe Portable Almirah Foldable Racks for Clothes Cupboard...
+                - generic [ref=e1489]: Maison & Cuisine® 12 Shelves Fancy Layer Collapsible Brown Wardrobe Porta…
+              - 'generic "Deal Price: ₹939.00, M.R.P.: ₹2,999.00" [ref=e1491]':
+                - generic [ref=e1492]:
+                  - generic [ref=e1493]: ₹939.00
+                  - generic [ref=e1494]:
+                    - text: ₹
+                    - generic [ref=e1495]:
+                      - text: "939"
+                      - generic [ref=e1496]: .
+                    - text: "00"
+                - text: "M.R.P:"
+                - generic [ref=e1497]:
+                  - generic [ref=e1498]: ₹2,999.00
+                  - text: ₹2,999.00
+            - radiogroup [ref=e1500]:
+              - radio "Maison & Cuisine® 12 Shelves Fancy Layer Collapsible Brown Wardrobe Portable Almirah Foldable Racks for Clothes Cupboard..." [ref=e1501]:
+                - link "Maison & Cuisine® 12 Shelves Fancy Layer Collapsible Brown Wardrobe Portable Almirah Foldable Racks for Clothes Cupboard..." [ref=e1505] [cursor=pointer]:
+                  - /url: /Maison-Cuisine%C2%AE-Collapsible-Organizer-88370/dp/B0FZV2CRK3/?_encoding=UTF8&pd_rd_w=ZTC06&content-id=amzn1.sym.a20e8afd-20a3-4963-b727-5f728cc33db9&pf_rd_p=a20e8afd-20a3-4963-b727-5f728cc33db9&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "Maison & Cuisine® 12 Shelves Fancy Layer Collapsible Brown Wardrobe Portable Almirah Foldable Racks for Clothes Cupboard..." [ref=e1507]
+              - radio "Handcrafted Wooden Iron Press Holder for Small & Medium Ir0n – Wall Mount Iron Stand with Wire Organizer | Mango Wood |..." [ref=e1508]:
+                - link "Handcrafted Wooden Iron Press Holder for Small & Medium Ir0n – Wall Mount Iron Stand with Wire Organizer | Mango Wood |..." [ref=e1512] [cursor=pointer]:
+                  - /url: /Handcrafted-Wooden-Iron-Press-Holder/dp/B0DQ1L1FSG/?_encoding=UTF8&pd_rd_w=ZTC06&content-id=amzn1.sym.a20e8afd-20a3-4963-b727-5f728cc33db9&pf_rd_p=a20e8afd-20a3-4963-b727-5f728cc33db9&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "Handcrafted Wooden Iron Press Holder for Small & Medium Ir0n – Wall Mount Iron Stand with Wire Organizer | Mango Wood |..." [ref=e1514]
+              - radio "ZOVIRA Large Collapsible Laundry Hamper, 45L Capacity, Decorative Pattern Storage Basket with Handles, Zip Lid for..." [ref=e1515]:
+                - link "ZOVIRA Large Collapsible Laundry Hamper, 45L Capacity, Decorative Pattern Storage Basket with Handles, Zip Lid for..." [ref=e1519] [cursor=pointer]:
+                  - /url: /ZOVIRA-Collapsible-Laundry-Capacity-Decorative/dp/B0FV8QXXZ4/?_encoding=UTF8&pd_rd_w=ZTC06&content-id=amzn1.sym.a20e8afd-20a3-4963-b727-5f728cc33db9&pf_rd_p=a20e8afd-20a3-4963-b727-5f728cc33db9&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "ZOVIRA Large Collapsible Laundry Hamper, 45L Capacity, Decorative Pattern Storage Basket with Handles, Zip Lid for..." [ref=e1521]
+              - radio "Dwell dapper Ceramic | Concrete Made Toothbrush Holder | Hand Crafted | Multi-Purpose Pen Holder, Remote Holder | (Grey)" [ref=e1522]:
+                - link "Dwell dapper Ceramic | Concrete Made Toothbrush Holder | Hand Crafted | Multi-Purpose Pen Holder, Remote Holder | (Grey)" [ref=e1526] [cursor=pointer]:
+                  - /url: /Dwell-dapper-Concrete-Toothbrush-Multi-Purpose/dp/B0DBF6K4CP/?_encoding=UTF8&pd_rd_w=ZTC06&content-id=amzn1.sym.a20e8afd-20a3-4963-b727-5f728cc33db9&pf_rd_p=a20e8afd-20a3-4963-b727-5f728cc33db9&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_ls_gwc_pc_en2_
+                  - img "Dwell dapper Ceramic | Concrete Made Toothbrush Holder | Hand Crafted | Multi-Purpose Pen Holder, Remote Holder | (Grey)" [ref=e1528]
+        - generic [ref=e1530]:
+          - heading "Min. 30% off | Top deals from Small Businesses" [level=2] [ref=e1532]:
+            - generic [ref=e1533]:
+              - generic [ref=e1534]: Min. 30% off | Top deals from Small Businesses
+              - generic [ref=e1535]: Min. 30% off | Top deals from Small Businesses
+          - generic [ref=e1536]:
+            - 'link "Ceramic Electric Aroma Diffuser (Model 26) Price: ₹499.00, M.R.P.: ₹999.00" [ref=e1539] [cursor=pointer]':
+              - /url: /SUNSHINE-GLOBAL-SOURCE-Electric-Decoration/dp/B0CCJQFG9X/?_encoding=UTF8&pd_rd_w=djsnk&content-id=amzn1.sym.0d73bddf-a524-47ec-b066-ba0f1ec4b167&pf_rd_p=0d73bddf-a524-47ec-b066-ba0f1ec4b167&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_NAMBOTTLES
+              - generic [ref=e1543]:
+                - generic [ref=e1544]: Ceramic Electric Aroma Diffuser (Model 26)
+                - generic [ref=e1545]: Ceramic Electric Aroma Diffuser (Model 26)
+              - 'generic "Price: ₹499.00, M.R.P.: ₹999.00" [ref=e1547]':
+                - generic [ref=e1548]:
+                  - generic [ref=e1549]: ₹499.00
+                  - generic [ref=e1550]:
+                    - text: ₹
+                    - generic [ref=e1551]:
+                      - text: "499"
+                      - generic [ref=e1552]: .
+                    - text: "00"
+                - text: "M.R.P:"
+                - generic [ref=e1553]:
+                  - generic [ref=e1554]: ₹999.00
+                  - text: ₹999.00
+            - radiogroup [ref=e1556]:
+              - radio "Ceramic Electric Aroma Diffuser (Model 26)" [ref=e1557]:
+                - link "Ceramic Electric Aroma Diffuser (Model 26)" [ref=e1561] [cursor=pointer]:
+                  - /url: /SUNSHINE-GLOBAL-SOURCE-Electric-Decoration/dp/B0CCJQFG9X/?_encoding=UTF8&pd_rd_w=djsnk&content-id=amzn1.sym.0d73bddf-a524-47ec-b066-ba0f1ec4b167&pf_rd_p=0d73bddf-a524-47ec-b066-ba0f1ec4b167&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_NAMBOTTLES
+                  - img "Ceramic Electric Aroma Diffuser (Model 26)" [ref=e1563]
+              - radio "AMMON HOME Beautiful Aari and Gold dori Work Design Cushion Cover in Slub Fabric (Multicolor). Size 16''X16''_(Pack of 1)" [ref=e1564]:
+                - link "AMMON HOME Beautiful Aari and Gold dori Work Design Cushion Cover in Slub Fabric (Multicolor). Size 16''X16''_(Pack of 1)" [ref=e1568] [cursor=pointer]:
+                  - /url: /AMMON-HOME-Beautiful-Cushion-Multicolor/dp/B0C248PWVF/?_encoding=UTF8&pd_rd_w=djsnk&content-id=amzn1.sym.0d73bddf-a524-47ec-b066-ba0f1ec4b167&pf_rd_p=0d73bddf-a524-47ec-b066-ba0f1ec4b167&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_NAMBOTTLES
+                  - img "AMMON HOME Beautiful Aari and Gold dori Work Design Cushion Cover in Slub Fabric (Multicolor). Size 16''X16''_(Pack of 1)" [ref=e1570]
+              - radio "Pinkparrot Dupian Jacquard Multi Colour Throw Pillow Covers/Cushion Covers (16x16 inches) - Set of 5 pcs" [ref=e1571]:
+                - link "Pinkparrot Dupian Jacquard Multi Colour Throw Pillow Covers/Cushion Covers (16x16 inches) - Set of 5 pcs" [ref=e1575] [cursor=pointer]:
+                  - /url: /Pinkparrot-Dupian-Jacquard-Colour-Cushion/dp/B09RGYHSB2/?_encoding=UTF8&pd_rd_w=djsnk&content-id=amzn1.sym.0d73bddf-a524-47ec-b066-ba0f1ec4b167&pf_rd_p=0d73bddf-a524-47ec-b066-ba0f1ec4b167&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_NAMBOTTLES
+                  - img "Pinkparrot Dupian Jacquard Multi Colour Throw Pillow Covers/Cushion Covers (16x16 inches) - Set of 5 pcs" [ref=e1577]
+              - radio "YRM Bedding's Luxury Living 400-Series Cotton Fitted Bedsheet 4 to 10 Inch Matress 12\" Drop Emperror King Size Bed..." [ref=e1578]:
+                - link "YRM Bedding's Luxury Living 400-Series Cotton Fitted Bedsheet 4 to 10 Inch Matress 12\" Drop Emperror King Size Bed..." [ref=e1582] [cursor=pointer]:
+                  - /url: /YRM-Beddings-Cotton-Fitted-Bedsheet/dp/B08PPD766Q/?_encoding=UTF8&pd_rd_w=djsnk&content-id=amzn1.sym.0d73bddf-a524-47ec-b066-ba0f1ec4b167&pf_rd_p=0d73bddf-a524-47ec-b066-ba0f1ec4b167&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_NAMBOTTLES
+                  - img "YRM Bedding's Luxury Living 400-Series Cotton Fitted Bedsheet 4 to 10 Inch Matress 12\" Drop Emperror King Size Bed..." [ref=e1584]
+        - generic [ref=e1586]:
+          - heading "Up to 70% off | Curated home essentials from Amazon Launchpad" [level=2] [ref=e1588]:
+            - generic [ref=e1589]:
+              - generic [ref=e1590]: Up to 70% off | Curated home essentials from Amazon Launchpad
+              - generic [ref=e1591]: Up to 70% off | Curated home essentials from…
+          - generic [ref=e1592]:
+            - 'link "SleepSmith Mattress Topper with Flip Memory Foam & Graphite Infused Cloud Foam, 2-in-1 Reversible Soft & Body Supportive... Deal Price: ₹7,978.00, M.R.P.: ₹13,350.00" [ref=e1595] [cursor=pointer]':
+              - /url: /SleepSmith-Graphite-Reversible-Supportive-Mattress/dp/B09SDGFPKV/?_encoding=UTF8&pd_rd_w=Q7Cka&content-id=amzn1.sym.26b95bc2-4d1a-421f-9c5b-c4dc041ed7a4&pf_rd_p=26b95bc2-4d1a-421f-9c5b-c4dc041ed7a4&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_LPDEALS
+              - generic [ref=e1599]:
+                - generic [ref=e1600]: SleepSmith Mattress Topper with Flip Memory Foam & Graphite Infused Cloud Foam, 2-in-1 Reversible Soft & Body Supportive...
+                - generic [ref=e1601]: SleepSmith Mattress Topper with Flip Memory Foam & Graphite Infused Cloud…
+              - 'generic "Deal Price: ₹7,978.00, M.R.P.: ₹13,350.00" [ref=e1603]':
+                - generic [ref=e1604]:
+                  - generic [ref=e1605]: ₹7,978.00
+                  - generic [ref=e1606]:
+                    - text: ₹
+                    - generic [ref=e1607]:
+                      - text: 7,978
+                      - generic [ref=e1608]: .
+                    - text: "00"
+                - text: "M.R.P:"
+                - generic [ref=e1609]:
+                  - generic [ref=e1610]: ₹13,350.00
+                  - text: ₹13,350
+            - radiogroup [ref=e1612]:
+              - radio "SleepSmith Mattress Topper with Flip Memory Foam & Graphite Infused Cloud Foam, 2-in-1 Reversible Soft & Body Supportive..." [ref=e1613]:
+                - link "SleepSmith Mattress Topper with Flip Memory Foam & Graphite Infused Cloud Foam, 2-in-1 Reversible Soft & Body Supportive..." [ref=e1617] [cursor=pointer]:
+                  - /url: /SleepSmith-Graphite-Reversible-Supportive-Mattress/dp/B09SDGFPKV/?_encoding=UTF8&pd_rd_w=Q7Cka&content-id=amzn1.sym.26b95bc2-4d1a-421f-9c5b-c4dc041ed7a4&pf_rd_p=26b95bc2-4d1a-421f-9c5b-c4dc041ed7a4&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_LPDEALS
+                  - img "SleepSmith Mattress Topper with Flip Memory Foam & Graphite Infused Cloud Foam, 2-in-1 Reversible Soft & Body Supportive..." [ref=e1619]
+              - radio "Phool Bambooless Incense Sticks - Indian Rose | Special Char Dham Yatra Pack | Dhoop Sticks for Pooja | Dhoop Holder..." [ref=e1620]:
+                - link "Phool Bambooless Incense Sticks - Indian Rose | Special Char Dham Yatra Pack | Dhoop Sticks for Pooja | Dhoop Holder..." [ref=e1624] [cursor=pointer]:
+                  - /url: /PHOOL-LUXURY-INCENSE-Bambooless-Incense/dp/B0C6KFGDPZ/?_encoding=UTF8&pd_rd_w=Q7Cka&content-id=amzn1.sym.26b95bc2-4d1a-421f-9c5b-c4dc041ed7a4&pf_rd_p=26b95bc2-4d1a-421f-9c5b-c4dc041ed7a4&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_LPDEALS
+                  - img "Phool Bambooless Incense Sticks - Indian Rose | Special Char Dham Yatra Pack | Dhoop Sticks for Pooja | Dhoop Holder..." [ref=e1626]
+              - radio "MM FOAM Pincore - Cool, Hypoallergenic, 100% Natural Latex Mattress, 78 x 72 x 6 Inch (King)" [ref=e1627]:
+                - link "MM FOAM Pincore - Cool, Hypoallergenic, 100% Natural Latex Mattress, 78 x 72 x 6 Inch (King)" [ref=e1631] [cursor=pointer]:
+                  - /url: /MM-FOAM-Pincore-Hypoallergenic-Mattress/dp/B08FJDPJ7L/?_encoding=UTF8&pd_rd_w=Q7Cka&content-id=amzn1.sym.26b95bc2-4d1a-421f-9c5b-c4dc041ed7a4&pf_rd_p=26b95bc2-4d1a-421f-9c5b-c4dc041ed7a4&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_LPDEALS
+                  - img "MM FOAM Pincore - Cool, Hypoallergenic, 100% Natural Latex Mattress, 78 x 72 x 6 Inch (King)" [ref=e1633]
+              - radio "Flowers and Fillers || White Sola Fancy Flower 8 cm On Stem (10 Sticks) |Natural Dried Flower |Eco-Friendly Flowers for..." [ref=e1634]:
+                - link "Flowers and Fillers || White Sola Fancy Flower 8 cm On Stem (10 Sticks) |Natural Dried Flower |Eco-Friendly Flowers for..." [ref=e1638] [cursor=pointer]:
+                  - /url: /Flowers-Fillers-Natural-Eco-Friendly-Decoration/dp/B0D8Y8BX6J/?_encoding=UTF8&pd_rd_w=Q7Cka&content-id=amzn1.sym.26b95bc2-4d1a-421f-9c5b-c4dc041ed7a4&pf_rd_p=26b95bc2-4d1a-421f-9c5b-c4dc041ed7a4&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_LPDEALS
+                  - img "Flowers and Fillers || White Sola Fancy Flower 8 cm On Stem (10 Sticks) |Natural Dried Flower |Eco-Friendly Flowers for..." [ref=e1640]
+        - generic [ref=e1642]:
+          - heading "Min.35% off | Trending & must-haves | Small Businesses" [level=2] [ref=e1644]:
+            - generic [ref=e1645]:
+              - generic [ref=e1646]: Min.35% off | Trending & must-haves | Small Businesses
+              - generic [ref=e1647]: Min.35% off | Trending & must-haves | Small Bu…
+          - generic [ref=e1648]:
+            - 'link "UTTARZONE Fridge Storage Boxes Fridge Organizer with Removable Drain Plate and Lid Stackable Fridge Storage Freezer... Price: ₹342.00, M.R.P.: ₹899.00" [ref=e1651] [cursor=pointer]':
+              - /url: /UTTARZONE-Organizer-Removable-Containers-Vegetables/dp/B0FH5BMZYG/?_encoding=UTF8&pd_rd_w=SfSBP&content-id=amzn1.sym.bc4a85aa-0c06-4233-9df8-67d04cab1899&pf_rd_p=bc4a85aa-0c06-4233-9df8-67d04cab1899&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_NAMBOTTLES
+              - generic [ref=e1655]:
+                - generic [ref=e1656]: UTTARZONE Fridge Storage Boxes Fridge Organizer with Removable Drain Plate and Lid Stackable Fridge Storage Freezer...
+                - generic [ref=e1657]: UTTARZONE Fridge Storage Boxes Fridge Organizer with Removable Drain Plate a…
+              - 'generic "Price: ₹342.00, M.R.P.: ₹899.00" [ref=e1659]':
+                - generic [ref=e1660]:
+                  - generic [ref=e1661]: ₹342.00
+                  - generic [ref=e1662]:
+                    - text: ₹
+                    - generic [ref=e1663]:
+                      - text: "342"
+                      - generic [ref=e1664]: .
+                    - text: "00"
+                - text: "M.R.P:"
+                - generic [ref=e1665]:
+                  - generic [ref=e1666]: ₹899.00
+                  - text: ₹899.00
+            - radiogroup [ref=e1668]:
+              - radio "UTTARZONE Fridge Storage Boxes Fridge Organizer with Removable Drain Plate and Lid Stackable Fridge Storage Freezer..." [ref=e1669]:
+                - link "UTTARZONE Fridge Storage Boxes Fridge Organizer with Removable Drain Plate and Lid Stackable Fridge Storage Freezer..." [ref=e1673] [cursor=pointer]:
+                  - /url: /UTTARZONE-Organizer-Removable-Containers-Vegetables/dp/B0FH5BMZYG/?_encoding=UTF8&pd_rd_w=SfSBP&content-id=amzn1.sym.bc4a85aa-0c06-4233-9df8-67d04cab1899&pf_rd_p=bc4a85aa-0c06-4233-9df8-67d04cab1899&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_NAMBOTTLES
+                  - img "UTTARZONE Fridge Storage Boxes Fridge Organizer with Removable Drain Plate and Lid Stackable Fridge Storage Freezer..." [ref=e1675]
+              - radio "VIHANCO Clear Vintage Wine Glass (150ml),Embossed Retro Glass Cups for Cocktail and More,Premium Crystal Stemware..." [ref=e1676]:
+                - link "VIHANCO Clear Vintage Wine Glass (150ml),Embossed Retro Glass Cups for Cocktail and More,Premium Crystal Stemware..." [ref=e1680] [cursor=pointer]:
+                  - /url: /VIHANCO-Embossed-Cocktail-Restaurant-Christmas/dp/B0FGYCW64X/?_encoding=UTF8&pd_rd_w=SfSBP&content-id=amzn1.sym.bc4a85aa-0c06-4233-9df8-67d04cab1899&pf_rd_p=bc4a85aa-0c06-4233-9df8-67d04cab1899&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_NAMBOTTLES
+                  - img "VIHANCO Clear Vintage Wine Glass (150ml),Embossed Retro Glass Cups for Cocktail and More,Premium Crystal Stemware..." [ref=e1682]
+              - radio "CASA Decor Wooden Geometrical Forest Pizza Pastry Cake Stand Pack of 1 (Brown, Diameter-10 Inch)" [ref=e1683]:
+                - link "CASA Decor Wooden Geometrical Forest Pizza Pastry Cake Stand Pack of 1 (Brown, Diameter-10 Inch)" [ref=e1687] [cursor=pointer]:
+                  - /url: /CASA-DECOR-Geometrical-Forest-Stand/dp/B0CK5JDWB9/?_encoding=UTF8&pd_rd_w=SfSBP&content-id=amzn1.sym.bc4a85aa-0c06-4233-9df8-67d04cab1899&pf_rd_p=bc4a85aa-0c06-4233-9df8-67d04cab1899&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_NAMBOTTLES
+                  - img "CASA Decor Wooden Geometrical Forest Pizza Pastry Cake Stand Pack of 1 (Brown, Diameter-10 Inch)" [ref=e1689]
+              - radio "Freakway Elegant Ceramic Round Dinner Plate Set, Midnight Blue, Glossy Finish, Set of 6, Tableware for Kitchen & Dining" [ref=e1690]:
+                - link "Freakway Elegant Ceramic Round Dinner Plate Set, Midnight Blue, Glossy Finish, Set of 6, Tableware for Kitchen & Dining" [ref=e1694] [cursor=pointer]:
+                  - /url: /Freakway-Elegant-Midnight-Blue-Tableware/dp/B0GJQPTC3J/?_encoding=UTF8&pd_rd_w=SfSBP&content-id=amzn1.sym.bc4a85aa-0c06-4233-9df8-67d04cab1899&pf_rd_p=bc4a85aa-0c06-4233-9df8-67d04cab1899&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_NAMBOTTLES
+                  - img "Freakway Elegant Ceramic Round Dinner Plate Set, Midnight Blue, Glossy Finish, Set of 6, Tableware for Kitchen & Dining" [ref=e1696]
+        - separator [ref=e1697]
+        - generic [ref=e1700]:
+          - generic [ref=e1701]:
+            - heading "Up to 60% off | Best offers on kitchen products from emerging brands" [level=2] [ref=e1702]
+            - link "See all" [ref=e1704] [cursor=pointer]:
+              - /url: /b/?_encoding=UTF8&node=10894223031&pd_rd_w=pII2x&content-id=amzn1.sym.9b8f87e4-a475-40aa-b5b9-ed2dcb3cd89e&pf_rd_p=9b8f87e4-a475-40aa-b5b9-ed2dcb3cd89e&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_LPDEALS
+          - list [ref=e1707]:
+            - listitem [ref=e1708]:
+              - link "Eyebrow Trimmer for Women || Epilator 2-in-1 || Face Trimmer For Women Facial Hair, Upper Lips, Nose, Ear, Portable &..." [ref=e1710] [cursor=pointer]:
+                - /url: /Eyebrow-Trimmer-Epilator-Portable-Rechargable/dp/B0FWZSXJZY/?_encoding=UTF8&pd_rd_w=pII2x&content-id=amzn1.sym.9b8f87e4-a475-40aa-b5b9-ed2dcb3cd89e&pf_rd_p=9b8f87e4-a475-40aa-b5b9-ed2dcb3cd89e&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_LPDEALS
+                - img "Eyebrow Trimmer for Women || Epilator 2-in-1 || Face Trimmer For Women Facial Hair, Upper Lips, Nose, Ear, Portable &..." [ref=e1711]
+            - listitem [ref=e1712]:
+              - link "VAYA Tydbyt Lunch Box for Kids Boys, 650 ml, Steel Tiffin Box for Office with 3 Stainless Steel Containers & Lids,..." [ref=e1714] [cursor=pointer]:
+                - /url: /VAYA-Leak-Resistant-Containers-Lightweight-Portion-Control/dp/B0F7M17H8S/?_encoding=UTF8&pd_rd_w=pII2x&content-id=amzn1.sym.9b8f87e4-a475-40aa-b5b9-ed2dcb3cd89e&pf_rd_p=9b8f87e4-a475-40aa-b5b9-ed2dcb3cd89e&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_LPDEALS
+                - img "VAYA Tydbyt Lunch Box for Kids Boys, 650 ml, Steel Tiffin Box for Office with 3 Stainless Steel Containers & Lids,..." [ref=e1715]
+            - listitem [ref=e1716]:
+              - link "VAYA PRESERVE 440 ml, Thermal Insulated Stainless Steel Meal Container, Meal Jar, Portable Lunch Box, Salad Box, 1 x 440..." [ref=e1718] [cursor=pointer]:
+                - /url: /Preserve-Insulated-Stainless-Container-Portable/dp/B0868QVJ8R/?_encoding=UTF8&pd_rd_w=pII2x&content-id=amzn1.sym.9b8f87e4-a475-40aa-b5b9-ed2dcb3cd89e&pf_rd_p=9b8f87e4-a475-40aa-b5b9-ed2dcb3cd89e&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_LPDEALS
+                - img "VAYA PRESERVE 440 ml, Thermal Insulated Stainless Steel Meal Container, Meal Jar, Portable Lunch Box, Salad Box, 1 x 440..." [ref=e1719]
+            - listitem [ref=e1720]:
+              - link "VAYA TYFFYN Black Polished Stainless Steel Lunch Box Without Bagmat, 1000 ml, 3 Containers, Black" [ref=e1722] [cursor=pointer]:
+                - /url: /Tyffyn-Polished-Stainless-Without-Containers/dp/B0868RVKXR/?_encoding=UTF8&pd_rd_w=pII2x&content-id=amzn1.sym.9b8f87e4-a475-40aa-b5b9-ed2dcb3cd89e&pf_rd_p=9b8f87e4-a475-40aa-b5b9-ed2dcb3cd89e&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_LPDEALS
+                - img "VAYA TYFFYN Black Polished Stainless Steel Lunch Box Without Bagmat, 1000 ml, 3 Containers, Black" [ref=e1723]
+            - listitem [ref=e1724]:
+              - link "daiDokoro stainless steel 4 Insulated Container Lunch Box Set with Thermal Bag & Cutlery for..." [ref=e1726] [cursor=pointer]:
+                - /url: /daiDokoro-Insulated-Container-Thermal-Students/dp/B0CXY8Y9RF/?_encoding=UTF8&pd_rd_w=pII2x&content-id=amzn1.sym.9b8f87e4-a475-40aa-b5b9-ed2dcb3cd89e&pf_rd_p=9b8f87e4-a475-40aa-b5b9-ed2dcb3cd89e&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_LPDEALS
+                - img "daiDokoro stainless steel 4 Insulated Container Lunch Box Set with Thermal Bag & Cutlery for..." [ref=e1727]
+            - listitem [ref=e1728]:
+              - link "earthsave Insulated Lunch Bag for Office Women & Men (Orange & White) | Eco-Friendly Canvas Tiffin Bags for School,..." [ref=e1730] [cursor=pointer]:
+                - /url: /earthsave-Lunch-Bag-Eco-Friendly-Drawstring/dp/B093K132H5/?_encoding=UTF8&pd_rd_w=pII2x&content-id=amzn1.sym.9b8f87e4-a475-40aa-b5b9-ed2dcb3cd89e&pf_rd_p=9b8f87e4-a475-40aa-b5b9-ed2dcb3cd89e&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_LPDEALS
+                - img "earthsave Insulated Lunch Bag for Office Women & Men (Orange & White) | Eco-Friendly Canvas Tiffin Bags for School,..." [ref=e1731]
+            - listitem [ref=e1732]:
+              - link "Aquaminder Smart Water Bottle Glows & Beeps to Remind You to Drink More 600 ml Chug Cap Bottle For Adults and Kids..." [ref=e1734] [cursor=pointer]:
+                - /url: /Aquaminder-Bottle-Remind-Perfect-Birthday/dp/B0FHH4WRSX/?_encoding=UTF8&pd_rd_w=pII2x&content-id=amzn1.sym.9b8f87e4-a475-40aa-b5b9-ed2dcb3cd89e&pf_rd_p=9b8f87e4-a475-40aa-b5b9-ed2dcb3cd89e&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_LPDEALS
+                - img "Aquaminder Smart Water Bottle Glows & Beeps to Remind You to Drink More 600 ml Chug Cap Bottle For Adults and Kids..." [ref=e1735]
+            - listitem [ref=e1736]:
+              - link "DDN_R_ Turtle Coaster with Funny Expression | Turtle Cup Holder for Cups/Mugs/Wine/Coffee/Waterbottle for Desk Decor,..." [ref=e1738] [cursor=pointer]:
+                - /url: /DDN_R_-Turtle-Coaster-Expression-Waterbottle/dp/B0F6P1LZBR/?_encoding=UTF8&pd_rd_w=pII2x&content-id=amzn1.sym.9b8f87e4-a475-40aa-b5b9-ed2dcb3cd89e&pf_rd_p=9b8f87e4-a475-40aa-b5b9-ed2dcb3cd89e&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_LPDEALS
+                - img "DDN_R_ Turtle Coaster with Funny Expression | Turtle Cup Holder for Cups/Mugs/Wine/Coffee/Waterbottle for Desk Decor,..." [ref=e1739]
+            - listitem [ref=e1740]:
+              - link "VAYA TYFFYN Lunch Box for Office for Men, with Polished Stainless Steel Containers,1000ml Thermal Insulated Hot Lunch..." [ref=e1742] [cursor=pointer]:
+                - /url: /VAYA-TYFFYN-Stainless-Containers-Without/dp/B07BK92RND/?_encoding=UTF8&pd_rd_w=pII2x&content-id=amzn1.sym.9b8f87e4-a475-40aa-b5b9-ed2dcb3cd89e&pf_rd_p=9b8f87e4-a475-40aa-b5b9-ed2dcb3cd89e&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_LPDEALS
+                - img "VAYA TYFFYN Lunch Box for Office for Men, with Polished Stainless Steel Containers,1000ml Thermal Insulated Hot Lunch..." [ref=e1743]
+            - listitem [ref=e1744]:
+              - link "VAYA TYFFYN Lunch Box for Office for Men, with Polished Stainless Steel Containers,1000ml Thermal Insulated Hot Lunch..." [ref=e1746] [cursor=pointer]:
+                - /url: /Tyffyn-Polished-Stainless-without-Containers/dp/B07H6GTXMS/?_encoding=UTF8&pd_rd_w=pII2x&content-id=amzn1.sym.9b8f87e4-a475-40aa-b5b9-ed2dcb3cd89e&pf_rd_p=9b8f87e4-a475-40aa-b5b9-ed2dcb3cd89e&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_LPDEALS
+                - img "VAYA TYFFYN Lunch Box for Office for Men, with Polished Stainless Steel Containers,1000ml Thermal Insulated Hot Lunch..." [ref=e1747]
+            - listitem [ref=e1748]:
+              - link "VAYA Tydbyt Lunch Box for Boys, 3 Stainless Steel Containers, Slim Compact & Travel Friendly Tiffin Box, Lunch Box for..." [ref=e1750] [cursor=pointer]:
+                - /url: /VAYA-Lunchbox-Stainless-Leakproof-Compartments/dp/B0DB89HQHP/?_encoding=UTF8&pd_rd_w=pII2x&content-id=amzn1.sym.9b8f87e4-a475-40aa-b5b9-ed2dcb3cd89e&pf_rd_p=9b8f87e4-a475-40aa-b5b9-ed2dcb3cd89e&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_LPDEALS
+                - img "VAYA Tydbyt Lunch Box for Boys, 3 Stainless Steel Containers, Slim Compact & Travel Friendly Tiffin Box, Lunch Box for..." [ref=e1751]
+            - listitem [ref=e1752]:
+              - link "VAYA Tydbyt Stainless Steel Lunch Box for Kids Girls & Boys, 650 ml, 3 Stainless Steel Containers, School Tiffin Box,..." [ref=e1754] [cursor=pointer]:
+                - /url: /VAYA-Lunchbox-Stainless-Leakproof-Compartments/dp/B0DB879P17/?_encoding=UTF8&pd_rd_w=pII2x&content-id=amzn1.sym.9b8f87e4-a475-40aa-b5b9-ed2dcb3cd89e&pf_rd_p=9b8f87e4-a475-40aa-b5b9-ed2dcb3cd89e&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_LPDEALS
+                - img "VAYA Tydbyt Stainless Steel Lunch Box for Kids Girls & Boys, 650 ml, 3 Stainless Steel Containers, School Tiffin Box,..." [ref=e1755]
+            - listitem [ref=e1756]:
+              - link "VAYA Tydbyt Tiffin Box for Men, Stainless Steel Tiffin Box for Kids Girls,1 Large & 2 Small Compartments, Bento Tiffin..." [ref=e1758] [cursor=pointer]:
+                - /url: /VAYA-Lunchbox-Stainless-Leakproof-Compartments/dp/B0F7LXHRZT/?_encoding=UTF8&pd_rd_w=pII2x&content-id=amzn1.sym.9b8f87e4-a475-40aa-b5b9-ed2dcb3cd89e&pf_rd_p=9b8f87e4-a475-40aa-b5b9-ed2dcb3cd89e&pf_rd_r=YXG2AH2ABWHCKSYNC6DP&pd_rd_wg=Y2Muw&pd_rd_r=5a8f16a8-149e-432b-bad3-aa52f8f5bbe8&ref_=pd_hp_d_btf_LPDEALS
+                - img "VAYA Tydbyt Tiffin Box for Men, Stainless Steel Tiffin Box for Kids Girls,1 Large & 2 Small Compartments, Bento Tiffin..." [ref=e1759]
+  - complementary "Your recently viewed items and featured recommendations"
+  - generic [ref=e1761]:
+    - button "Back to top" [ref=e1762] [cursor=pointer]:
+      - generic [ref=e1763]: Back to top
+    - generic [ref=e1764]:
+      - generic [ref=e1765]:
+        - heading "Get to Know Us" [level=6] [ref=e1766]
+        - list [ref=e1767]:
+          - listitem [ref=e1768]:
+            - link "About Amazon" [ref=e1769] [cursor=pointer]:
+              - /url: https://www.aboutamazon.in/?utm_source=gateway&utm_medium=footer
+          - listitem [ref=e1770]:
+            - link "Careers" [ref=e1771] [cursor=pointer]:
+              - /url: https://amazon.jobs
+          - listitem [ref=e1772]:
+            - link "Press Releases" [ref=e1773] [cursor=pointer]:
+              - /url: https://press.aboutamazon.in/?utm_source=gateway&utm_medium=footer
+          - listitem [ref=e1774]:
+            - link "Amazon Science" [ref=e1775] [cursor=pointer]:
+              - /url: https://www.amazon.science
+      - generic [ref=e1777]:
+        - heading "Connect with Us" [level=6] [ref=e1778]
+        - list [ref=e1779]:
+          - listitem [ref=e1780]:
+            - link "Facebook" [ref=e1781] [cursor=pointer]:
+              - /url: https://www.facebook.com/AmazonIN
+          - listitem [ref=e1782]:
+            - link "Twitter" [ref=e1783] [cursor=pointer]:
+              - /url: https://x.com/AmazonIN
+          - listitem [ref=e1784]:
+            - link "Instagram" [ref=e1785] [cursor=pointer]:
+              - /url: https://www.instagram.com/amazondotin
+      - generic [ref=e1787]:
+        - heading "Make Money with Us" [level=6] [ref=e1788]
+        - list [ref=e1789]:
+          - listitem [ref=e1790]:
+            - link "Sell on Amazon" [ref=e1791] [cursor=pointer]:
+              - /url: /b/?node=2838698031&ld=AZINSOANavDesktopFooter_C&ref_=nav_footer_sell_C
+          - listitem [ref=e1792]:
+            - link "Sell under Amazon Accelerator" [ref=e1793] [cursor=pointer]:
+              - /url: https://accelerator.amazon.in/?ref_=map_1_b2b_GW_FT
+          - listitem [ref=e1794]:
+            - link "Protect and Build Your Brand" [ref=e1795] [cursor=pointer]:
+              - /url: https://brandservices.amazon.in/?ref=AOINABRLGNRFOOT&ld=AOINABRLGNRFOOT
+          - listitem [ref=e1796]:
+            - link "Amazon Global Selling" [ref=e1797] [cursor=pointer]:
+              - /url: https://sell.amazon.in/grow-your-business/amazon-global-selling.html?ld=AZIN_Footer_V1&ref=AZIN_Footer_V1
+          - listitem [ref=e1798]:
+            - link "Supply to Amazon" [ref=e1799] [cursor=pointer]:
+              - /url: https://supply.amazon.com/?ref_=footer_sta&lang=en-IN
+          - listitem [ref=e1800]:
+            - link "Become an Affiliate" [ref=e1801] [cursor=pointer]:
+              - /url: https://affiliate-program.amazon.in/?utm_campaign=assocshowcase&utm_medium=footer&utm_source=GW&ref_=footer_assoc
+          - listitem [ref=e1802]:
+            - link "Fulfilment by Amazon" [ref=e1803] [cursor=pointer]:
+              - /url: https://services.amazon.in/services/fulfilment-by-amazon/benefits.html/ref=az_footer_fba?ld=AWRGINFBAfooter
+          - listitem [ref=e1804]:
+            - link "Advertise Your Products" [ref=e1805] [cursor=pointer]:
+              - /url: https://advertising.amazon.in/?ref=Amz.in
+          - listitem [ref=e1806]:
+            - link "Amazon Pay on Merchants" [ref=e1807] [cursor=pointer]:
+              - /url: https://www.amazonpay.in/merchant
+      - generic [ref=e1809]:
+        - heading "Let Us Help You" [level=6] [ref=e1810]
+        - list [ref=e1811]:
+          - listitem [ref=e1812]:
+            - link "Your Account" [ref=e1813] [cursor=pointer]:
+              - /url: /gp/css/homepage.html?ref_=footer_ya
+          - listitem [ref=e1814]:
+            - link "Returns Centre" [ref=e1815] [cursor=pointer]:
+              - /url: /gp/css/returns/homepage.html?ref_=footer_hy_f_4
+          - listitem [ref=e1816]:
+            - link "Recalls and Product Safety Alerts" [ref=e1817] [cursor=pointer]:
+              - /url: https://www.amazon.in/your-product-safety-alerts?ref_=footer_bsx_ypsa
+          - listitem [ref=e1818]:
+            - link "100% Purchase Protection" [ref=e1819] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=201083470&ref_=footer_swc
+          - listitem [ref=e1820]:
+            - link "Amazon App Download" [ref=e1821] [cursor=pointer]:
+              - /url: /gp/browse.html?node=6967393031&ref_=footer_mobapp
+          - listitem [ref=e1822]:
+            - link "Help" [ref=e1823] [cursor=pointer]:
+              - /url: /gp/help/customer/display.html?nodeId=200507590&ref_=footer_gw_m_b_he
+    - generic [ref=e1825]:
+      - link "Amazon India Home" [ref=e1828] [cursor=pointer]:
+        - /url: /ref=footer_logo
+      - generic [ref=e1831]:
+        - generic [ref=e1832]:
+          - link "Choose a language for shopping. Current selection is English." [ref=e1833] [cursor=pointer]:
+            - /url: /customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=footer_lang
+            - generic [ref=e1835]: English
+          - button "Expand to Change Language or Country" [ref=e1836] [cursor=pointer]
+        - button "Choose a country/region for shopping. The current selection is India." [ref=e1837] [cursor=pointer]:
+          - generic [ref=e1839]: India
+    - generic "More on Amazon" [ref=e1840]:
+      - generic "More on Amazon" [ref=e1841]:
+        - list [ref=e1842]:
+          - listitem [ref=e1843]:
+            - link "AbeBooks Books, art & collectibles" [ref=e1844] [cursor=pointer]:
+              - /url: https://www.abebooks.com/
+              - heading "AbeBooks" [level=5] [ref=e1845]
+              - generic [ref=e1846]:
+                - text: Books, art
+                - text: "& collectibles"
+          - listitem [ref=e1847]
+          - listitem [ref=e1848]:
+            - link "Amazon Web Services Scalable Cloud Computing Services" [ref=e1849] [cursor=pointer]:
+              - /url: https://aws.amazon.com/what-is-cloud-computing/?sc_channel=EL&sc_campaign=IN_amazonfooter
+              - heading "Amazon Web Services" [level=5] [ref=e1850]
+              - generic [ref=e1851]:
+                - text: Scalable Cloud
+                - text: Computing Services
+          - listitem [ref=e1852]
+          - listitem [ref=e1853]:
+            - link "Audible Download Audio Books" [ref=e1854] [cursor=pointer]:
+              - /url: https://www.audible.in/
+              - heading "Audible" [level=5] [ref=e1855]
+              - generic [ref=e1856]:
+                - text: Download
+                - text: Audio Books
+          - listitem [ref=e1857]
+          - listitem [ref=e1858]:
+            - link "IMDb Movies, TV & Celebrities" [ref=e1859] [cursor=pointer]:
+              - /url: https://www.imdb.com/
+              - heading "IMDb" [level=5] [ref=e1860]
+              - generic [ref=e1861]:
+                - text: Movies, TV
+                - text: "& Celebrities"
+        - list [ref=e1862]:
+          - listitem [ref=e1863]:
+            - link "Shopbop Designer Fashion Brands" [ref=e1864] [cursor=pointer]:
+              - /url: https://www.shopbop.com/
+              - heading "Shopbop" [level=5] [ref=e1865]
+              - generic [ref=e1866]:
+                - text: Designer
+                - text: Fashion Brands
+          - listitem [ref=e1867]
+          - listitem [ref=e1868]:
+            - link "Amazon Business Everything For Your Business" [ref=e1869] [cursor=pointer]:
+              - /url: /business?ref=footer_aingw
+              - heading "Amazon Business" [level=5] [ref=e1870]
+              - generic [ref=e1871]:
+                - text: Everything For
+                - text: Your Business
+          - listitem [ref=e1872]
+          - listitem [ref=e1873]:
+            - link "Amazon Prime Music 100 million songs, ad-free Over 15 million podcast episodes" [ref=e1874] [cursor=pointer]:
+              - /url: /music/prime?ref=footer_apm
+              - heading "Amazon Prime Music" [level=5] [ref=e1875]
+              - generic [ref=e1876]:
+                - text: 100 million songs, ad-free
+                - text: Over 15 million podcast episodes
+          - listitem [ref=e1877]
+          - listitem [ref=e1878]
+    - generic [ref=e1879]:
+      - list [ref=e1880]:
+        - listitem [ref=e1881]:
+          - link "Conditions of Use & Sale" [ref=e1882] [cursor=pointer]:
+            - /url: /gp/help/customer/display.html?nodeId=200545940&ref_=footer_cou
+        - listitem [ref=e1883]:
+          - link "Privacy Notice" [ref=e1884] [cursor=pointer]:
+            - /url: /gp/help/customer/display.html?nodeId=200534380&ref_=footer_privacy
+        - listitem [ref=e1885]:
+          - link "Interest-Based Ads" [ref=e1886] [cursor=pointer]:
+            - /url: /gp/help/customer/display.html?nodeId=202075050&ref_=footer_iba
+      - generic [ref=e1887]: © 1996-2026, Amazon.com, Inc. or its affiliates
+  - iframe [ref=e1889]:
+    - iframe [ref=f1e2]:
+      - generic [active]:
+        - img [ref=f2e1]
+        - img [ref=f2e2]
+        - img [ref=f2e3]
+        - img [ref=f2e4]
+        - img [ref=f2e5]
+        - img [ref=f2e6]
+        - img [ref=f2e7]
+        - img [ref=f2e8]
+        - img [ref=f2e9]
+        - img [ref=f2e10]
+        - img [ref=f2e11]
+        - img [ref=f2e12]
+        - img [ref=f2e13]
+        - img [ref=f2e14]
+        - img [ref=f2e15]
+        - img [ref=f2e16]
+        - img [ref=f2e17]
+        - img [ref=f2e18]
+        - img [ref=f2e19]
+        - img [ref=f2e20]
+        - img [ref=f2e21]
+        - img [ref=f2e22]
+        - img [ref=f2e23]
+        - img [ref=f2e24]
+        - img [ref=f2e25]
+        - img [ref=f2e26]
+        - img [ref=f2e27]
+        - img [ref=f2e28]
+        - img [ref=f2e29]
+        - img [ref=f2e30]
+        - img [ref=f2e31]
+        - img [ref=f2e32]
+        - img [ref=f2e33]
+        - img [ref=f2e34]
+        - img [ref=f2e35]
+        - img [ref=f2e36]
+        - img [ref=f2e37]
+```

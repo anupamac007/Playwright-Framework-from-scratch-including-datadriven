@@ -1,0 +1,13 @@
+{
+  "languages": ["English", "हिन्दी"],
+  "translations": {
+    "English": {
+      "location": "Update location",
+      "option1":"All"
+    },
+    "हिन्दी": {
+      "location": "लोकेशन अपडेट करें",
+      "option1":"सभी"
+    }
+}
+}
